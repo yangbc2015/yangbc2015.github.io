@@ -138,6 +138,86 @@
       ]
     },
     {
+      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+      "summary": "To guide data collection across embodiments, we study which navigation behaviors transfer through shared experience and which failures require corrections at states reached after policy deviations. We propose NaviBridge, a unified world-action model ...",
+      "url": "https://arxiv.org/abs/2611.37301v1",
+      "date": "2026-11-27",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.37301v1",
+      "authors": "Jintao Kong, Yingnan Guo et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
+      "summary": "Two-fingered in-hand object reorientation showcases robotic dexterity but requires real-time adaptation to dynamically changing external forces, such as gravity and contact forces. Among them, object-environment contact forces are particularly comple...",
+      "url": "https://arxiv.org/abs/2611.37300v1",
+      "date": "2026-11-27",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.37300v1",
+      "authors": "Qiyin Huang, Yijia Lei et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch",
+      "summary": "Learning generalizable dynamics models requires diverse, grounded training data. Existing approaches trained on internet-sourced data are constrained by the availability of high-quality samples, while the diversity of real-world data collection effor...",
+      "url": "https://arxiv.org/abs/2611.37297v1",
+      "date": "2026-11-27",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.37297v1",
+      "authors": "Michelle Pan, Maximilian Du et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+      "summary": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous...",
+      "url": "https://arxiv.org/abs/2611.37282v1",
+      "date": "2026-11-27",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.37282v1",
+      "authors": "Qiushen Pan, Haoming Zhao et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space",
+      "summary": "Capturing free-floating objects is a basic capability for sample transfer and equipment servicing in space. Unlike supported objects on Earth, floating targets can be pushed out of reach before a stable grasp forms, and their motion continues during ...",
+      "url": "https://arxiv.org/abs/2611.37278v1",
+      "date": "2026-11-27",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.37278v1",
+      "authors": "Zizhe Wang, Jianing Li et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
       "summary": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
       "url": "https://36kr.com/p/4087845245581955",
@@ -180,6 +260,32 @@
       "summary": "[Einsia AI 联合六所高校开源业内首个万级具身 RL 环境，具 身 智 能 迈向GPT时刻",
       "url": "https://36kr.com/p/4084882519796352",
       "date": "2026-11-27",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身你玩生态，你玩它有啥用？",
+      "summary": "具身你玩生态，你玩它有啥用？",
+      "url": "https://36kr.com/p/4086496959638149",
+      "date": "2026-11-26",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
+      "summary": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
+      "url": "https://36kr.com/p/4086034359511425",
+      "date": "2026-11-26",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -253,23 +359,10 @@
       ]
     },
     {
-      "title": "具身你玩生态，你玩它有啥用？",
-      "summary": "具身你玩生态，你玩它有啥用？",
-      "url": "https://36kr.com/p/4086496959638149",
-      "date": "2026-11-26",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
-      "summary": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
-      "url": "https://36kr.com/p/4086034359511425",
-      "date": "2026-11-26",
+      "title": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
+      "summary": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
+      "url": "https://36kr.com/p/4085276211943303",
+      "date": "2026-11-25",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -356,19 +449,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
-      "summary": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
-      "url": "https://36kr.com/p/4085276211943303",
-      "date": "2026-11-25",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     },
     {
@@ -2962,86 +3042,6 @@
       "type": "paper",
       "arxiv_id": "2611.06881v1",
       "authors": "Shuangyu Xie, Kaiyuan Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Rethinking Self-Repair in Code-as-Policy Agents: What Drives Retry Success?",
-      "summary": "Code-as-policy agents often use execution feedback to retry failed programs. Additional sampling and task guidance can also improve success, leaving the contribution of failure-specific feedback unclear. We study this question in simulated robot mani...",
-      "url": "https://arxiv.org/abs/2611.06863v1",
-      "date": "2026-11-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.06863v1",
-      "authors": "Siddharth Aphale, Ayushman Singh",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation",
-      "summary": "In the real world, mobile manipulation robots must perform complex object interactions and make multi-step decisions, often relying on task-relevant information that is no longer observable. However, existing benchmarks provide limited evaluation of ...",
-      "url": "https://arxiv.org/abs/2611.06475v1",
-      "date": "2026-11-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.06475v1",
-      "authors": "Sihang Chen, Chen Ye et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents",
-      "summary": "Closed-loop driving benchmarks in CARLA rank agents by a driving score that multiplies route completion by an infraction penalty. This score does not distinguish an agent that stops in front of an obstacle from one that pushes past it. In a corridor ...",
-      "url": "https://arxiv.org/abs/2611.06453v1",
-      "date": "2026-11-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.06453v1",
-      "authors": "Milan Bulat, Gino Ardelean et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation",
-      "summary": "Vision-Language-Action Models (VLAs) enable robots to perform manipulation tasks by leveraging Vision-Language Models (VLMs) to process visual observations and language instructions. However, the action prediction objective itself lacks fine-grained ...",
-      "url": "https://arxiv.org/abs/2611.06447v1",
-      "date": "2026-11-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.06447v1",
-      "authors": "Shengzhe Zhang, Qi Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics",
-      "summary": "Online reinforcement learning offers an effective approach to precise laboratory manipulation, yet costly real-world demonstrations and limited access to dense process rewards hinder its practical application. We present TwinBridge, a digital twin-dr...",
-      "url": "https://arxiv.org/abs/2611.06442v1",
-      "date": "2026-11-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.06442v1",
-      "authors": "Shu'ang Sun, Yibo Qiu et al.",
       "tags": [
         "机器人学习",
         "研究论文",

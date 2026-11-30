@@ -5,8 +5,69 @@
     "ai": {
       "name": "人工智能",
       "icon": "🤖",
-      "count": 0,
-      "items": []
+      "count": 5,
+      "items": [
+        {
+          "title": "Markdown Content:",
+          "link": "https://www.jiqizhixin.com/search/articles/Markdown Conten",
+          "summary": "Markdown Content:...",
+          "date": "2026-11-30",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "Nature丨腾讯等团队开发AI平台设计双靶点治疗肽，取得双重验证",
+          "link": "https://www.jiqizhixin.com/search/articles/Nature丨腾讯等团队开发A",
+          "summary": "Nature丨腾讯等团队开发AI平台设计双靶点治疗肽，取得双重验证...",
+          "date": "2026-11-30",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构",
+          "link": "https://www.jiqizhixin.com/search/articles/不加数据、不扩参数，训练速度狂",
+          "summary": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构...",
+          "date": "2026-11-30",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "线性注意力大「瘦身」！循环状态无损压到6-bit",
+          "link": "https://www.jiqizhixin.com/search/articles/线性注意力大「瘦身」！循环状态",
+          "summary": "线性注意力大「瘦身」！循环状态无损压到6-bit...",
+          "date": "2026-11-30",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+          "link": "https://www.jiqizhixin.com/search/articles/中国电信天翼云与无问芯穹合资公",
+          "summary": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座...",
+          "date": "2026-11-30",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        }
+      ]
     },
     "economy": {
       "name": "宏观经济",

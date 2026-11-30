@@ -1,7 +1,93 @@
 {
   "last_updated": "2026-11-30",
-  "count": 8,
+  "count": 7,
   "items": [
+    {
+      "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "authors": "Jan Frick, Dennis Fast, Conor Fallon et al.",
+      "abstract": "Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straight to answers. One reason is that the supervision needed to teach clinical reasoning is largely missing, because clinical notes record conclusions rather than th...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37309v1",
+      "url": "https://arxiv.org/abs/2611.37309v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37309v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+      "authors": "A. Orhun Gun",
+      "abstract": "To what degree does the convergence of two different LLMs on the same output signal accuracy? Multi-LLM consensus is widely used to automate data annotation and extraction tasks. This usually rests on the silent assumption that the models are independent, meaning that their errors are orthogonal. On...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37296v1",
+      "url": "https://arxiv.org/abs/2611.37296v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37296v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation",
+      "authors": "Koki Madono, Yuan Mingcheng, Edgar Simo-Serra",
+      "abstract": "Line art colorization is an important design application that has been extensively studied in recent years. Focusing on usability, most approaches have been developed for interactive use where colors are specified using user hints. However, collecting a large dataset of user hints for training is ch...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37315v1",
+      "url": "https://arxiv.org/abs/2611.37315v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37315v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Entropy Is Invariant, Codelength Is Not: Representation and Conditional Factorization in Neural Lossless Image Compression",
+      "authors": "ZiGuang Li, Lang Zheng, Yan Xu et al.",
+      "abstract": "The coding efficiency of neural lossless image compression is determined not only by the architecture of the probability model, but also by the prediction problem induced by the representation and conditional factorization. We investigate how invertible representations can improve coding efficiency ...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37312v1",
+      "url": "https://arxiv.org/abs/2611.37312v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37312v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising",
+      "authors": "Jasmeet Singh Bindra, Siddharth Panwar",
+      "abstract": "Deep neural denoisers for electrocardiography (ECG) and surface electromyography (sEMG) vary widely in parameter count, yet evaluations rarely isolate model capacity or establish whether reconstruction metrics predict downstream utility. Holding a depthwise-separable convolutional backbone and train...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37317v1",
+      "url": "https://arxiv.org/abs/2611.37317v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37317v1.pdf",
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
     {
       "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
       "authors": "Yu-Xiang Lin, Hung-yi Lee",
@@ -35,105 +121,6 @@
         "cs.CL"
       ],
       "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
-      "authors": "Thomas Merritt, Rasmus Dall, Felipe Espic et al.",
-      "abstract": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated. Whilst effective on lower fidelity speech, to achieve highly natural high fidelity speech we nee...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36094v1",
-      "url": "https://arxiv.org/abs/2611.36094v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36094v1.pdf",
-      "categories": [
-        "eess.AS",
-        "cs.CL",
-        "cs.SD"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
-      "authors": "Tianyu Peng, Yingzhuo Deng, Jiajun Zhang",
-      "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors suc...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36091v1",
-      "url": "https://arxiv.org/abs/2611.36091v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36091v1.pdf",
-      "categories": [
-        "cs.CL",
-        "eess.AS"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu et al.",
-      "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisi...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36088v1",
-      "url": "https://arxiv.org/abs/2611.36088v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36088v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers",
-      "authors": "Junzhao Huang, Tai Yu, Yiming Zhou et al.",
-      "abstract": "Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36084v1",
-      "url": "https://arxiv.org/abs/2611.36084v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36084v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
-      "authors": "Haibo Hu, Weilan Wang, Qiao Li et al.",
-      "abstract": "Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. We introduce TrailBlazer-R, an approxima...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36064v1",
-      "url": "https://arxiv.org/abs/2611.36064v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36064v1.pdf",
-      "categories": [
-        "cs.RO"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation",
-      "authors": "Changyu Liu, Qijin Song, Jingya Wang et al.",
-      "abstract": "Grounding ambiguous references such as ``bring me this one'' is challenging when similar objects are present and the target lies outside the robot's view. We present GazeSplat, a gaze--speech mobile manipulation framework that binds user gaze to persistent object instances in a shared metric 3D Gaus...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36051v1",
-      "url": "https://arxiv.org/abs/2611.36051v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36051v1.pdf",
-      "categories": [
-        "cs.RO"
-      ],
-      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
