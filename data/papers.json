@@ -3,67 +3,82 @@
   "count": 7,
   "items": [
     {
-      "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
-      "authors": "Jan Frick, Dennis Fast, Conor Fallon et al.",
-      "abstract": "Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straight to answers. One reason is that the supervision needed to teach clinical reasoning is largely missing, because clinical notes record conclusions rather than th...",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "authors": "Sohee Yang, Selcuk Gun, Nora Kassner et al.",
+      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor...",
       "venue": "arXiv",
       "date": "2026-11-27",
-      "arxiv_id": "2611.37309v1",
-      "url": "https://arxiv.org/abs/2611.37309v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37309v1.pdf",
+      "arxiv_id": "2611.37957v1",
+      "url": "https://arxiv.org/abs/2611.37957v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37957v1.pdf",
       "categories": [
-        "cs.CL",
         "cs.AI",
-        "cs.LG"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
-      "authors": "A. Orhun Gun",
-      "abstract": "To what degree does the convergence of two different LLMs on the same output signal accuracy? Multi-LLM consensus is widely used to automate data annotation and extraction tasks. This usually rests on the silent assumption that the models are independent, meaning that their errors are orthogonal. On...",
-      "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37296v1",
-      "url": "https://arxiv.org/abs/2611.37296v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37296v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "q-fin.GN"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation",
-      "authors": "Koki Madono, Yuan Mingcheng, Edgar Simo-Serra",
-      "abstract": "Line art colorization is an important design application that has been extensively studied in recent years. Focusing on usability, most approaches have been developed for interactive use where colors are specified using user hints. However, collecting a large dataset of user hints for training is ch...",
-      "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37315v1",
-      "url": "https://arxiv.org/abs/2611.37315v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37315v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.GR"
+        "cs.CL"
       ],
       "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Entropy Is Invariant, Codelength Is Not: Representation and Conditional Factorization in Neural Lossless Image Compression",
-      "authors": "ZiGuang Li, Lang Zheng, Yan Xu et al.",
-      "abstract": "The coding efficiency of neural lossless image compression is determined not only by the architecture of the probability model, but also by the prediction problem induced by the representation and conditional factorization. We investigate how invertible representations can improve coding efficiency ...",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "authors": "Anqi Li, Yijia Weng, Yang You et al.",
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs abou...",
       "venue": "arXiv",
       "date": "2026-11-27",
-      "arxiv_id": "2611.37312v1",
-      "url": "https://arxiv.org/abs/2611.37312v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37312v1.pdf",
+      "arxiv_id": "2611.37955v1",
+      "url": "https://arxiv.org/abs/2611.37955v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37955v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Native Position Reindexing for Sparse Attention",
+      "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li et al.",
+      "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37952v1",
+      "url": "https://arxiv.org/abs/2611.37952v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37952v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "authors": "Florian Hahlbohm, Linus Franke, Vladislav Golyanik et al.",
+      "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37956v1",
+      "url": "https://arxiv.org/abs/2611.37956v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37956v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "authors": "Jacob Lin, Simon Weber, Ronald Clark",
+      "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...",
+      "venue": "arXiv",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37954v1",
+      "url": "https://arxiv.org/abs/2611.37954v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37954v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -72,16 +87,17 @@
       "source": "arXiv"
     },
     {
-      "title": "Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising",
-      "authors": "Jasmeet Singh Bindra, Siddharth Panwar",
-      "abstract": "Deep neural denoisers for electrocardiography (ECG) and surface electromyography (sEMG) vary widely in parameter count, yet evaluations rarely isolate model capacity or establish whether reconstruction metrics predict downstream utility. Holding a depthwise-separable convolutional backbone and train...",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "authors": "Manush Sanchela, Pritam Anand",
+      "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing mode...",
       "venue": "arXiv",
       "date": "2026-11-27",
-      "arxiv_id": "2611.37317v1",
-      "url": "https://arxiv.org/abs/2611.37317v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37317v1.pdf",
+      "arxiv_id": "2611.37953v1",
+      "url": "https://arxiv.org/abs/2611.37953v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37953v1.pdf",
       "categories": [
-        "eess.SP",
+        "stat.ML",
+        "cs.AI",
         "cs.LG"
       ],
       "type": "ml",
@@ -89,36 +105,18 @@
       "source": "arXiv"
     },
     {
-      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
-      "authors": "Yu-Xiang Lin, Hung-yi Lee",
-      "abstract": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio ra...",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "authors": "Yaobo Liang, Lin Luo, Chengtang Yao et al.",
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...",
       "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36734v1",
-      "url": "https://arxiv.org/abs/2611.36734v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36734v1.pdf",
+      "date": "2026-11-27",
+      "arxiv_id": "2611.37948v1",
+      "url": "https://arxiv.org/abs/2611.37948v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37948v1.pdf",
       "categories": [
-        "cs.SD",
+        "cs.RO",
         "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
-      "authors": "Uygar Ege Kocakir, H. Fatih Ugurdag",
-      "abstract": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In five games in ChatGPT Voice, the assistant claimed to have chosen a number every time, contradicted its...",
-      "venue": "arXiv",
-      "date": "2026-11-26",
-      "arxiv_id": "2611.36717v1",
-      "url": "https://arxiv.org/abs/2611.36717v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.36717v1.pdf",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
+        "cs.CV"
       ],
       "type": "nlp",
       "badge": "arxiv",
