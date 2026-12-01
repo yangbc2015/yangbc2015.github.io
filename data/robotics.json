@@ -1,7 +1,99 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "count": 200,
   "items": [
+    {
+      "title": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
+      "summary": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
+      "url": "https://36kr.com/p/4087361074575753",
+      "date": "2026-12-01",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances su...",
+      "url": "https://arxiv.org/abs/2611.41908v1",
+      "date": "2026-11-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.41908v1",
+      "authors": "Xueyi Liu, Haozhe Cui et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and da...",
+      "url": "https://arxiv.org/abs/2611.41903v1",
+      "date": "2026-11-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.41903v1",
+      "authors": "Shu Han, Bohan Li et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+      "summary": "Control barrier certificates (CBCs) have been extensively studied for ordinary differential equation (ODE) systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC ...",
+      "url": "https://arxiv.org/abs/2611.41885v1",
+      "date": "2026-11-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.41885v1",
+      "authors": "Hongchao Zhang, Mohamad H. Kazma et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompt...",
+      "url": "https://arxiv.org/abs/2611.41846v1",
+      "date": "2026-11-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.41846v1",
+      "authors": "Zekai Li, Jiayi Yu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+      "summary": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must...",
+      "url": "https://arxiv.org/abs/2611.41803v1",
+      "date": "2026-11-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2611.41803v1",
+      "authors": "Hang Ye, Yuan Xu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[未来不远机器人创始人张翼：从做出来到卖出去 家庭 具 身 智 能 的商业化拐点 | 36氪 2026WISE商业之王大会",
       "summary": "[未来不远机器人创始人张翼：从做出来到卖出去 家庭 具 身 智 能 的商业化拐点 | 36氪 2026WISE商业之王大会",
@@ -126,10 +218,10 @@
       ]
     },
     {
-      "title": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
-      "summary": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
-      "url": "https://36kr.com/p/4087361074575753",
-      "date": "2026-11-29",
+      "title": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
+      "summary": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
+      "url": "https://36kr.com/p/4084600525073030",
+      "date": "2026-11-28",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -138,10 +230,23 @@
       ]
     },
     {
-      "title": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
-      "summary": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
-      "url": "https://36kr.com/p/4084600525073030",
-      "date": "2026-11-28",
+      "title": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
+      "summary": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
+      "url": "https://36kr.com/p/4087845245581955",
+      "date": "2026-11-27",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
+      "summary": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
+      "url": "https://36kr.com/p/4087797302606209",
+      "date": "2026-11-27",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -227,31 +332,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
-      "summary": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
-      "url": "https://36kr.com/p/4087845245581955",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
-      "summary": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
-      "url": "https://36kr.com/p/4087797302606209",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
       ]
     },
     {
@@ -2962,86 +3042,6 @@
       "type": "paper",
       "arxiv_id": "2611.08425v1",
       "authors": "Michal P. Podolinsky, Yunhao Yang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "T3R: Training-Free Two-Stage Token Refinement Towards Efficient and Robust VLA Models",
-      "summary": "Vision-Language-Action (VLA) models enable end-to-end robot control, but inference is increasingly expensive. Each decision processes hundreds of visual tokens, often across multiple cameras, leading to substantial computation while allowing irreleva...",
-      "url": "https://arxiv.org/abs/2611.08413v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.08413v1",
-      "authors": "Mohammed Hassan, Zhenyang Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Reversible Dynamics, Asymmetric Actions: Parking as a Trajectory-Level Affordance",
-      "summary": "Drivers are often told to back into a tight parking space, not drive in nose first. The advice looks paradoxical, because a slow car is dynamically reversible: reverse its speed and replay the steering backward, and it retraces a feasible path. Playe...",
-      "url": "https://arxiv.org/abs/2611.07965v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.07965v1",
-      "authors": "Adam Y. Shavit",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Time-Indexed Skill Success Models for Latency-Aware Skill Selection and Timing in Dynamic Manipulation",
-      "summary": "Robots that manipulate moving objects act on observations that are outdated when the chosen skill starts, and the best skill can change within a few hundred milliseconds. Skill competence models, however, predict success for a launch at the moment of...",
-      "url": "https://arxiv.org/abs/2611.07964v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.07964v1",
-      "authors": "Mohsen Omidi, Maria Chiara Leva et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving",
-      "summary": "World action models (WAMs) for autonomous driving couple the driving policy and the visual world model in a single generative network whose objectives are fixed post-training. Conditioning on a new driving objective requires retraining. We study ener...",
-      "url": "https://arxiv.org/abs/2611.07912v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.07912v1",
-      "authors": "Xiyan Su, Finn Rasmus Schäfer et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "XM4D: 4D Reconstruction through Certifiable Geometric Optimization",
-      "summary": "Accurate 4D reconstruction remains challenging: jointly estimating camera motion, scene geometry, and non-rigid deformation entails highly nonconvex optimization, making global optimality difficult to guarantee. We present XM4D, a framework for accur...",
-      "url": "https://arxiv.org/abs/2611.07902v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.07902v1",
-      "authors": "Haoyu Han, Jack Benarroch Jedlicki et al.",
       "tags": [
         "机器人学习",
         "研究论文",

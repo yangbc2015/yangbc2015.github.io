@@ -1,18 +1,69 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "count": 7,
   "items": [
     {
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "authors": "Sohee Yang, Selcuk Gun, Nora Kassner et al.",
-      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor...",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "authors": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
+      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete...",
       "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37957v1",
-      "url": "https://arxiv.org/abs/2611.37957v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37957v1.pdf",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41910v1",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41910v1.pdf",
       "categories": [
+        "cs.AI"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng et al.",
+      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...",
+      "venue": "arXiv",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41908v1",
+      "url": "https://arxiv.org/abs/2611.41908v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41908v1.pdf",
+      "categories": [
+        "cs.RO",
         "cs.AI",
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou et al.",
+      "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,...",
+      "venue": "arXiv",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41906v1",
+      "url": "https://arxiv.org/abs/2611.41906v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41906v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "authors": "Nasma Chaoui, Richard Khoury",
+      "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Met...",
+      "venue": "arXiv",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41884v1",
+      "url": "https://arxiv.org/abs/2611.41884v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41884v1.pdf",
+      "categories": [
         "cs.CL"
       ],
       "type": "benchmark",
@@ -20,65 +71,14 @@
       "source": "arXiv"
     },
     {
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "authors": "Anqi Li, Yijia Weng, Yang You et al.",
-      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs abou...",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "authors": "Xu He, Runqi Wang, Hejia Chen et al.",
+      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se...",
       "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37955v1",
-      "url": "https://arxiv.org/abs/2611.37955v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37955v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Native Position Reindexing for Sparse Attention",
-      "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li et al.",
-      "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that...",
-      "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37952v1",
-      "url": "https://arxiv.org/abs/2611.37952v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37952v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
-      "authors": "Florian Hahlbohm, Linus Franke, Vladislav Golyanik et al.",
-      "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...",
-      "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37956v1",
-      "url": "https://arxiv.org/abs/2611.37956v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37956v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
-      "authors": "Jacob Lin, Simon Weber, Ronald Clark",
-      "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...",
-      "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37954v1",
-      "url": "https://arxiv.org/abs/2611.37954v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37954v1.pdf",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41909v1",
+      "url": "https://arxiv.org/abs/2611.41909v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41909v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -87,17 +87,15 @@
       "source": "arXiv"
     },
     {
-      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-      "authors": "Manush Sanchela, Pritam Anand",
-      "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing mode...",
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "authors": "Iris Liao, Maximilian Krahn, Emre Ulusoy et al.",
+      "abstract": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used f...",
       "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37953v1",
-      "url": "https://arxiv.org/abs/2611.37953v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37953v1.pdf",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41894v1",
+      "url": "https://arxiv.org/abs/2611.41894v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41894v1.pdf",
       "categories": [
-        "stat.ML",
-        "cs.AI",
         "cs.LG"
       ],
       "type": "ml",
@@ -105,20 +103,19 @@
       "source": "arXiv"
     },
     {
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "authors": "Yaobo Liang, Lin Luo, Chengtang Yao et al.",
-      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...",
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "authors": "Shu Han, Bohan Li, Shuaiwei Wang et al.",
+      "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have b...",
       "venue": "arXiv",
-      "date": "2026-11-27",
-      "arxiv_id": "2611.37948v1",
-      "url": "https://arxiv.org/abs/2611.37948v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37948v1.pdf",
+      "date": "2026-11-30",
+      "arxiv_id": "2611.41903v1",
+      "url": "https://arxiv.org/abs/2611.41903v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41903v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
-      "type": "nlp",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
