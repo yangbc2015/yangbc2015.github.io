@@ -1,12 +1,155 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "count": 200,
   "items": [
+    {
+      "title": "WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requi...",
+      "url": "https://arxiv.org/abs/2612.02446v1",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.02446v1",
+      "authors": "Xi Lin, Zhixu Li et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+      "summary": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, ...",
+      "url": "https://arxiv.org/abs/2612.02438v1",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.02438v1",
+      "authors": "Like Liu, Shriram Damodaran et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
+      "summary": "Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progress and reground the relevant objects as their role...",
+      "url": "https://arxiv.org/abs/2612.02433v1",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.02433v1",
+      "authors": "Daniel Ekpo, Pranav Puranik et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+      "summary": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general ...",
+      "url": "https://arxiv.org/abs/2612.02385v1",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.02385v1",
+      "authors": "Weiwei Gu, Prabin Kumar Rath et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach",
+      "summary": "We propose a multi-environment motion-teaching approach for a robotic auto-photographing system designed to replicate an inspector's viewpoint during remote visual inspection of train bogies. The system utilizes a head-mounted device (HMD) to record ...",
+      "url": "https://arxiv.org/abs/2612.02379v1",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.02379v1",
+      "authors": "Nobuaki Aoki, Ryo Sakai",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
       "summary": "[36氪首发丨 具 身 智 能 公司获清科产投等数亿投资，机器人已投入真实商业作业",
       "url": "https://36kr.com/p/4087361074575753",
       "date": "2026-12-01",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "锚定商业闭环，前地平线、爱芯元智高管龚惠民创立具身企业观界启策",
+      "summary": "锚定商业闭环，前地平线、爱芯元智高管龚惠民创立具身企业观界启策",
+      "url": "https://36kr.com/p/4093146566115849",
+      "date": "2026-11-30",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "退GPU、减员、转型、省coding费…具身智能公司过冬姿态大赏。",
+      "summary": "退GPU、减员、转型、省coding费…具身智能公司过冬姿态大赏。",
+      "url": "https://36kr.com/p/4093059535897350",
+      "date": "2026-11-30",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "通用大模型已经能看着相机画面，决定机械臂下一步怎么动。对机器人厂商来说，这改变了交付以后的生意，过去工厂要给一台机械臂换活，往往得请熟悉设备的工程师重新编程。",
+      "summary": "通用大模型已经能看着相机画面，决定机械臂下一步怎么动。对机器人厂商来说，这改变了交付以后的生意，过去工厂要给一台机械臂换活，往往得请熟悉设备的工程师重新编程。",
+      "url": "https://36kr.com/p/4092005543794566",
+      "date": "2026-11-30",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "机械臂"
+      ]
+    },
+    {
+      "title": "在刚刚落幕的2026世界机器人大会期间，一场聚焦商业化的深度对话顺利举办。",
+      "summary": "在刚刚落幕的2026世界机器人大会期间，一场聚焦商业化的深度对话顺利举办。",
+      "url": "https://36kr.com/p/4091873560630917",
+      "date": "2026-11-30",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "未来不远机器人张翼分享家庭机器人商业化实践思考",
+      "summary": "未来不远机器人张翼分享家庭机器人商业化实践思考",
+      "url": "https://36kr.com/p/4091888459037321",
+      "date": "2026-11-30",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -2892,156 +3035,6 @@
       "type": "paper",
       "arxiv_id": "2611.09376v1",
       "authors": "Jusheng Zhang, Keze Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Horizon-Coupled Obstacle Guidance for Relative-Action Diffusion Policies",
-      "summary": "Real-world robot deployment requires adapting learned policies to unseen obstacles without collecting new demonstrations or retraining. Existing policy-level guidance often applies obstacle corrections independently at individual horizon steps, which...",
-      "url": "https://arxiv.org/abs/2611.09340v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09340v1",
-      "authors": "Guangyuan Wang, Haishan Xia et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "MDF++: Visuo-Tactile World Action Model with End-to-end Representation Learning",
-      "summary": "Recently, world-action models (WAMs) have emerged as a powerful framework for robot manipulation. By jointly modeling action generation and future observation prediction, WAMs can act and anticipate the outcomes of the actions. However, existing WAMs...",
-      "url": "https://arxiv.org/abs/2611.09293v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09293v1",
-      "authors": "Zixuan Huang, Jinhao Yu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Task-Driven Closed-Loop Design Optimization of Passively Morphing Quadrotors for Contact-Mediated Narrow Gap Traversal",
-      "summary": "Aerial robots operating in cluttered environments may encounter openings narrower than their nominal width. Existing passively morphing drones reduce their width upon traversal, but they typically involve human-made designs, which can struggle to fin...",
-      "url": "https://arxiv.org/abs/2611.09272v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09272v1",
-      "authors": "Etor Arza, Luca Girardi et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[这 20 家机器人公司，吃掉了 具 身 智 能 融资的半壁江山",
-      "summary": "[这 20 家机器人公司，吃掉了 具 身 智 能 融资的半壁江山",
-      "url": "https://36kr.com/p/4053825059574656",
-      "date": "2026-11-06",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "2026Q3具身智能观察：行业阶段性调整，需深挖价值",
-      "summary": "2026Q3具身智能观察：行业阶段性调整，需深挖价值",
-      "url": "https://36kr.com/p/4056615759680648",
-      "date": "2026-11-05",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "数采爆单，具身大脑公司慌了。",
-      "summary": "数采爆单，具身大脑公司慌了。",
-      "url": "https://36kr.com/p/4056188657275785",
-      "date": "2026-11-05",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "OopsieRecover: Learning Transferable VLA Corrections from Semantic Interventions",
-      "summary": "Vision-Language-Action (VLA) models can perform a wide range of robotic manipulation tasks, but often fail during deployment. Teaching them to recover from these failures requires substantial corrective data: existing approaches learn to recover from...",
-      "url": "https://arxiv.org/abs/2611.08462v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.08462v1",
-      "authors": "Arpit Bahety, Skand Peri et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Latent RL Priors for Data-Efficient Dexterous Manipulation",
-      "summary": "Learning dexterous manipulation from limited visual demonstrations is challenging because policies must acquire both perceptual grounding and precise control, while reinforcement learning (RL) in simulation can acquire rich control behaviors from lar...",
-      "url": "https://arxiv.org/abs/2611.08458v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.08458v1",
-      "authors": "Yixiao Wang, Peiyi Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
-      "summary": "Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive ...",
-      "url": "https://arxiv.org/abs/2611.08449v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.08449v1",
-      "authors": "Yu-Cheng Chou, Shihao Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing",
-      "summary": "Vision-Language-Action models (VLAs) enable general-purpose embodied intelligence, but their performance is brittle under distribution shift, where unanticipated failures can damage equipment or endanger people. Deploying VLAs in real-world systems t...",
-      "url": "https://arxiv.org/abs/2611.08425v1",
-      "date": "2026-11-05",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.08425v1",
-      "authors": "Michal P. Podolinsky, Yunhao Yang et al.",
       "tags": [
         "机器人学习",
         "研究论文",

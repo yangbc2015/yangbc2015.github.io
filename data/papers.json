@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-01",
-  "count": 6,
+  "last_updated": "2026-12-02",
+  "count": 8,
   "items": [
     {
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "authors": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
-      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete...",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "authors": "John Lau, Ziheng Tan, Chenyu Lu et al.",
+      "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41910v1",
-      "url": "https://arxiv.org/abs/2611.41910v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41910v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02456v1",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02456v1.pdf",
       "categories": [
         "cs.AI"
       ],
@@ -19,66 +19,68 @@
       "source": "arXiv"
     },
     {
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng et al.",
-      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "authors": "Xi Lin, Zhixu Li, Wenqian Zhang et al.",
+      "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41908v1",
-      "url": "https://arxiv.org/abs/2611.41908v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41908v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02446v1",
+      "url": "https://arxiv.org/abs/2612.02446v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02446v1.pdf",
       "categories": [
         "cs.RO",
         "cs.AI",
-        "cs.CV"
+        "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou et al.",
-      "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,...",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al.",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41906v1",
-      "url": "https://arxiv.org/abs/2611.41906v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41906v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02442v1",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02442v1.pdf",
       "categories": [
-        "cs.LG",
         "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.SE"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-      "authors": "Nasma Chaoui, Richard Khoury",
-      "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Met...",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": "Caroline Choi, Neil Band, Nick Rui et al.",
+      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with har...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41884v1",
-      "url": "https://arxiv.org/abs/2611.41884v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41884v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02437v1",
+      "url": "https://arxiv.org/abs/2612.02437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02437v1.pdf",
       "categories": [
-        "cs.CL"
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
       ],
-      "type": "benchmark",
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-      "authors": "Xu He, Runqi Wang, Hejia Chen et al.",
-      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se...",
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "authors": "Yufei Deng, Youmin Zhang, Junchao Yuan et al.",
+      "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41909v1",
-      "url": "https://arxiv.org/abs/2611.41909v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41909v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02457v1",
+      "url": "https://arxiv.org/abs/2612.02457v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02457v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -87,18 +89,51 @@
       "source": "arXiv"
     },
     {
-      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-      "authors": "Iris Liao, Maximilian Krahn, Emre Ulusoy et al.",
-      "abstract": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used f...",
+      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "authors": "Runyi Yang, Mengjiao Ma, Letian Shi et al.",
+      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and struc...",
       "venue": "arXiv",
-      "date": "2026-11-30",
-      "arxiv_id": "2611.41894v1",
-      "url": "https://arxiv.org/abs/2611.41894v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41894v1.pdf",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02454v1",
+      "url": "https://arxiv.org/abs/2612.02454v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02454v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "authors": "Ruixiang Zhang",
+      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL met...",
+      "venue": "arXiv",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02448v1",
+      "url": "https://arxiv.org/abs/2612.02448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02448v1.pdf",
       "categories": [
         "cs.LG"
       ],
       "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+      "authors": "Like Liu, Shriram Damodaran, Soumyaratna Debnath et al.",
+      "abstract": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this ...",
+      "venue": "arXiv",
+      "date": "2026-12-01",
+      "arxiv_id": "2612.02438v1",
+      "url": "https://arxiv.org/abs/2612.02438v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02438v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
