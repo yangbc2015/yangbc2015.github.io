@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-02",
-  "count": 8,
+  "count": 5,
   "items": [
     {
       "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
@@ -69,54 +69,6 @@
         "cs.LG"
       ],
       "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MARS: Segment Anything via Correspondence Matching",
-      "authors": "Yufei Deng, Youmin Zhang, Junchao Yuan et al.",
-      "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the...",
-      "venue": "arXiv",
-      "date": "2026-12-01",
-      "arxiv_id": "2612.02457v1",
-      "url": "https://arxiv.org/abs/2612.02457v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02457v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
-      "authors": "Runyi Yang, Mengjiao Ma, Letian Shi et al.",
-      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and struc...",
-      "venue": "arXiv",
-      "date": "2026-12-01",
-      "arxiv_id": "2612.02454v1",
-      "url": "https://arxiv.org/abs/2612.02454v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02454v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "authors": "Ruixiang Zhang",
-      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL met...",
-      "venue": "arXiv",
-      "date": "2026-12-01",
-      "arxiv_id": "2612.02448v1",
-      "url": "https://arxiv.org/abs/2612.02448v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02448v1.pdf",
-      "categories": [
-        "cs.LG"
-      ],
-      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
