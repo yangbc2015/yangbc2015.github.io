@@ -1,7 +1,150 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "count": 200,
   "items": [
+    {
+      "title": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+      "summary": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+      "url": "https://36kr.com/p/4096298265723396",
+      "date": "2026-12-03",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+      "summary": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4096227081356040",
+      "date": "2026-12-03",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchm...",
+      "url": "https://arxiv.org/abs/2612.04362v1",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.04362v1",
+      "authors": "Chengyang Li, Bai Xu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, ...",
+      "url": "https://arxiv.org/abs/2612.04361v1",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.04361v1",
+      "authors": "Qixin Xiao, Zhengjie Xu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "summary": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentri...",
+      "url": "https://arxiv.org/abs/2612.04358v1",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.04358v1",
+      "authors": "Yinxi Wang, Yiming Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horiz...",
+      "url": "https://arxiv.org/abs/2612.04360v1",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.04360v1",
+      "authors": "Guian Fang, Hai Ci et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Praxis-1: From Video Pretraining to Robot Control",
+      "summary": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future th...",
+      "url": "https://arxiv.org/abs/2612.04352v1",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.04352v1",
+      "authors": "Aarush Gupta, Anastasis Germanidis et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "WISE2026具身智能文商旅分会场探讨机器人落地",
+      "summary": "WISE2026具身智能文商旅分会场探讨机器人落地",
+      "url": "https://36kr.com/p/4094570971972360",
+      "date": "2026-12-01",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "WISE2026论坛嘉宾共探物流具身智能落地与前景",
+      "summary": "WISE2026论坛嘉宾共探物流具身智能落地与前景",
+      "url": "https://36kr.com/p/4093524118422281",
+      "date": "2026-12-01",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身智能圆桌：探讨从技术炫技到落地可用的行业路径",
+      "summary": "具身智能圆桌：探讨从技术炫技到落地可用的行业路径",
+      "url": "https://36kr.com/p/4093381477106441",
+      "date": "2026-12-01",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
     {
       "title": "WASD: Writing Agents Steer Dreams",
       "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requi...",
@@ -2879,162 +3022,6 @@
       "type": "paper",
       "arxiv_id": "2611.11438v1",
       "authors": "Yiming Sun, Mi Zhang",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Single-Radar Bilateral 3D Near-Field Imaging for Mobile Robots",
-      "summary": "Mobile robots operating in homes need reliable 3D perception of nearby furniture and surrounding structures, yet recovering this information on both sides of the robot's path with a single forward-mounted millimeter-wave radar remains challenging bec...",
-      "url": "https://arxiv.org/abs/2611.11296v1",
-      "date": "2026-11-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.11296v1",
-      "authors": "Yingqi Wang, Tingwei Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Cable construction effects on the lateral forces and wakes of helically stranded cables under oblique inflow",
-      "summary": "Helically stranded cables in aerial towing systems experience oblique inflow, but are often modeled as smooth cylinders, neglecting three-dimensional cross-stream coupling and surface texture. We perform large-eddy simulations and spectral proper ort...",
-      "url": "https://arxiv.org/abs/2611.11286v1",
-      "date": "2026-11-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.11286v1",
-      "authors": "Tielin Ma, Junlin Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "从课程开发到实验室共建，机器人企业如何布局教育市场？",
-      "summary": "从课程开发到实验室共建，机器人企业如何布局教育市场？",
-      "url": "https://36kr.com/p/4056842741027714",
-      "date": "2026-11-06",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "On Agentic Manipulation Policies",
-      "summary": "Recent work on robot manipulation has focused on specialist policies trained on demonstrations. We show that generalist AI models can control manipulators more reliably than specialist policies such as vision-language-action models (VLAs) and world-a...",
-      "url": "https://arxiv.org/abs/2611.09892v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09892v1",
-      "authors": "Chen Chen, Omid Bagherieh et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Scenario Orchestration for Closed-loop Policy Evaluation of Autonomous Driving",
-      "summary": "Scenario-based simulation is central to evaluating autonomous-driving policies, but a scenario scripted before execution (i.e., with predetermined, fixed actor routes and speeds) may not preserve its intended interaction once the tested ego policy re...",
-      "url": "https://arxiv.org/abs/2611.09888v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09888v1",
-      "authors": "Frieda Rong, Zhaoyue Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Locating Contact on Tendon-Driven Continuum Robots From Tendon Measurements Alone via Constrained Moving Horizon Estimation",
-      "summary": "Tendon-driven continuum robots can reach through constrained spaces, but contact along their bodies is invisible to the sensors at their motors. We show that this is a structural limitation rather than a tuning problem: the map from contact forces to...",
-      "url": "https://arxiv.org/abs/2611.09877v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09877v1",
-      "authors": "Haitham El-Hussieny",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation",
-      "summary": "Loco-manipulation, which requires mobile manipulators to coordinate locomotion and manipulation over long horizons, is a key capability for large-object rearrangement in applications such as service robotics and warehouse automation. Despite recent p...",
-      "url": "https://arxiv.org/abs/2611.09864v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09864v1",
-      "authors": "Xun Tu, Minghao Zou et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Computer-Use Agents Are Embodied Generalists",
-      "summary": "In many areas of AI, general-purpose models have increasingly replaced handcrafted methods and specialized architectures. We argue that embodied AI is poised for a similar shift. Our key claim is that embodied tasks can be formulated as interaction w...",
-      "url": "https://arxiv.org/abs/2611.09847v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09847v1",
-      "authors": "Pranjal Aggarwal, Sean Welleck",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Mechanical Interaction Sensing for Robotic Kiwifruit Handling with an Optoelectronic Soft Suction Cup",
-      "summary": "Robotic handling of delicate fruit benefits from compliant contact and quantitative sensing of the mechanical interaction at the end-effector. This study investigates an optoelectronic soft suction cup with a kiwifruit-specific bicomponent design for...",
-      "url": "https://arxiv.org/abs/2611.09468v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09468v1",
-      "authors": "Romina Adhami, Ebrahim Shahabi et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Can LLMs Debug Robots by Editing Their Weights?",
-      "summary": "A language model can repair a robot policy's lexical instruction grounding by editing just 65 token-embedding rows. We bring weight-space programming to robot foundation policies: GPT-6 Astra reads weights and uses a CPU workspace and budgeted simula...",
-      "url": "https://arxiv.org/abs/2611.09376v1",
-      "date": "2026-11-06",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.09376v1",
-      "authors": "Jusheng Zhang, Keze Wang et al.",
       "tags": [
         "机器人学习",
         "研究论文",

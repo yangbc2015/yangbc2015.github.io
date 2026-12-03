@@ -5,6 +5,30 @@
   "models": [
     {
       "rank": 1,
+      "model": "minimax-m4",
+      "organization": "minimax",
+      "price_prompt": "0.0000008",
+      "price_completion": "0.0000031",
+      "context_length": 1000000
+    },
+    {
+      "rank": 2,
+      "model": "flint-latest:free",
+      "organization": "~recursive",
+      "price_prompt": "0",
+      "price_completion": "0",
+      "context_length": 262144
+    },
+    {
+      "rank": 3,
+      "model": "flint-v1.1:free",
+      "organization": "recursive",
+      "price_prompt": "0",
+      "price_completion": "0",
+      "context_length": 262144
+    },
+    {
+      "rank": 4,
       "model": "glm-5.4",
       "organization": "z-ai",
       "price_prompt": "0.0000014",
@@ -12,7 +36,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 2,
+      "rank": 5,
       "model": "ergo-1.0",
       "organization": "amazon",
       "price_prompt": "0.000001",
@@ -20,7 +44,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 3,
+      "rank": 6,
       "model": "toolcall:free",
       "organization": "scaledown",
       "price_prompt": "0",
@@ -28,7 +52,7 @@
       "context_length": 1000000
     },
     {
-      "rank": 4,
+      "rank": 7,
       "model": "gemini-hydrogen-latest",
       "organization": "~google",
       "price_prompt": "0.0000015",
@@ -36,7 +60,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 5,
+      "rank": 8,
       "model": "gemini-carbon-latest",
       "organization": "~google",
       "price_prompt": "0.000004",
@@ -44,7 +68,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 6,
+      "rank": 9,
       "model": "gemini-neon-latest",
       "organization": "~google",
       "price_prompt": "0.000003",
@@ -52,7 +76,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 7,
+      "rank": 10,
       "model": "kimi-pro-latest",
       "organization": "~moonshotai",
       "price_prompt": "0.0000002403",
@@ -60,15 +84,15 @@
       "context_length": 1048576
     },
     {
-      "rank": 8,
+      "rank": 11,
       "model": "step-5",
       "organization": "stepfun",
       "price_prompt": "0.000001",
       "price_completion": "0.0000027",
-      "context_length": 1000000
+      "context_length": 1048576
     },
     {
-      "rank": 9,
+      "rank": 12,
       "model": "lingsante-3.1-air-vl",
       "organization": "inclusionai",
       "price_prompt": "0.00000006",
@@ -76,7 +100,7 @@
       "context_length": 131072
     },
     {
-      "rank": 10,
+      "rank": 13,
       "model": "ling-3.2-air",
       "organization": "inclusionai",
       "price_prompt": "0.0000005",
@@ -84,7 +108,7 @@
       "context_length": 262144
     },
     {
-      "rank": 11,
+      "rank": 14,
       "model": "solar-mini-4-5",
       "organization": "upstage",
       "price_prompt": "0.00000001",
@@ -92,36 +116,12 @@
       "context_length": 524288
     },
     {
-      "rank": 12,
+      "rank": 15,
       "model": "solar-pro-4-contributor",
       "organization": "upstage",
       "price_prompt": "0.00000009",
       "price_completion": "0.00000036",
       "context_length": 524288
-    },
-    {
-      "rank": 13,
-      "model": "mimo-v2.6-flash-mopd",
-      "organization": "xiaomi",
-      "price_prompt": "0.00000025",
-      "price_completion": "0.0000005",
-      "context_length": 1048576
-    },
-    {
-      "rank": 14,
-      "model": "inkling-2-mini",
-      "organization": "thinkingmachines",
-      "price_prompt": "0.00000006",
-      "price_completion": "0.00000024",
-      "context_length": 1048576
-    },
-    {
-      "rank": 15,
-      "model": "daisyrose-27b",
-      "organization": "radixark",
-      "price_prompt": "0.00000015",
-      "price_completion": "0.000001875",
-      "context_length": 262144
     }
   ]
 }
