@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "count": 200,
   "items": [
+    {
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set o...",
+      "url": "https://arxiv.org/abs/2612.06316v1",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.06316v1",
+      "authors": "Haodi Weng, Bohan Li et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as att...",
+      "url": "https://arxiv.org/abs/2612.06308v1",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.06308v1",
+      "authors": "Ziyao Shangguan, Ann Song et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "summary": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints ...",
+      "url": "https://arxiv.org/abs/2612.06306v1",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.06306v1",
+      "authors": "Zuhao Liu, Tolga Birdal",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Agentic Policies: A Tutorial",
+      "summary": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than lan...",
+      "url": "https://arxiv.org/abs/2612.06301v1",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.06301v1",
+      "authors": "Benjamin A. Christie, Simon Stepputtis et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existi...",
+      "url": "https://arxiv.org/abs/2612.06297v1",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.06297v1",
+      "authors": "Mingfei Chen, Amrita Mazumdar et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
       "summary": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
@@ -24,6 +104,32 @@
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
+      "summary": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
+      "url": "https://36kr.com/p/4096151882007304",
+      "date": "2026-12-02",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "WISE2026具身智能产业联盟嘉宾共探行业发展",
+      "summary": "WISE2026具身智能产业联盟嘉宾共探行业发展",
+      "url": "https://36kr.com/p/4093440076268034",
+      "date": "2026-12-02",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2910,118 +3016,6 @@
       "type": "paper",
       "arxiv_id": "2611.12885v1",
       "authors": "Heng Fang, Zehui Guo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "SWAM: Scaling World Action Models with Cross-Modal Alignment",
-      "summary": "World action models jointly predict video and actions conditioned on language. Existing studies focus primarily on architectures and training mechanisms, typically treating language-video alignment acquired through video pretraining as an established...",
-      "url": "https://arxiv.org/abs/2611.12870v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.12870v1",
-      "authors": "Yu Zhou, Xinyuan Xia et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander",
-      "summary": "Soft powered descent landings are becoming evermore important in the field of space exploration and scientific advancement, because of their ability to deliver mission critical payloads, both highly accurately and safely. The high efficiency restrict...",
-      "url": "https://arxiv.org/abs/2611.12824v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.12824v1",
-      "authors": "George Nehma, Patrick Quinn et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation",
-      "summary": "In ultrasound-guided femoral access, probe pressure deforms the tissue and changes the vascular anatomy a robot observes. A simulator must reproduce these mechanics fast enough for robotic interaction, yet the computational effort needed for a clinic...",
-      "url": "https://arxiv.org/abs/2611.12818v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.12818v1",
-      "authors": "Amit Manicka, Laurent Coulon et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
-      "summary": "Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still at a relatively early stage of...",
-      "url": "https://arxiv.org/abs/2611.12806v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.12806v1",
-      "authors": "Bing Han, Yichuan Peng et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Beyond Memory Limits: A Hierarchical Spatio-Temporal Map Representation for Large-Scale 3D Autonomous Exploration",
-      "summary": "Autonomous UAV exploration is increasingly used for large-scale surveying and inspection in inaccessible or disaster-affected environments, where onboard memory and computational resources are often severely constrained. Most existing UAV exploration...",
-      "url": "https://arxiv.org/abs/2611.11489v1",
-      "date": "2026-11-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.11489v1",
-      "authors": "Yizhe Zhang, Jianping Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Off-Policy RL with Online Inference Tuning: My Solution to the CoRL 2026 RoboEval Challenge",
-      "summary": "The CoRL 2026 RoboEval challenge has eight bimanual tasks, and it ranks a policy not only on whether it succeeds but on how: every stage of the task, done safely, efficiently and with both arms in coordination, scored against human demonstrations. My...",
-      "url": "https://arxiv.org/abs/2611.11464v1",
-      "date": "2026-11-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.11464v1",
-      "authors": "Ilia Larchenko",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary",
-      "summary": "Advances in spatial understanding have enabled frontier models to power coding agents that control a real robot arm zero-shot and end-to-end, without task-specific demonstrations or retraining. This brings two new safety challenges. First, the extens...",
-      "url": "https://arxiv.org/abs/2611.11438v1",
-      "date": "2026-11-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.11438v1",
-      "authors": "Yiming Sun, Mi Zhang",
       "tags": [
         "机器人学习",
         "研究论文",
