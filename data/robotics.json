@@ -1,7 +1,56 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "count": 200,
   "items": [
+    {
+      "title": "[「具身至临 开放无界」2026长三角 具 身 智 能 产业开放合作大会在杭州临平算力小镇举行",
+      "summary": "[「具身至临 开放无界」2026长三角 具 身 智 能 产业开放合作大会在杭州临平算力小镇举行",
+      "url": "https://36kr.com/p/4097997802571011",
+      "date": "2026-12-05",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "[火热报名中！第五届中国机器人产业大会暨2026深圳湾 具 身 智 能 生态大会将于12月深圳盛大启幕",
+      "summary": "[火热报名中！第五届中国机器人产业大会暨2026深圳湾 具 身 智 能 生态大会将于12月深圳盛大启幕",
+      "url": "https://36kr.com/p/4097284316251143",
+      "date": "2026-12-05",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+      "summary": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+      "url": "https://36kr.com/p/4096298265723396",
+      "date": "2026-12-05",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+      "summary": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4096227081356040",
+      "date": "2026-12-05",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
     {
       "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
       "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set o...",
@@ -83,33 +132,9 @@
       ]
     },
     {
-      "title": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
-      "summary": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
-      "url": "https://36kr.com/p/4096298265723396",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-      "summary": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4096227081356040",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
-      "summary": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
-      "url": "https://36kr.com/p/4096151882007304",
+      "title": "WISE2026具身智能产业联盟嘉宾共探行业发展",
+      "summary": "WISE2026具身智能产业联盟嘉宾共探行业发展",
+      "url": "https://36kr.com/p/4093440076268034",
       "date": "2026-12-02",
       "source": "36氪",
       "category": "具身智能",
@@ -120,9 +145,9 @@
       ]
     },
     {
-      "title": "WISE2026具身智能产业联盟嘉宾共探行业发展",
-      "summary": "WISE2026具身智能产业联盟嘉宾共探行业发展",
-      "url": "https://36kr.com/p/4093440076268034",
+      "title": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
+      "summary": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
+      "url": "https://36kr.com/p/4096151882007304",
       "date": "2026-12-02",
       "source": "36氪",
       "category": "具身智能",
@@ -2988,38 +3013,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation",
-      "summary": "Decision making in multi-agent and multi-robot systems often involves discrete decision variables, leading to NP-hard combinatorial optimization problems that must be solved within seconds for near real-time implementation. Denoising diffusion has em...",
-      "url": "https://arxiv.org/abs/2611.13382v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.13382v1",
-      "authors": "Haejoon Lee, Thomas Marshall Vielmetti et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "World In-Context Learning for Agentic Robot Manipulation",
-      "summary": "Trained action policies write manipulation skill into network weights, tying what is learned to the distribution it is learned from. In-context learning (ICL) avoids this coupling but has not matched trained policies, because a demonstration recorded...",
-      "url": "https://arxiv.org/abs/2611.12885v1",
-      "date": "2026-11-09",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.12885v1",
-      "authors": "Heng Fang, Zehui Guo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:34:01.941802+00:00",
+  "last_updated": "2026-12-05T00:31:01.738192+00:00",
   "source": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/leaderboards/models",
   "description": "综合AI模型性能排行榜，基于智能指数、价格、输出速度、上下文窗口等多维度指标对模型进行评测。",
@@ -30,6 +30,18 @@
     },
     {
       "rank": 14,
+      "model": "MiniMax",
+      "organization": "Unknown",
+      "intelligence_index": 0,
+      "price_per_1m_tokens": 0,
+      "speed_tokens_per_sec": 0,
+      "context_window": 0,
+      "trend": "same",
+      "is_open_weights": false,
+      "icon": "🤖"
+    },
+    {
+      "rank": 15,
       "model": "Kimi K3.1 Pro",
       "organization": "Moonshot",
       "intelligence_index": 0,
@@ -41,7 +53,7 @@
       "icon": "🎯"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "Qwen4 Max",
       "organization": "Alibaba",
       "intelligence_index": 0,
