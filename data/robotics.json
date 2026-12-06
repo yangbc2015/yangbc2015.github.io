@@ -52,6 +52,32 @@
       ]
     },
     {
+      "title": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
+      "summary": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
+      "url": "https://36kr.com/p/4097997802571011",
+      "date": "2026-12-04",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
+      "summary": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
+      "url": "https://36kr.com/p/4097633843107461",
+      "date": "2026-12-04",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
       "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set o...",
       "url": "https://arxiv.org/abs/2612.06316v1",
@@ -2973,38 +2999,6 @@
       "type": "paper",
       "arxiv_id": "2611.14414v1",
       "authors": "Avinash Singh, Manish Saroya et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments",
-      "summary": "End-to-end navigation in cluttered environments relies on compact visual representations to support collision avoidance and goal-directed motion. Existing methods typically learn these representations jointly with the policy or through observation re...",
-      "url": "https://arxiv.org/abs/2611.13499v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.13499v1",
-      "authors": "Hanyu Jin, Kenji Shimada",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Route-Time Conflict Maps for Cooperative End-to-End Autonomous Driving",
-      "summary": "Existing cooperative end-to-end driving works at Class A (status-sharing) of the SAE J3216 classes of cooperative driving automation (CDA): vehicles exchange what they perceive, not what they intend, so each plans alone when to go, which limits coope...",
-      "url": "https://arxiv.org/abs/2611.13494v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.13494v1",
-      "authors": "Haohua Que, Mingkai Liu et al.",
       "tags": [
         "机器人学习",
         "研究论文",
