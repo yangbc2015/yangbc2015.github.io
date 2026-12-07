@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "count": 200,
   "items": [
     {
@@ -64,6 +64,86 @@
       ]
     },
     {
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop executio...",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.07980v1",
+      "authors": "Jaden Park, Yiqun Mei et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "A Simple World Action Model",
+      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future ima...",
+      "url": "https://arxiv.org/abs/2612.07966v1",
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.07966v1",
+      "authors": "Haodong Li, Shaoteng Liu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model...",
+      "url": "https://arxiv.org/abs/2612.07941v1",
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.07941v1",
+      "authors": "Dongwon Kim, Yeho Gwon et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+      "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current method...",
+      "url": "https://arxiv.org/abs/2612.07939v1",
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.07939v1",
+      "authors": "Ibrahim Ibrahim, Wilm Decré et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "summary": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introdu...",
+      "url": "https://arxiv.org/abs/2612.07934v1",
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.07934v1",
+      "authors": "Junyi Zhang, Wenli Xiao et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
       "summary": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
       "url": "https://36kr.com/p/4097997802571011",
@@ -81,6 +161,45 @@
       "summary": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
       "url": "https://36kr.com/p/4097633843107461",
       "date": "2026-12-04",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "头部大模型公司集体布局具身智能新赛道",
+      "summary": "头部大模型公司集体布局具身智能新赛道",
+      "url": "https://36kr.com/p/4097282559645312",
+      "date": "2026-12-03",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "2026深圳湾具身智能生态大会12月21-22日深圳启幕",
+      "summary": "2026深圳湾具身智能生态大会12月21-22日深圳启幕",
+      "url": "https://36kr.com/p/4097284316251143",
+      "date": "2026-12-03",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "替人，正在反噬具身智能。",
+      "summary": "替人，正在反噬具身智能。",
+      "url": "https://36kr.com/p/4096318115775235",
+      "date": "2026-12-03",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -167,45 +286,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "头部大模型公司集体布局具身智能新赛道",
-      "summary": "头部大模型公司集体布局具身智能新赛道",
-      "url": "https://36kr.com/p/4097282559645312",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "2026深圳湾具身智能生态大会12月21-22日深圳启幕",
-      "summary": "2026深圳湾具身智能生态大会12月21-22日深圳启幕",
-      "url": "https://36kr.com/p/4097284316251143",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "替人，正在反噬具身智能。",
-      "summary": "替人，正在反噬具身智能。",
-      "url": "https://36kr.com/p/4096318115775235",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     },
     {
@@ -2922,83 +3002,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "11月23-24日香港国际具身智能领袖峰会将在港启幕",
-      "summary": "11月23-24日香港国际具身智能领袖峰会将在港启幕",
-      "url": "https://36kr.com/p/4063344189297545",
-      "date": "2026-11-10",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies",
-      "summary": "Memory-augmented vision-language-action (VLA) policies are meant to remember what happened. Many of them, however, fill memory by time: they sample frames uniformly across the episode and stamp each frame with its time step. Because time passes even ...",
-      "url": "https://arxiv.org/abs/2611.14488v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14488v1",
-      "authors": "Chubin Zhang, Bo An",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "TanCRAFT: Context-Reasoned Anticipatory Feedback for Assembly Tasks",
-      "summary": "Preventing human error in physical assembly tasks requires assistance systems that can intervene before mistakes are made. This is especially challenging in settings where users are free to choose the construction order and correctness depends on the...",
-      "url": "https://arxiv.org/abs/2611.14470v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14470v1",
-      "authors": "Sassan Mokhtar, Lars Doorenbos et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "UGG: Unified Generative Geometry Model",
-      "summary": "Understanding 4D scenes is a core challenge in visual intelligence, requiring models to jointly capture scene geometry, appearance, and dynamics from partial observations. However, existing approaches are subdivided into feedforward models for direct...",
-      "url": "https://arxiv.org/abs/2611.14440v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14440v1",
-      "authors": "Amani Kiruga, Zhiyi Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge",
-      "summary": "We describe our solution for the 2026 BEHAVIOR Challenge: 100 long-horizon household tasks in the OmniGibson simulator. We placed 9th on the final leaderboard, the only independent team in the top 10. The core of the solution is a single vision-langu...",
-      "url": "https://arxiv.org/abs/2611.14432v1",
-      "date": "2026-11-10",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14432v1",
-      "authors": "Ilia Larchenko, Gleb Zarin et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]

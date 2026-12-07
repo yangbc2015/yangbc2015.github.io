@@ -1,51 +1,71 @@
 {
-  "last_updated": "2026-12-06",
-  "count": 8,
+  "last_updated": "2026-12-07",
+  "count": 7,
   "items": [
     {
-      "title": "Agentic Geometric Perception",
-      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki et al.",
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee et al.",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert act...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06322v1",
-      "url": "https://arxiv.org/abs/2612.06322v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06322v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07980v1",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07980v1.pdf",
       "categories": [
-        "cs.CV",
+        "cs.RO",
         "cs.AI"
       ],
-      "type": "vision",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.",
-      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "authors": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al.",
+      "abstract": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Curren...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06318v1",
-      "url": "https://arxiv.org/abs/2612.06318v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06318v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07943v1",
+      "url": "https://arxiv.org/abs/2612.07943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07943v1.pdf",
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Linear? Representation? Hypothesis?",
-      "authors": "Benjamin Heinzerling, Kentaro Inui",
-      "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and def...",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "authors": "Amartya Hatua",
+      "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstructi...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06321v1",
-      "url": "https://arxiv.org/abs/2612.06321v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06321v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07921v1",
+      "url": "https://arxiv.org/abs/2612.07921v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07921v1.pdf",
       "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+      "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and cau...",
+      "venue": "arXiv",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07896v1",
+      "url": "https://arxiv.org/abs/2612.07896v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07896v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
         "cs.CL"
       ],
       "type": "nlp",
@@ -53,32 +73,16 @@
       "source": "arXiv"
     },
     {
-      "title": "Learning to Learn Experiential Knowledge",
-      "authors": "Tong Chen, Teng Xiao, Mohan Cao et al.",
-      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf...",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "authors": "George Stoica, Yashas Samaga, Ali Farhadi et al.",
+      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06319v1",
-      "url": "https://arxiv.org/abs/2612.06319v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06319v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07984v1",
+      "url": "https://arxiv.org/abs/2612.07984v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07984v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-      "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa et al.",
-      "abstract": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res...",
-      "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06320v1",
-      "url": "https://arxiv.org/abs/2612.06320v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06320v1.pdf",
-      "categories": [
+        "cs.LG",
         "cs.CV"
       ],
       "type": "vision",
@@ -86,54 +90,36 @@
       "source": "arXiv"
     },
     {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "authors": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.",
-      "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap...",
+      "title": "Manifold-Weighted Neural Networks",
+      "authors": "Junyu Ren, Lek-Heng Lim",
+      "abstract": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one ...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06311v1",
-      "url": "https://arxiv.org/abs/2612.06311v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06311v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07950v1",
+      "url": "https://arxiv.org/abs/2612.07950v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07950v1.pdf",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "cs.LG",
+        "cs.NE"
       ],
-      "type": "nlp",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-      "authors": "Haodi Weng, Bohan Li, Tong Zhao et al.",
-      "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce mode...",
+      "title": "A Simple World Action Model",
+      "authors": "Haodong Li, Shaoteng Liu, Wei Huang et al.",
+      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn p...",
       "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06316v1",
-      "url": "https://arxiv.org/abs/2612.06316v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06316v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "authors": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald",
-      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ...",
-      "venue": "arXiv",
-      "date": "2026-12-03",
-      "arxiv_id": "2612.06308v1",
-      "url": "https://arxiv.org/abs/2612.06308v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06308v1.pdf",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07966v1",
+      "url": "https://arxiv.org/abs/2612.07966v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07966v1.pdf",
       "categories": [
         "cs.RO",
-        "cs.AI",
-        "cs.LG"
+        "cs.CV"
       ],
-      "type": "nlp",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
