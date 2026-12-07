@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-07",
-  "count": 6,
+  "count": 8,
   "items": [
     {
       "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
@@ -34,6 +34,41 @@
         "cs.LG"
       ],
       "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "authors": "Amartya Hatua",
+      "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstructi...",
+      "venue": "arXiv",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07921v1",
+      "url": "https://arxiv.org/abs/2612.07921v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07921v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+      "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and cau...",
+      "venue": "arXiv",
+      "date": "2026-12-04",
+      "arxiv_id": "2612.07896v1",
+      "url": "https://arxiv.org/abs/2612.07896v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07896v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
