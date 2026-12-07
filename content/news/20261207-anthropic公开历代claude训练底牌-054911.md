@@ -1,6 +1,6 @@
 ---
 title: Anthropic公开历代Claude训练底牌
-date: '2026-12-05'
+date: '2026-12-07'
 type: industry
 source: 量子位
 link: https://www.qbitai.com/?s=Anthropic公
