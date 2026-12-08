@@ -3,6 +3,86 @@
   "count": 200,
   "items": [
     {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this ques...",
+      "url": "https://arxiv.org/abs/2612.11710v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11710v1",
+      "authors": "Shantanu Jaiswal, Mihir Prabhudesai et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural r...",
+      "url": "https://arxiv.org/abs/2612.11709v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11709v1",
+      "authors": "Shihao Wang, Zhiyuan Qi et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "summary": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent...",
+      "url": "https://arxiv.org/abs/2612.11705v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11705v1",
+      "authors": "Lifang Liang, Leiyao Cui et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "summary": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor envir...",
+      "url": "https://arxiv.org/abs/2612.11683v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11683v1",
+      "authors": "Guangdao Zhu, Xu Chen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Can Today's Communication Technologies Support Tomorrow's Connected and Automated Vehicles?",
+      "summary": "Intelligent transportation system (ITS) and connected vehicle (CV) applications exchange compact SAE J2735 messages as independent updates. Connected and automated vehicle (CAV) applications also use correlated operations that generate bursts or stre...",
+      "url": "https://arxiv.org/abs/2612.11668v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11668v1",
+      "authors": "Yuankai He, Zixuan Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
       "summary": "Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navi...",
       "url": "https://arxiv.org/abs/2612.11564v1",
@@ -2926,86 +3006,6 @@
       "type": "paper",
       "arxiv_id": "2611.15524v1",
       "authors": "Connor Gäde, Matthias Kerzel et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation",
-      "summary": "Vision-language-action (VLA) models predict chunks of future actions, and when objects move, those chunks go stale before they are executed. We study what makes a pretrained VLA reactive, using \\pihalf{} on two dynamic simulation benchmarks and three...",
-      "url": "https://arxiv.org/abs/2611.15491v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15491v1",
-      "authors": "Zhuoyue Li, Zhendong Han et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ActionCodec2: A Streaming Action Tokenizer",
-      "summary": "Most action tokenizers for autoregressive vision language action (VLA) models compress motion into chunks that must be decoded in full before their actions become executable. We introduce ActionCodec2, a non-neural streaming tokenizer that releases a...",
-      "url": "https://arxiv.org/abs/2611.15490v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15490v1",
-      "authors": "Zibin Dong, Yicheng Liu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "FloCOS: Predicting Compact Forward Occupancy Sets of Surrounding Vehicles via Conditional Flow Matching",
-      "summary": "Existing methods for predicting surrounding vehicles' forward occupancy may under-approximate the ground-truth occupancy, exposing the ego vehicle to collision risk, or produce overly conservative regions that unnecessarily restrict feasible space an...",
-      "url": "https://arxiv.org/abs/2611.15488v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15488v1",
-      "authors": "Chuansheng Dong, Yinxiao Zhan et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation",
-      "summary": "We evaluate Genie Sim Benchmark through paired real-simulation tasks and complementary system-identification studies. Across 22 robot-task pairs spanning 16 task names, task-specific pi0.5 policies fine-tuned on real-robot data achieve a descriptive ...",
-      "url": "https://arxiv.org/abs/2611.15020v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15020v1",
-      "authors": "Di Yang, Da Huang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Fast Inference-Time Policy Refinement via Action-Affine World Models",
-      "summary": "Imitation policies can perform complex manipulation, yet small execution errors can accumulate and cause failure. Refinement can correct these errors, but existing approaches often require additional on-policy learning or costly online planning. Our ...",
-      "url": "https://arxiv.org/abs/2611.15011v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15011v1",
-      "authors": "Run Wang, Yilin Mo et al.",
       "tags": [
         "机器人学习",
         "研究论文",
