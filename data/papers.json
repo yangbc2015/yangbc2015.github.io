@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-08",
-  "count": 3,
+  "count": 6,
   "items": [
     {
       "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
@@ -38,6 +38,41 @@
       "source": "arXiv"
     },
     {
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
+      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di...",
+      "venue": "arXiv",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11691v1",
+      "url": "https://arxiv.org/abs/2612.11691v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11691v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL...",
+      "venue": "arXiv",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11687v1",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11687v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
       "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
       "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
       "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...",
@@ -50,6 +85,23 @@
         "cs.CV",
         "cs.AI",
         "cs.LG"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei et al.",
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implic...",
+      "venue": "arXiv",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11709v1",
+      "url": "https://arxiv.org/abs/2612.11709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
       ],
       "type": "vision",
       "badge": "arxiv",
