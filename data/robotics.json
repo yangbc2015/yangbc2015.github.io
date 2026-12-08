@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "count": 200,
   "items": [
+    {
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "summary": "Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navi...",
+      "url": "https://arxiv.org/abs/2612.11564v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11564v1",
+      "authors": "Yohan Abeysinghe, Gershom Seneviratne et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+      "summary": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussi...",
+      "url": "https://arxiv.org/abs/2612.11546v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11546v1",
+      "authors": "Van Bang Nguyen, Duc Manh Do et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion",
+      "summary": "Snake robots can access confined, cluttered environments, but typically at the cost of reduced locomotion performance. To date, sidewinding remains one of the most reliable gaits for snake robot self-propulsion. However, sidewinding faces two challen...",
+      "url": "https://arxiv.org/abs/2612.11540v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11540v1",
+      "authors": "Hangjun Liu, Xiyuan Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
+      "summary": "Understanding and predicting human driving behavior during interactive maneuvers is important for autonomous and intelligent vehicles. This study evaluates the prediction of two outcomes in unprotected left-turn interactions: crossing order and pre-e...",
+      "url": "https://arxiv.org/abs/2612.11530v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11530v1",
+      "authors": "Yu Chul Lee, Junmin Wang",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "summary": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existin...",
+      "url": "https://arxiv.org/abs/2612.11498v1",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.11498v1",
+      "authors": "Kuangji Zuo, Jiaqi Bai et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
       "summary": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
@@ -73,6 +153,32 @@
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
+      "summary": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
+      "url": "https://36kr.com/p/4097997802571011",
+      "date": "2026-12-04",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
+      "summary": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
+      "url": "https://36kr.com/p/4097633843107461",
+      "date": "2026-12-04",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -153,32 +259,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
-      "summary": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
-      "url": "https://36kr.com/p/4097997802571011",
-      "date": "2026-12-04",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
-      "summary": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
-      "url": "https://36kr.com/p/4097633843107461",
-      "date": "2026-12-04",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     },
     {
@@ -2930,78 +3010,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking",
-      "summary": "Humanoid motion tracking is fundamental to reproducing human motions on humanoid robots and serves as an important tool for teleoperation and motion data collection. However, directly tracking reference motions can be unsafe in constrained environmen...",
-      "url": "https://arxiv.org/abs/2611.14985v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14985v1",
-      "authors": "ZhuoChang Cai, Zihao Yan et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "From a Single RGB Image to Robot Execution: Metric Scene Alignment and Contact-Guided Retargeting",
-      "summary": "Extending humanoid interaction generation to new environments remains limited by the need for prebuilt 3D scene assets. Reconstructing scenes directly from single RGB images offers a way to overcome this limitation, but introduces a key challenge in ...",
-      "url": "https://arxiv.org/abs/2611.14981v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14981v1",
-      "authors": "Zhenxuan Ding, Yu Huang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Scaling VLA Serving Under Robotic Execution Constraints",
-      "summary": "Vision-language-action (VLA) models have emerged as a promising paradigm for general-purpose robotic manipulation. In our production setting, hundreds of VLA-powered robots are already operating in real-world environments, creating an immediate need ...",
-      "url": "https://arxiv.org/abs/2611.14969v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.14969v1",
-      "authors": "Yue Zhang, Zicong Ye et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[成都 具 身 智 能 公司获千万级天使轮融资，基于开源鸿蒙开发机器人大脑｜硬氪首发",
-      "summary": "[成都 具 身 智 能 公司获千万级天使轮融资，基于开源鸿蒙开发机器人大脑｜硬氪首发",
-      "url": "https://36kr.com/p/4052696726328452",
-      "date": "2026-11-11",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "投资人仍在观望下半场，一群人已经给机器人写起了App。",
-      "summary": "投资人仍在观望下半场，一群人已经给机器人写起了App。",
-      "url": "https://36kr.com/p/4063520236196736",
-      "date": "2026-11-10",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
       ]
     }
   ]

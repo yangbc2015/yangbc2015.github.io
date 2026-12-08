@@ -1,68 +1,51 @@
 {
-  "last_updated": "2026-12-07",
-  "count": 8,
+  "last_updated": "2026-12-08",
+  "count": 6,
   "items": [
     {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee et al.",
-      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert act...",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.",
+      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...",
       "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07980v1",
-      "url": "https://arxiv.org/abs/2612.07980v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07980v1.pdf",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11716v1",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11716v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "authors": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al.",
-      "abstract": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Curren...",
-      "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07943v1",
-      "url": "https://arxiv.org/abs/2612.07943v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07943v1.pdf",
-      "categories": [
-        "cs.CR",
+        "cs.CV",
         "cs.AI",
         "cs.LG"
       ],
-      "type": "ml",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "authors": "Amartya Hatua",
-      "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstructi...",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang et al.",
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...",
       "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07921v1",
-      "url": "https://arxiv.org/abs/2612.07921v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07921v1.pdf",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11717v1",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11717v1.pdf",
       "categories": [
-        "cs.CL",
+        "cs.CV",
         "cs.AI"
       ],
-      "type": "nlp",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-      "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
-      "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and cau...",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
+      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di...",
       "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07896v1",
-      "url": "https://arxiv.org/abs/2612.07896v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07896v1.pdf",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11691v1",
+      "url": "https://arxiv.org/abs/2612.11691v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11691v1.pdf",
       "categories": [
         "cs.LG",
         "cs.AI",
@@ -73,67 +56,52 @@
       "source": "arXiv"
     },
     {
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele et al.",
-      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, fea...",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL...",
       "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07985v1",
-      "url": "https://arxiv.org/abs/2612.07985v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07985v1.pdf",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11687v1",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11687v1.pdf",
       "categories": [
-        "cs.CV"
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
+      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...",
+      "venue": "arXiv",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11710v1",
+      "url": "https://arxiv.org/abs/2612.11710v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11710v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "authors": "George Stoica, Yashas Samaga, Ali Farhadi et al.",
-      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl...",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei et al.",
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implic...",
       "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07984v1",
-      "url": "https://arxiv.org/abs/2612.07984v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07984v1.pdf",
+      "date": "2026-12-07",
+      "arxiv_id": "2612.11709v1",
+      "url": "https://arxiv.org/abs/2612.11709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709v1.pdf",
       "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Manifold-Weighted Neural Networks",
-      "authors": "Junyu Ren, Lek-Heng Lim",
-      "abstract": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one ...",
-      "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07950v1",
-      "url": "https://arxiv.org/abs/2612.07950v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07950v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.NE"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "A Simple World Action Model",
-      "authors": "Haodong Li, Shaoteng Liu, Wei Huang et al.",
-      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn p...",
-      "venue": "arXiv",
-      "date": "2026-12-04",
-      "arxiv_id": "2612.07966v1",
-      "url": "https://arxiv.org/abs/2612.07966v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07966v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "type": "vision",
       "badge": "arxiv",
