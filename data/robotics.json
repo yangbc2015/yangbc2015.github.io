@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "count": 200,
   "items": [
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robot...",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "date": "2026-12-08",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.13645v1",
+      "authors": "Sweta Jena, Shruthi Muthukumar et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting the...",
+      "url": "https://arxiv.org/abs/2612.13621v1",
+      "date": "2026-12-08",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.13621v1",
+      "authors": "Quan Meng, Snehal Jauhri et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
+      "summary": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation...",
+      "url": "https://arxiv.org/abs/2612.13616v1",
+      "date": "2026-12-08",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.13616v1",
+      "authors": "Trusna Meher, Soyeon Kim et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "summary": "Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computa...",
+      "url": "https://arxiv.org/abs/2612.13613v1",
+      "date": "2026-12-08",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.13613v1",
+      "authors": "Chen Wu, Amirhossein Nourian et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-l...",
+      "url": "https://arxiv.org/abs/2612.13611v1",
+      "date": "2026-12-08",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.13611v1",
+      "authors": "Zijing Hu, Fengda Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
       "summary": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
@@ -19,6 +99,19 @@
       "summary": "[「具身至临 开放无界」2026长三角 具 身 智 能 产业开放合作大会在杭州临平算力小镇举行",
       "url": "https://36kr.com/p/4097997802571011",
       "date": "2026-12-08",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "具身智能文商旅分会场圆桌探讨机器人场景落地",
+      "summary": "具身智能文商旅分会场圆桌探讨机器人场景落地",
+      "url": "https://36kr.com/p/4101676329616640",
+      "date": "2026-12-07",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -2914,98 +3007,6 @@
       "type": "paper",
       "arxiv_id": "2611.17238v1",
       "authors": "Yichi Zhang, Bo Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Collaborative Task Allocation for Heterogeneous Multi-Robot Systems Through Iterative Clustering",
-      "summary": "Multi-robot systems face the challenge of efficiently allocating teams of heterogeneous robots to tasks. The task allocation problem is complicated by collaborative interactions between robots where teams of robots develop emergent capabilities that ...",
-      "url": "https://arxiv.org/abs/2611.17213v1",
-      "date": "2026-11-12",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17213v1",
-      "authors": "David R. Martin, Brooks A. Butler et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight",
-      "summary": "Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored. To address this gap, we formulate Flying-on-a-Word (Flow), a task requiring a UAV to convert conci...",
-      "url": "https://arxiv.org/abs/2611.17163v1",
-      "date": "2026-11-12",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17163v1",
-      "authors": "Donglin Yang, Xiangyu Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction",
-      "summary": "Embodied interaction requires an agent to integrate multimodal perception with verbal and nonverbal behaviors to effectively communicate its intentions, including speech, body motion, and facial expressions. We present XBot-Omni, a Thinker--Talker--A...",
-      "url": "https://arxiv.org/abs/2611.17160v1",
-      "date": "2026-11-12",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17160v1",
-      "authors": "Kerui Gu, Xing Fu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "跨境称重量方等场景完成PMF验证并出现客户复购，新一代构型机器人计划12月底发布",
-      "summary": "跨境称重量方等场景完成PMF验证并出现客户复购，新一代构型机器人计划12月底发布",
-      "url": "https://36kr.com/p/4065235763581828",
-      "date": "2026-11-11",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "Generalized Inverse Kinematics via Conditional Flow",
-      "summary": "Inverse kinematics (IK) is a foundational primitive in robotics, mapping the task-space objectives expressed by higher-level planners to robot configurations that realize them. Traditional IK methods generally treat each query as an isolated pose-to-...",
-      "url": "https://arxiv.org/abs/2611.15565v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15565v1",
-      "authors": "Kaitlyn Zhang, Tomás Lozano-Pérez et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game",
-      "summary": "Tabletop games offer a compelling scenario to study the interaction between artificial and human agents, combining social interaction with game state tracking and physical manipulation. To assess the game state, a robot needs to precisely detect clos...",
-      "url": "https://arxiv.org/abs/2611.15524v1",
-      "date": "2026-11-11",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.15524v1",
-      "authors": "Connor Gäde, Matthias Kerzel et al.",
       "tags": [
         "机器人学习",
         "研究论文",

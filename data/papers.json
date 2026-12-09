@@ -1,54 +1,104 @@
 {
-  "last_updated": "2026-12-08",
-  "count": 6,
+  "last_updated": "2026-12-09",
+  "count": 8,
   "items": [
     {
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.",
-      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al.",
+      "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t...",
       "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11716v1",
-      "url": "https://arxiv.org/abs/2612.11716v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11716v1.pdf",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13684v1",
+      "url": "https://arxiv.org/abs/2612.13684v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13684v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
+      "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a...",
+      "venue": "arXiv",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13678v1",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13678v1.pdf",
       "categories": [
         "cs.CV",
         "cs.AI",
-        "cs.LG"
+        "cs.GR"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang et al.",
-      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+      "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge...",
       "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11717v1",
-      "url": "https://arxiv.org/abs/2612.11717v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11717v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
-      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di...",
-      "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11691v1",
-      "url": "https://arxiv.org/abs/2612.11691v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11691v1.pdf",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13673v1",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13673v1.pdf",
       "categories": [
         "cs.LG",
         "cs.AI",
+        "cs.CL"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang et al.",
+      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro...",
+      "venue": "arXiv",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13701v1",
+      "url": "https://arxiv.org/abs/2612.13701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13701v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "authors": "Mengting Chen, Zuan Gao, Taihang Hu et al.",
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ...",
+      "venue": "arXiv",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13700v1",
+      "url": "https://arxiv.org/abs/2612.13700v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13700v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "authors": "Mina Mikhael",
+      "abstract": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i...",
+      "venue": "arXiv",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13667v1",
+      "url": "https://arxiv.org/abs/2612.13667v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13667v1.pdf",
+      "categories": [
+        "cs.LG",
         "cs.CL"
       ],
       "type": "nlp",
@@ -56,52 +106,36 @@
       "source": "arXiv"
     },
     {
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
-      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL...",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...",
       "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11687v1",
-      "url": "https://arxiv.org/abs/2612.11687v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11687v1.pdf",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13645v1",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
-      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...",
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
+      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations...",
       "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11710v1",
-      "url": "https://arxiv.org/abs/2612.11710v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11710v1.pdf",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13621v1",
+      "url": "https://arxiv.org/abs/2612.13621v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13621v1.pdf",
       "categories": [
         "cs.CV",
-        "cs.AI",
+        "cs.GR",
         "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-      "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei et al.",
-      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implic...",
-      "venue": "arXiv",
-      "date": "2026-12-07",
-      "arxiv_id": "2612.11709v1",
-      "url": "https://arxiv.org/abs/2612.11709v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11709v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
       ],
       "type": "vision",
       "badge": "arxiv",

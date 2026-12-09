@@ -1,6 +1,6 @@
 ---
 title: '[CoreWeave引爆 AI融资 恐慌'
-date: '2026-12-05'
+date: '2026-12-09'
 type: news
 source: 36氪
 category: AI投资
