@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-09",
-  "count": 8,
+  "count": 6,
   "items": [
     {
       "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
@@ -102,42 +102,6 @@
         "cs.CL"
       ],
       "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
-      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13645v1",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13645v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
-      "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
-      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13621v1",
-      "url": "https://arxiv.org/abs/2612.13621v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13621v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.LG"
-      ],
-      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
