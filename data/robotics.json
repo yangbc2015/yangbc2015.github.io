@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "count": 200,
   "items": [
+    {
+      "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
+      "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
+      "url": "https://36kr.com/p/4104845101291138",
+      "date": "2026-12-10",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[当 具 身 智 能 告别Demo，工程能力如何走向家庭机器人",
+      "summary": "[当 具 身 智 能 告别Demo，工程能力如何走向家庭机器人",
+      "url": "https://36kr.com/p/4104394597811715",
+      "date": "2026-12-10",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+      "summary": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+      "url": "https://36kr.com/p/4097714827166729",
+      "date": "2026-12-10",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
     {
       "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
       "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robot...",
@@ -80,18 +116,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
-      "summary": "[清华系 具 身 智 能 公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
-      "url": "https://36kr.com/p/4097714827166729",
-      "date": "2026-12-08",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
       ]
     },
     {
@@ -2979,38 +3003,6 @@
       "tags": [
         "机器人",
         "具身智能"
-      ]
-    },
-    {
-      "title": "ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation",
-      "summary": "Vision language navigation (VLN) is very challenging for Unmanned Aerial Vehicles (UAVs) since small errors in 3D motion prediction can lead to navigation errors and collisions. Unable to fathom execution outcomes in 3D environments, existing methods...",
-      "url": "https://arxiv.org/abs/2611.17330v1",
-      "date": "2026-11-12",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17330v1",
-      "authors": "Guangyuan Sui, Yunzhong Hou et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "HEIR: Harness Egocentric Intent for Human-Robot Interactions",
-      "summary": "For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimodal intentional cues, but also execute long-horizon tasks that interleave navigation and manipulation. In this ...",
-      "url": "https://arxiv.org/abs/2611.17238v1",
-      "date": "2026-11-12",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17238v1",
-      "authors": "Yichi Zhang, Bo Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]

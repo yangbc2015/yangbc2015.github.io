@@ -1,7 +1,75 @@
 {
-  "last_updated": "2026-12-09",
-  "count": 6,
+  "last_updated": "2026-12-10",
+  "count": 9,
   "items": [
+    {
+      "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
+      "authors": "Runyi Huang, Yuheng Shi, Yichen Zhang et al.",
+      "abstract": "Large-scale and diverse LiDAR data are crucial for autonomous driving, but collecting vehicle-side LiDAR at scale requires repeated deployment of instrumented vehicles, resulting in substantial acquisition costs. Roadside sensors provide elevated, broad-coverage observations that can be reused to sy...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.14275v1",
+      "url": "https://arxiv.org/abs/2612.14275v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14275v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "authors": "Omar Alama, Rajesh Padgilwar, Anthony Tan et al.",
+      "abstract": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.14271v1",
+      "url": "https://arxiv.org/abs/2612.14271v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14271v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.RO"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+      "authors": "Gautam Singh, Kowshik Thopalli, Shashank Kushwaha et al.",
+      "abstract": "Although post-training on reasoning data has become a standard approach for improving the task-solving ability of large language models, it remains unclear what constitutes the right reasoning data mixture for a given target task. Prior work on data-mixture optimization has largely focused on pretra...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.14277v1",
+      "url": "https://arxiv.org/abs/2612.14277v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14277v1.pdf",
+      "categories": [
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+      "authors": "Jingliang Li, Jindou Jia, Yuman Gao et al.",
+      "abstract": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies ...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.14276v1",
+      "url": "https://arxiv.org/abs/2612.14276v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14276v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
     {
       "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
       "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al.",
@@ -57,51 +125,38 @@
       "source": "arXiv"
     },
     {
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-      "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang et al.",
-      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro...",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...",
       "venue": "arXiv",
       "date": "2026-12-08",
-      "arxiv_id": "2612.13701v1",
-      "url": "https://arxiv.org/abs/2612.13701v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13701v1.pdf",
+      "arxiv_id": "2612.13645v1",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645v1.pdf",
       "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "authors": "Mengting Chen, Zuan Gao, Taihang Hu et al.",
-      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13700v1",
-      "url": "https://arxiv.org/abs/2612.13700v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13700v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "authors": "Mina Mikhael",
-      "abstract": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13667v1",
-      "url": "https://arxiv.org/abs/2612.13667v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13667v1.pdf",
-      "categories": [
+        "cs.AI",
         "cs.LG",
-        "cs.CL"
+        "cs.RO"
       ],
       "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
+      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations...",
+      "venue": "arXiv",
+      "date": "2026-12-08",
+      "arxiv_id": "2612.13621v1",
+      "url": "https://arxiv.org/abs/2612.13621v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13621v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
