@@ -1,6 +1,6 @@
 ---
 title: '*   [Startups](https://techcrunch.com/category/startups/)'
-date: '2026-12-08'
+date: '2026-12-10'
 type: industry
 source: TechCrunch
 link: https://techcrunch.com/category/artificial-intelligence/
