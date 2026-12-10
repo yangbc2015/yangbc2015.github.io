@@ -1,16 +1,70 @@
 {
   "last_updated": "2026-12-10",
-  "count": 9,
+  "count": 7,
   "items": [
     {
-      "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
-      "authors": "Runyi Huang, Yuheng Shi, Yichen Zhang et al.",
-      "abstract": "Large-scale and diverse LiDAR data are crucial for autonomous driving, but collecting vehicle-side LiDAR at scale requires repeated deployment of instrumented vehicles, resulting in substantial acquisition costs. Roadside sensors provide elevated, broad-coverage observations that can be reused to sy...",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.",
+      "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
       "venue": "arXiv",
       "date": "2026-12-09",
-      "arxiv_id": "2612.14275v1",
-      "url": "https://arxiv.org/abs/2612.14275v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14275v1.pdf",
+      "arxiv_id": "2612.15491v1",
+      "url": "https://arxiv.org/abs/2612.15491v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15491v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al.",
+      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.15488v1",
+      "url": "https://arxiv.org/abs/2612.15488v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15488v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "authors": "Yuxiao Qu, David Acuna, Jan Kautz et al.",
+      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.15445v1",
+      "url": "https://arxiv.org/abs/2612.15445v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15445v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang et al.",
+      "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.15490v1",
+      "url": "https://arxiv.org/abs/2612.15490v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15490v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -19,144 +73,51 @@
       "source": "arXiv"
     },
     {
-      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
-      "authors": "Omar Alama, Rajesh Padgilwar, Anthony Tan et al.",
-      "abstract": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search...",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh et al.",
+      "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono...",
       "venue": "arXiv",
       "date": "2026-12-09",
-      "arxiv_id": "2612.14271v1",
-      "url": "https://arxiv.org/abs/2612.14271v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14271v1.pdf",
+      "arxiv_id": "2612.15489v1",
+      "url": "https://arxiv.org/abs/2612.15489v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15489v1.pdf",
       "categories": [
-        "cs.CV",
-        "cs.CL",
+        "cs.CV"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "authors": "Pang-Chi Lo, Kashu Yamazaki, Yash Jangir et al.",
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, ...",
+      "venue": "arXiv",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.15479v1",
+      "url": "https://arxiv.org/abs/2612.15479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15479v1.pdf",
+      "categories": [
         "cs.RO"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
-      "authors": "Gautam Singh, Kowshik Thopalli, Shashank Kushwaha et al.",
-      "abstract": "Although post-training on reasoning data has become a standard approach for improving the task-solving ability of large language models, it remains unclear what constitutes the right reasoning data mixture for a given target task. Prior work on data-mixture optimization has largely focused on pretra...",
-      "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.14277v1",
-      "url": "https://arxiv.org/abs/2612.14277v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14277v1.pdf",
-      "categories": [
-        "cs.LG"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
-      "authors": "Jingliang Li, Jindou Jia, Yuman Gao et al.",
-      "abstract": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies ...",
-      "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.14276v1",
-      "url": "https://arxiv.org/abs/2612.14276v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14276v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al.",
-      "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13684v1",
-      "url": "https://arxiv.org/abs/2612.13684v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13684v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.SD"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
-      "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13678v1",
-      "url": "https://arxiv.org/abs/2612.13678v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13678v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.GR"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
-      "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13673v1",
-      "url": "https://arxiv.org/abs/2612.13673v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13673v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
       ],
       "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al.",
-      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.",
+      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra...",
       "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13645v1",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13645v1.pdf",
+      "date": "2026-12-09",
+      "arxiv_id": "2612.15470v1",
+      "url": "https://arxiv.org/abs/2612.15470v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15470v1.pdf",
       "categories": [
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
-      "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
-      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations...",
-      "venue": "arXiv",
-      "date": "2026-12-08",
-      "arxiv_id": "2612.13621v1",
-      "url": "https://arxiv.org/abs/2612.13621v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13621v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
+        "cs.RO",
         "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     }

@@ -3,6 +3,19 @@
   "count": 200,
   "items": [
     {
+      "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "url": "https://36kr.com/p/4105877387462149",
+      "date": "2026-12-10",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "url": "https://36kr.com/p/4104845101291138",
@@ -36,6 +49,111 @@
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "summary": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce ...",
+      "url": "https://arxiv.org/abs/2612.15479v1",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.15479v1",
+      "authors": "Pang-Chi Lo, Kashu Yamazaki et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate...",
+      "url": "https://arxiv.org/abs/2612.15470v1",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.15470v1",
+      "authors": "Xvyuan Liu, Honglin Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+      "summary": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecti...",
+      "url": "https://arxiv.org/abs/2612.15420v1",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.15420v1",
+      "authors": "Aurora Rossi, Rohit Menon et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes",
+      "summary": "Robots repeat their tasks, but the trip, payload, friction, or tempo changes between repetitions. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993), tested then on a piezoelectric actuator, learns a local model of the robot ...",
+      "url": "https://arxiv.org/abs/2612.15412v1",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.15412v1",
+      "authors": "Homayoon Beigi",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly",
+      "summary": "Robots repeat their tasks, but rarely identically. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993) learns a local model of the robot at every sampling instant across the repetitions. It was tested then on a piezoelectric a...",
+      "url": "https://arxiv.org/abs/2612.15397v1",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.15397v1",
+      "authors": "Homayoon Beigi",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "从七人开荒到全栈研发体系，一支跨界团队试图把手机、汽车与工业机器人的工程经验，转化为持续开发家庭机器人的方法。",
+      "summary": "从七人开荒到全栈研发体系，一支跨界团队试图把手机、汽车与工业机器人的工程经验，转化为持续开发家庭机器人的方法。",
+      "url": "https://36kr.com/p/4104394597811715",
+      "date": "2026-12-08",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "比目智能启动运营，锚定具身智能上游硬件赛道",
+      "summary": "比目智能启动运营，锚定具身智能上游硬件赛道",
+      "url": "https://36kr.com/p/4071271852430465",
+      "date": "2026-12-08",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2881,128 +2999,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "summary": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks. Instead of training a dedicat...",
-      "url": "https://arxiv.org/abs/2611.18359v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18359v1",
-      "authors": "Grid Robotics, : et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design",
-      "summary": "Safe navigation of robot collectives requires coordinating motion and deformation so that the collective can traverse constrained environments while ensuring each robot's safety. Existing controllers for swarmalator collectives largely rely on local ...",
-      "url": "https://arxiv.org/abs/2611.17859v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17859v1",
-      "authors": "Seunghwan Jang, Steven Ceron et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Multimodal Person Concept Model for Person Identification under Varying Observation Conditions",
-      "summary": "Service robots in domestic and office environments must identify users to provide personalized services based on their preferences and previous interactions. This is challenging because only a few observations may be available for learning, while obs...",
-      "url": "https://arxiv.org/abs/2611.17802v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17802v1",
-      "authors": "Mizuho Okitani, Yoshinobu Hagiwara",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
-      "summary": "World models that support planning, control, and interpretable reasoning require latent representations that genuinely encode action. Yet the large-scale video data from which such models are learned overwhelmingly lack action annotations. Latent-act...",
-      "url": "https://arxiv.org/abs/2611.17775v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17775v1",
-      "authors": "Yu Zhou, Changsong Lei et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies",
-      "summary": "Multi-view visual augmentation often seeks consistency across cameras, but it is unclear which forms of consistency matter for downstream control. We use simulation-state replay to manipulate cross-view coupling while preserving the per-camera pertur...",
-      "url": "https://arxiv.org/abs/2611.17751v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17751v1",
-      "authors": "Zixuan Jiang",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth",
-      "summary": "Depth and 3D foundation models can predict geometry from RGB images, allowing zero-shot object navigation without a depth sensor. However, when predicted depth is mapped as if it came from a sensor, view-dependent errors accumulate in the map, remove...",
-      "url": "https://arxiv.org/abs/2611.17730v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.17730v1",
-      "authors": "Shunyang Huang, Shuo Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[香港国际 具 身 智 能 领袖峰会重磅来袭｜全球视野，具身远航",
-      "summary": "[香港国际 具 身 智 能 领袖峰会重磅来袭｜全球视野，具身远航",
-      "url": "https://36kr.com/p/4063344189297545",
-      "date": "2026-11-13",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能市场开始分化了。",
-      "summary": "具身智能市场开始分化了。",
-      "url": "https://36kr.com/p/4066763399190146",
-      "date": "2026-11-12",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     }
   ]
