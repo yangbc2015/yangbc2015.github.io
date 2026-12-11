@@ -170,6 +170,19 @@
       ]
     },
     {
+      "title": "做成具身智能，比想象中贵",
+      "summary": "做成具身智能，比想象中贵",
+      "url": "https://36kr.com/p/4104666712393224",
+      "date": "2026-12-09",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
       "summary": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce ...",
       "url": "https://arxiv.org/abs/2612.15479v1",
@@ -2973,22 +2986,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
-      "summary": "Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas open-weight mode...",
-      "url": "https://arxiv.org/abs/2611.18562v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18562v1",
-      "authors": "Jiaming Tang, Zhuoyang Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]

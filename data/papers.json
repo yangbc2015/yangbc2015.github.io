@@ -1,42 +1,7 @@
 {
   "last_updated": "2026-12-11",
-  "count": 9,
+  "count": 8,
   "items": [
-    {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
-      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
-      "venue": "arXiv",
-      "date": "2026-12-10",
-      "arxiv_id": "2612.17347v1",
-      "url": "https://arxiv.org/abs/2612.17347v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17347v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.IR"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.",
-      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
-      "venue": "arXiv",
-      "date": "2026-12-10",
-      "arxiv_id": "2612.17336v1",
-      "url": "https://arxiv.org/abs/2612.17336v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17336v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
     {
       "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
       "authors": "Tommaso Green, Ava Batchkala, Henry Conklin et al.",
@@ -69,6 +34,24 @@
         "eess.AS"
       ],
       "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "venue": "arXiv",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17347v1",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17347v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
