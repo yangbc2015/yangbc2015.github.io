@@ -1,16 +1,51 @@
 {
-  "last_updated": "2026-12-10",
-  "count": 7,
+  "last_updated": "2026-12-11",
+  "count": 9,
   "items": [
     {
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.",
-      "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15491v1",
-      "url": "https://arxiv.org/abs/2612.15491v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15491v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17347v1",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17347v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.",
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
+      "venue": "arXiv",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17336v1",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17336v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "authors": "Tommaso Green, Ava Batchkala, Henry Conklin et al.",
+      "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such...",
+      "venue": "arXiv",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17319v1",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17319v1.pdf",
       "categories": [
         "cs.LG",
         "cs.AI",
@@ -21,103 +56,104 @@
       "source": "arXiv"
     },
     {
-      "title": "On the science of autonomous research and discovery I",
-      "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al.",
-      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "authors": "Masao Someki, Samuele Cornell, Kuang-Da Wang et al.",
+      "abstract": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15488v1",
-      "url": "https://arxiv.org/abs/2612.15488v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15488v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17287v1",
+      "url": "https://arxiv.org/abs/2612.17287v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17287v1.pdf",
       "categories": [
-        "cs.AI",
-        "cond-mat.dis-nn",
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-      "authors": "Yuxiao Qu, David Acuna, Jan Kautz et al.",
-      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi...",
-      "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15445v1",
-      "url": "https://arxiv.org/abs/2612.15445v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15445v1.pdf",
-      "categories": [
-        "cs.AI",
         "cs.CL",
-        "cs.LG"
+        "eess.AS"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-      "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang et al.",
-      "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ...",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "authors": "Hongyang Du, Yunfei Xie, Cheng Wan et al.",
+      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15490v1",
-      "url": "https://arxiv.org/abs/2612.15490v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15490v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17346v1",
+      "url": "https://arxiv.org/abs/2612.17346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346v1.pdf",
       "categories": [
         "cs.CV"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": "Md Haider Zama, David Romero, Salman Khan et al.",
+      "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic...",
+      "venue": "arXiv",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17344v1",
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17344v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-      "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh et al.",
-      "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono...",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "authors": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.",
+      "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15489v1",
-      "url": "https://arxiv.org/abs/2612.15489v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15489v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17340v1",
+      "url": "https://arxiv.org/abs/2612.17340v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17340v1.pdf",
       "categories": [
-        "cs.CV"
+        "physics.chem-ph",
+        "cs.LG",
+        "q-bio.BM"
       ],
-      "type": "nlp",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-      "authors": "Pang-Chi Lo, Kashu Yamazaki, Yash Jangir et al.",
-      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, ...",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "authors": "Elvis Hsieh, Wen-Han Hsieh, Zu Wang et al.",
+      "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is ...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15479v1",
-      "url": "https://arxiv.org/abs/2612.15479v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15479v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17334v1",
+      "url": "https://arxiv.org/abs/2612.17334v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17334v1.pdf",
       "categories": [
         "cs.RO"
       ],
-      "type": "benchmark",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.",
-      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra...",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "authors": "Clinton Enwerem, John S. Baras, Calin Belta",
+      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity ...",
       "venue": "arXiv",
-      "date": "2026-12-09",
-      "arxiv_id": "2612.15470v1",
-      "url": "https://arxiv.org/abs/2612.15470v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15470v1.pdf",
+      "date": "2026-12-10",
+      "arxiv_id": "2612.17331v1",
+      "url": "https://arxiv.org/abs/2612.17331v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17331v1.pdf",
       "categories": [
         "cs.RO",
-        "cs.LG"
+        "eess.SY",
+        "math.OC"
       ],
-      "type": "ml",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }

@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "count": 200,
   "items": [
     {
       "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "url": "https://36kr.com/p/4105877387462149",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -19,12 +19,92 @@
       "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "url": "https://36kr.com/p/4104845101291138",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "summary": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the correspo...",
+      "url": "https://arxiv.org/abs/2612.17334v1",
+      "date": "2026-12-10",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.17334v1",
+      "authors": "Elvis Hsieh, Wen-Han Hsieh et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and ...",
+      "url": "https://arxiv.org/abs/2612.17331v1",
+      "date": "2026-12-10",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.17331v1",
+      "authors": "Clinton Enwerem, John S. Baras et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath...",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "date": "2026-12-10",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.17324v1",
+      "authors": "Jieneng Chen, Ruihong Shen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throu...",
+      "url": "https://arxiv.org/abs/2612.17322v1",
+      "date": "2026-12-10",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.17322v1",
+      "authors": "Yulun Zhang, Ren-jian Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+      "summary": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphol...",
+      "url": "https://arxiv.org/abs/2612.17317v1",
+      "date": "2026-12-10",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.17317v1",
+      "authors": "Gaoxiang Zhao, Geng Chen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -49,6 +129,44 @@
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "11月26日，具身智能文商旅分会场在京探讨相关落地",
+      "summary": "11月26日，具身智能文商旅分会场在京探讨相关落地",
+      "url": "https://36kr.com/p/4105877387462149",
+      "date": "2026-12-09",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "机器人的大脑变聪明了，却还没能真正落地",
+      "summary": "机器人的大脑变聪明了，却还没能真正落地",
+      "url": "https://36kr.com/p/4104845101291138",
+      "date": "2026-12-09",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "银河通用2026全球生态大会呈现了通用具身智能从技术研发走向产业发展的整体路径。",
+      "summary": "银河通用2026全球生态大会呈现了通用具身智能从技术研发走向产业发展的整体路径。",
+      "url": "https://36kr.com/p/4104869248059142",
+      "date": "2026-12-09",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2867,134 +2985,6 @@
       "type": "paper",
       "arxiv_id": "2611.18562v1",
       "authors": "Jiaming Tang, Zhuoyang Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Modeling the Frictional Contact of Continuum Robots with Environments through Linear Complementarity Problem",
-      "summary": "Accurate friction modeling in continuum robots is essential for precise motion control and path planning. However, current approaches make predictions only for the mechanism's internal friction that is limited by the boundary forces of the Coulomb fr...",
-      "url": "https://arxiv.org/abs/2611.18546v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18546v1",
-      "authors": "Jia Shen, Junhyoung Ha et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Disturbance-Aware Informative Planning in Spatiotemporal Environments",
-      "summary": "Autonomous robots are widely used for persistent monitoring of spatiotemporal environments, where quantities of interest (QoI) change across space and time and require repeated measurements. In practice, robot motion can be affected by external distu...",
-      "url": "https://arxiv.org/abs/2611.18505v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18505v1",
-      "authors": "Kaleb Ben Naveed, Haejoon Lee et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "In Situ Monitoring and Predictive Modeling of Harmful Algal Blooms with Autonomous Surface Vehicles",
-      "summary": "Harmful Algal Blooms (HABs) pose significant environmental, economic, and public-health challenges in coastal and inland water bodies, creating a need for scalable methods to collect spatially distributed water-quality data. This paper presents an au...",
-      "url": "https://arxiv.org/abs/2611.18501v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18501v1",
-      "authors": "Nenyi Kweku Nkensen Dadson, Jean Paul Gonzalez et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Toward Resilient Self-Driving Laboratories through Telerobotic Interventions",
-      "summary": "Self-driving laboratories (SDLs) accelerate scientific research by integrating robotics, automated experimentation, and machine learning to execute experiments autonomously. Biology and chemistry have adopted these systems. However, increasing SDL co...",
-      "url": "https://arxiv.org/abs/2611.18496v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18496v1",
-      "authors": "Ziheng Wu, Adrian Vecina Tercero et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
-      "summary": "Linear-attention language models replace a growing key-value cache with a recurrent state of fixed size. On an edge FPGA, this state can exceed the on-chip memory and must be paged to external memory. This paper asks whether such paging dominates the...",
-      "url": "https://arxiv.org/abs/2611.18422v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18422v1",
-      "authors": "Cong Xu, Ravi Sankar",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "CS-MPC: Contraction-Certified Sampling-Based MPC for Nonlinear Systems Under Uncertainty",
-      "summary": "We present contraction-certified sampling-based model predictive control (CS-MPC) for tracking and safety of nonlinear robotic systems under parametric uncertainty, disturbances, and safety constraints that are revealed online. CS-MPC uses a contract...",
-      "url": "https://arxiv.org/abs/2611.18390v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18390v1",
-      "authors": "Yashwanth Kumar Nakka",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
-      "summary": "Vision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control. In under 4 years the field has moved from RT-2, the first VLA, to open models that fine-t...",
-      "url": "https://arxiv.org/abs/2611.18372v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18372v1",
-      "authors": "Suvarna Kadam, Soran Parsa",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders",
-      "summary": "Automation of heavy machinery offers the opportunity to improve productivity in mechanized industries such as construction, mining, and material handling. Yet, automation of such machines is challenged by their complex dynamics, in part because of hy...",
-      "url": "https://arxiv.org/abs/2611.18365v1",
-      "date": "2026-11-13",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.18365v1",
-      "authors": "Pierre-Jean Lorentz, Pascal Egli et al.",
       "tags": [
         "机器人学习",
         "研究论文",
