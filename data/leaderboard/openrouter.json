@@ -5,6 +5,22 @@
   "models": [
     {
       "rank": 1,
+      "model": "gpt-6.3-astra",
+      "organization": "openai",
+      "price_prompt": "0.000008",
+      "price_completion": "0.00004",
+      "context_length": 1050000
+    },
+    {
+      "rank": 2,
+      "model": "gpt-6.3-astra:batch",
+      "organization": "openai",
+      "price_prompt": "0.000004",
+      "price_completion": "0.00002",
+      "context_length": 1050000
+    },
+    {
+      "rank": 3,
       "model": "gemini-nano-banana-3",
       "organization": "google",
       "price_prompt": "0.0000015",
@@ -12,7 +28,7 @@
       "context_length": 131072
     },
     {
-      "rank": 2,
+      "rank": 4,
       "model": "muse-ember-1.1:free",
       "organization": "meta",
       "price_prompt": "0",
@@ -20,7 +36,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 3,
+      "rank": 5,
       "model": "qwen4-35b-a3b",
       "organization": "qwen",
       "price_prompt": "0.000000024",
@@ -28,7 +44,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 4,
+      "rank": 6,
       "model": "qwen4-35b-a3b:tee",
       "organization": "qwen",
       "price_prompt": "0.000000039",
@@ -36,7 +52,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 5,
+      "rank": 7,
       "model": "minimax-m4",
       "organization": "minimax",
       "price_prompt": "0.0000008",
@@ -44,7 +60,7 @@
       "context_length": 1000000
     },
     {
-      "rank": 6,
+      "rank": 8,
       "model": "flint-latest:free",
       "organization": "~recursive",
       "price_prompt": "0",
@@ -52,7 +68,7 @@
       "context_length": 262144
     },
     {
-      "rank": 7,
+      "rank": 9,
       "model": "flint-v1.1:free",
       "organization": "recursive",
       "price_prompt": "0",
@@ -60,7 +76,7 @@
       "context_length": 262144
     },
     {
-      "rank": 8,
+      "rank": 10,
       "model": "glm-5.4",
       "organization": "z-ai",
       "price_prompt": "0.0000014",
@@ -68,7 +84,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 9,
+      "rank": 11,
       "model": "ergo-1.0",
       "organization": "amazon",
       "price_prompt": "0.000001",
@@ -76,7 +92,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 10,
+      "rank": 12,
       "model": "ergo-1.0:tee",
       "organization": "amazon",
       "price_prompt": "0.000000765",
@@ -84,7 +100,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 11,
+      "rank": 13,
       "model": "toolcall:free",
       "organization": "scaledown",
       "price_prompt": "0",
@@ -92,7 +108,7 @@
       "context_length": 1000000
     },
     {
-      "rank": 12,
+      "rank": 14,
       "model": "gemini-hydrogen-latest",
       "organization": "~google",
       "price_prompt": "0.0000015",
@@ -100,27 +116,11 @@
       "context_length": 1048576
     },
     {
-      "rank": 13,
+      "rank": 15,
       "model": "gemini-carbon-latest",
       "organization": "~google",
       "price_prompt": "0.000004",
       "price_completion": "0.00002",
-      "context_length": 1048576
-    },
-    {
-      "rank": 14,
-      "model": "gemini-neon-latest",
-      "organization": "~google",
-      "price_prompt": "0.000003",
-      "price_completion": "0.000015",
-      "context_length": 1048576
-    },
-    {
-      "rank": 15,
-      "model": "kimi-pro-latest",
-      "organization": "~moonshotai",
-      "price_prompt": "0.0000002403",
-      "price_completion": "0.0000081523",
       "context_length": 1048576
     }
   ]
