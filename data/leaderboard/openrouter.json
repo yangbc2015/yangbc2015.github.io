@@ -47,8 +47,8 @@
       "rank": 6,
       "model": "qwen4-35b-a3b:tee",
       "organization": "qwen",
-      "price_prompt": "0.000000039",
-      "price_completion": "0.00000029",
+      "price_prompt": "0.000000029",
+      "price_completion": "0.000000175",
       "context_length": 1048576
     },
     {
@@ -95,8 +95,8 @@
       "rank": 12,
       "model": "ergo-1.0:tee",
       "organization": "amazon",
-      "price_prompt": "0.000000765",
-      "price_completion": "0.000002385",
+      "price_prompt": "0.0000006375",
+      "price_completion": "0.0000019875",
       "context_length": 1048576
     },
     {
