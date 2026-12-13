@@ -1,9 +1,33 @@
 {
   "last_updated": "2026-12-13",
   "count": 200,
-  "history_count": 203,
+  "history_count": 208,
   "retention_days": 30,
   "items": [
+    {
+      "title": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "link": "https://www.qbitai.com/?s=大模型竞争的主战场上",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。...",
+      "date": "2026-12-13",
+      "source": "量子位",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
+    {
+      "title": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "link": "https://www.qbitai.com/?s=人类数学史上悬置百年",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。...",
+      "date": "2026-12-13",
+      "source": "量子位",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
     {
       "title": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
       "link": "https://www.qbitai.com/?s=从Token生产到T",
@@ -41,6 +65,18 @@
       ]
     },
     {
+      "title": "Final URL: https://techcrunch.com/category/artificial-intelligence/",
+      "link": "https://techcrunch.com/category/artificial-intelligence/",
+      "summary": "Final URL: https://techcrunch.com/category/artificial-intelligence/...",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "title": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
       "link": "https://www.qbitai.com/?s=前脚还在冲击世纪猜想",
       "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！...",
@@ -65,15 +101,75 @@
       ]
     },
     {
-      "title": "Final URL: https://techcrunch.com/category/artificial-intelligence/",
-      "link": "https://techcrunch.com/category/artificial-intelligence/",
-      "summary": "Final URL: https://techcrunch.com/category/artificial-intelligence/...",
-      "date": "2026-12-13",
-      "source": "TechCrunch",
+      "title": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+      "link": "https://www.jiqizhixin.com/search/articles/北大唐浩团队提出PoolBot",
+      "summary": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球...",
+      "date": "2026-12-12",
+      "source": "机器之心",
       "type": "industry",
       "tags": [
         "AI",
-        "Artificial Intelligence"
+        "人工智能"
+      ]
+    },
+    {
+      "title": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+      "link": "https://www.jiqizhixin.com/search/articles/AI扫描百万论文，揪出500篇",
+      "summary": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招...",
+      "date": "2026-12-12",
+      "source": "机器之心",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
+    {
+      "title": "00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践",
+      "link": "https://www.jiqizhixin.com/search/articles/00后学生团队携自研大模型上牌",
+      "summary": "00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践...",
+      "date": "2026-12-12",
+      "source": "机器之心",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
+    {
+      "title": "MolReJev：如何让决策模型利用实验示例做分子预测？",
+      "link": "https://www.jiqizhixin.com/search/articles/MolReJev：如何让决策模",
+      "summary": "MolReJev：如何让决策模型利用实验示例做分子预测？...",
+      "date": "2026-12-12",
+      "source": "机器之心",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
+    {
+      "title": "ATEC2026真机决赛在港启动，蚂蚁集团董事长井贤栋出席开幕礼并致辞",
+      "link": "https://www.jiqizhixin.com/search/articles/ATEC2026真机决赛在港启",
+      "summary": "ATEC2026真机决赛在港启动，蚂蚁集团董事长井贤栋出席开幕礼并致辞...",
+      "date": "2026-12-12",
+      "source": "机器之心",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
+      ]
+    },
+    {
+      "title": "不建图谱、不用向量库，9B开源模型写代码读懂一周长视频",
+      "link": "https://www.jiqizhixin.com/search/articles/不建图谱、不用向量库，9B开源",
+      "summary": "不建图谱、不用向量库，9B开源模型写代码读懂一周长视频...",
+      "date": "2026-12-12",
+      "source": "机器之心",
+      "type": "industry",
+      "tags": [
+        "AI",
+        "人工智能"
       ]
     },
     {
@@ -2302,102 +2398,6 @@
       "summary": "让AI成为自主进化的科学家！书生-S2.1 Flash登顶机器学习工程基准...",
       "date": "2026-11-16",
       "source": "机器之心",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "混合架构模型跑Agent，预填充吞吐再提升3倍！FlashStates重新设计混合状态缓存",
-      "link": "https://www.jiqizhixin.com/search/articles/混合架构模型跑Agent，预填",
-      "summary": "混合架构模型跑Agent，预填充吞吐再提升3倍！FlashStates重新设计混合状态缓存...",
-      "date": "2026-11-16",
-      "source": "机器之心",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "物理AI破解装车自动化盲区，安徽「擎天智能」完成数千万元Pre-A轮融资",
-      "link": "https://www.jiqizhixin.com/search/articles/物理AI破解装车自动化盲区，安",
-      "summary": "物理AI破解装车自动化盲区，安徽「擎天智能」完成数千万元Pre-A轮融资...",
-      "date": "2026-11-16",
-      "source": "机器之心",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育等21个专业场景",
-      "link": "https://www.jiqizhixin.com/search/articles/豆包工作独家上线“工作台”功能",
-      "summary": "豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育等21个专业场景...",
-      "date": "2026-11-16",
-      "source": "机器之心",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "华为云「行业AI梦工厂」发布并开源昇腾原生具身世界模型CloudRobo-WM1.2",
-      "link": "https://www.jiqizhixin.com/search/articles/华为云「行业AI梦工厂」发布并",
-      "summary": "华为云「行业AI梦工厂」发布并开源昇腾原生具身世界模型CloudRobo-WM1.2...",
-      "date": "2026-11-16",
-      "source": "机器之心",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "“英伟达一家独步天下的日子快要结束了”",
-      "link": "https://www.qbitai.com/?s=“英伟达一家独步天下",
-      "summary": "“英伟达一家独步天下的日子快要结束了”...",
-      "date": "2026-11-16",
-      "source": "量子位",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "童年的纸飞机，现在终于飞回我手里～",
-      "link": "https://www.qbitai.com/?s=童年的纸飞机，现在终",
-      "summary": "童年的纸飞机，现在终于飞回我手里～...",
-      "date": "2026-11-16",
-      "source": "量子位",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "比亚迪第1900万辆新能源汽车在西安工厂正式下线",
-      "link": "https://www.qbitai.com/?s=比亚迪第1900万辆",
-      "summary": "比亚迪第1900万辆新能源汽车在西安工厂正式下线...",
-      "date": "2026-11-16",
-      "source": "量子位",
-      "type": "industry",
-      "tags": [
-        "AI",
-        "人工智能"
-      ]
-    },
-    {
-      "title": "比亚迪正在把规模优势转化为技术与品牌价值",
-      "link": "https://www.qbitai.com/?s=比亚迪正在把规模优势",
-      "summary": "比亚迪正在把规模优势转化为技术与品牌价值...",
-      "date": "2026-11-16",
-      "source": "量子位",
       "type": "industry",
       "tags": [
         "AI",
