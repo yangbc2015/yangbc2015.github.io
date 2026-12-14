@@ -1,25 +1,12 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "count": 200,
   "items": [
-    {
-      "title": "AirGPT做具身智能科教平台，正启天使轮融资",
-      "summary": "AirGPT做具身智能科教平台，正启天使轮融资",
-      "url": "https://36kr.com/p/4103134762976772",
-      "date": "2026-12-11",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
     {
       "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "url": "https://36kr.com/p/4105877387462149",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
@@ -32,12 +19,105 @@
       "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "url": "https://36kr.com/p/4104845101291138",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incu...",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "date": "2026-12-11",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.19034v1",
+      "authors": "Sara Pieri, Paul Pacaud et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control...",
+      "url": "https://arxiv.org/abs/2612.19032v1",
+      "date": "2026-12-11",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.19032v1",
+      "authors": "Juncheng Mu, Chengyu Bai et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrade...",
+      "url": "https://arxiv.org/abs/2612.19001v1",
+      "date": "2026-12-11",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.19001v1",
+      "authors": "Rodrigo Da-Silva-Gomez, Javier Melero-Deza et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+      "summary": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded m...",
+      "url": "https://arxiv.org/abs/2612.18951v1",
+      "date": "2026-12-11",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.18951v1",
+      "authors": "Seokju Lee, Jeongtae Lee et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
+      "summary": "Sampling-based motion planning (SBMP) is a dominant paradigm for finding high-quality paths for robots and autonomous systems in high-dimensional continuous state spaces, yet finding such paths efficiently remains an open challenge. The main computat...",
+      "url": "https://arxiv.org/abs/2612.18940v1",
+      "date": "2026-12-11",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.18940v1",
+      "authors": "Yi Wang, Eyal Weiss et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "AirGPT做具身智能科教平台，正启天使轮融资",
+      "summary": "AirGPT做具身智能科教平台，正启天使轮融资",
+      "url": "https://36kr.com/p/4103134762976772",
+      "date": "2026-12-11",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2907,86 +2987,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
-      "summary": "Sim-to-real RL has achieved impressive results in dexterous manipulation but remains limited to tasks with accurate rigid-body simulation. However, these methods cannot be applied to skills that involve deformable and particles, with which the simula...",
-      "url": "https://arxiv.org/abs/2611.20202v1",
-      "date": "2026-11-15",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.20202v1",
-      "authors": "Beining Han, Jia Deng",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning",
-      "summary": "We present RoboKit, a high-performance, general-purpose toolkit for parallel differentiable optimization in robotics, built on three principles: (i) Performance and flexibility: GPU-parallel multi-seed solvers pair sampling with versatile optimizers,...",
-      "url": "https://arxiv.org/abs/2611.20185v1",
-      "date": "2026-11-15",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.20185v1",
-      "authors": "Jianglong Ye, Xuanbin Peng et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics",
-      "summary": "Learning manipulation tasks from few demonstrations requires abstractions that capture the changes relevant to task completion, such as object poses in rigid-body manipulation. However, tasks such as cleaning are defined by changes in visual state ra...",
-      "url": "https://arxiv.org/abs/2611.20137v1",
-      "date": "2026-11-15",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.20137v1",
-      "authors": "Adrian Röfer, Melika Shekarriz et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Aerial Person Detection under Edge Constraints: Held-Out Evaluation and Edge-Ground Verification",
-      "summary": "A search drone sees a missing person as a few pixels, carries a small computer, and shares a narrow radio link. We study person detection under those limits; the primary evaluations were declared before they ran, and later analyses are marked explora...",
-      "url": "https://arxiv.org/abs/2611.20127v1",
-      "date": "2026-11-15",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.20127v1",
-      "authors": "Raghu Venkat, Tricha Anjali",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "SAFER: Navigating the Exploration-Exploitation Dilemma in World-Model-Based Planning for Autonomous Driving",
-      "summary": "An autonomous vehicle must foresee the consequences of its actions, especially in the rare, time-critical situations where crashes happen. A world model offers this foresight, but only within the coverage of its training data, which poses an explorat...",
-      "url": "https://arxiv.org/abs/2611.20107v1",
-      "date": "2026-11-15",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.20107v1",
-      "authors": "Yansong Qu, Zilin Huang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]
