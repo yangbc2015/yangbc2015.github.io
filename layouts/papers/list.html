@@ -51,7 +51,7 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $papersData := site.Data.papers }}
+{{ $papersData := hugo.Data.papers }}
 {{ $staticPapers := where .Site.RegularPages "Type" "papers" }}
 
 {{ partial "page-header.html" . }}

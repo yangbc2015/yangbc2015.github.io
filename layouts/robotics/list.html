@@ -3,7 +3,7 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $roboticsData := site.Data.robotics }}
+{{ $roboticsData := hugo.Data.robotics }}
 {{ $items := $roboticsData.items | default (slice) }}
 {{ $industryItems := where $items "type" "news" }}
 {{ $researchItems := where $items "type" "paper" }}

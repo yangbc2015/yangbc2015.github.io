@@ -5,7 +5,7 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $newsData := site.Data.news }}
+{{ $newsData := hugo.Data.news }}
 
 {{ partial "page-header.html" . }}
 
@@ -109,7 +109,7 @@
 
 
 {{/* 每日新闻总结 */}}
-{{ $dailySummary := site.Data.daily_summary }}
+{{ $dailySummary := hugo.Data.daily_summary }}
 {{ if $dailySummary }}
 <section class="daily-summary">
     <h2 class="daily-summary-title">

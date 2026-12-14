@@ -5,12 +5,12 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $aaData := site.Data.leaderboard.artificial_analysis }}
-{{ $berkeleyData := site.Data.leaderboard.berkeley_fc }}
-{{ $dlData := site.Data.leaderboard.datalearner }}
-{{ $livebenchData := site.Data.leaderboard.livebench }}
-{{ $openrouterData := site.Data.leaderboard.openrouter }}
-{{ $superclueData := site.Data.leaderboard.superclue }}
+{{ $aaData := hugo.Data.leaderboard.artificial_analysis }}
+{{ $berkeleyData := hugo.Data.leaderboard.berkeley_fc }}
+{{ $dlData := hugo.Data.leaderboard.datalearner }}
+{{ $livebenchData := hugo.Data.leaderboard.livebench }}
+{{ $openrouterData := hugo.Data.leaderboard.openrouter }}
+{{ $superclueData := hugo.Data.leaderboard.superclue }}
 
 {{ partial "page-header.html" . }}
 

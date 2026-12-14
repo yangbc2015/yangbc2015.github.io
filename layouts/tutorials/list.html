@@ -8,7 +8,7 @@
 {{ partial "page-header.html" . }}
 
 <div class="section-container" style="padding-top: 1rem;">
-    {{ $tutorialsData := site.Data.tutorials }}
+    {{ $tutorialsData := hugo.Data.tutorials }}
     
     {{ if $tutorialsData.items }}
     <!-- CSDN 精选教程 -->
