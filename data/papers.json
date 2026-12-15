@@ -1,87 +1,106 @@
 {
-  "last_updated": "2026-12-14",
-  "count": 5,
+  "last_updated": "2026-12-15",
+  "count": 6,
   "items": [
     {
-      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-      "authors": "Qinpei Luo, Ruichun Ma, Xinyu Zhang et al.",
-      "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary et al.",
+      "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho...",
       "venue": "arXiv",
-      "date": "2026-12-11",
-      "arxiv_id": "2612.19037v1",
-      "url": "https://arxiv.org/abs/2612.19037v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19037v1.pdf",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22959v1",
+      "url": "https://arxiv.org/abs/2612.22959v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22959v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "authors": "Arkan Kautsar, Shibo Jin",
+      "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m...",
+      "venue": "arXiv",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22952v1",
+      "url": "https://arxiv.org/abs/2612.22952v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22952v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.",
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
+      "venue": "arXiv",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22951v1",
+      "url": "https://arxiv.org/abs/2612.22951v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22951v1.pdf",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "type": "benchmark",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "authors": "Sara Pieri, Paul Pacaud, Josef Sivic et al.",
-      "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "authors": "Jini Yang, Chenglin Cui, Seungryong Kim et al.",
+      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...",
       "venue": "arXiv",
-      "date": "2026-12-11",
-      "arxiv_id": "2612.19034v1",
-      "url": "https://arxiv.org/abs/2612.19034v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19034v1.pdf",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22942v1",
+      "url": "https://arxiv.org/abs/2612.22942v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22942v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.",
+      "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant s...",
+      "venue": "arXiv",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22962v1",
+      "url": "https://arxiv.org/abs/2612.22962v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22962v1.pdf",
       "categories": [
         "cs.RO",
-        "cs.AI",
-        "cs.CV"
+        "cs.LG",
+        "eess.SY"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao et al.",
-      "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy...",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "authors": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
+      "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving...",
       "venue": "arXiv",
-      "date": "2026-12-11",
-      "arxiv_id": "2612.19038v1",
-      "url": "https://arxiv.org/abs/2612.19038v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19038v1.pdf",
+      "date": "2026-12-14",
+      "arxiv_id": "2612.22960v1",
+      "url": "https://arxiv.org/abs/2612.22960v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22960v1.pdf",
       "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "EigenMark : Robust and Undetectable Image Watermarking",
-      "authors": "Syamantak Kumar, Brian Jiang, Noah Golowich et al.",
-      "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws o...",
-      "venue": "arXiv",
-      "date": "2026-12-11",
-      "arxiv_id": "2612.19030v1",
-      "url": "https://arxiv.org/abs/2612.19030v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19030v1.pdf",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-      "authors": "Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou et al.",
-      "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interacti...",
-      "venue": "arXiv",
-      "date": "2026-12-11",
-      "arxiv_id": "2612.19029v1",
-      "url": "https://arxiv.org/abs/2612.19029v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19029v1.pdf",
-      "categories": [
-        "cs.LG"
+        "cs.LG",
+        "eess.SY",
+        "math.OC"
       ],
       "type": "ml",
       "badge": "arxiv",
