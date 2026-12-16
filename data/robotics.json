@@ -1,7 +1,112 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "count": 200,
   "items": [
+    {
+      "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "url": "https://36kr.com/p/4105877387462149",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
+      "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
+      "url": "https://36kr.com/p/4104845101291138",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns hum...",
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.25144v1",
+      "authors": "Yuze Cai, Zehao Wen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practi...",
+      "url": "https://arxiv.org/abs/2612.25122v1",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.25122v1",
+      "authors": "Weiye Hu, Baijun Chen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
+      "summary": "Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose...",
+      "url": "https://arxiv.org/abs/2612.25046v1",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.25046v1",
+      "authors": "Fabian Konstantinidis, Moritz Sackmann et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+      "summary": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success ...",
+      "url": "https://arxiv.org/abs/2612.25045v1",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.25045v1",
+      "authors": "Zeyu Jiang, Xinhao Liu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios",
+      "summary": "Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a challenging task. We address this task using a MARL approach that learns a driving policy based on a minimal set of assumptions: drivers want to move...",
+      "url": "https://arxiv.org/abs/2612.25028v1",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.25028v1",
+      "authors": "Fabian Konstantinidis, Moritz Sackmann et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
       "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tra...",
@@ -80,31 +185,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
-      "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
-      "url": "https://36kr.com/p/4105877387462149",
-      "date": "2026-12-14",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
-      "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
-      "url": "https://36kr.com/p/4104845101291138",
-      "date": "2026-12-14",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
       ]
     },
     {
@@ -2907,86 +2987,6 @@
       "type": "paper",
       "arxiv_id": "2611.23215v1",
       "authors": "Pranav Gupta, Deepan Muthirayan et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Multimodal Masked Diffusion Autoencoder for Modeling Impaired Driving",
-      "summary": "Human cognitive state (e.g., distraction, stress), gaze, and behavior interact with the driving environment in subtle ways that AI could use to assist drivers, but ground-truth labels for human cognitive state levels are costly to obtain at scale. We...",
-      "url": "https://arxiv.org/abs/2611.23211v1",
-      "date": "2026-11-17",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.23211v1",
-      "authors": "John Gideon, Anshul Gupta et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Learned versus Kinematic Trajectory Prediction under Reduced Observation Frequency",
-      "summary": "Trajectory prediction models for automated driving are usually trained on data with a fixed sampling frequency, while positions received via vehicle-to-everything (V2X) communication arrive at 1-10 Hz. We study whether a learned predictor that uses o...",
-      "url": "https://arxiv.org/abs/2611.23198v1",
-      "date": "2026-11-17",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.23198v1",
-      "authors": "Nukhbala Gadzhiev, Alexander Morochko",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "WoRD: Diffusion-Based Posterior Inference for Online Goal Recognition",
-      "summary": "Goal recognition is the task of inferring an agent's intended goal from its observed behavior. Most existing work focuses on high-level symbolic recognition, abstracting away the continuous motion through which agents reach their goal. Methods that d...",
-      "url": "https://arxiv.org/abs/2611.23192v1",
-      "date": "2026-11-17",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.23192v1",
-      "authors": "Almog Anschel, Sarah Keren",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Capability Composition in Heterogeneous Teams via Barrier-Guided Diffusion Sampling",
-      "summary": "The agents in a heterogeneous team can cooperate to accomplish tasks that exceed their individual capabilities. The team trajectories for a cooperative task can be generated by a generative model, provided that the model has been trained on demonstra...",
-      "url": "https://arxiv.org/abs/2611.23149v1",
-      "date": "2026-11-17",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.23149v1",
-      "authors": "Diana Laura Morales, Ruoyu Lin et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
-      "summary": "Frontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action. Yet most Vision-Language-Action (VLA) policies s...",
-      "url": "https://arxiv.org/abs/2611.21607v1",
-      "date": "2026-11-16",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.21607v1",
-      "authors": "Ruixi Yu, Dairu Liu et al.",
       "tags": [
         "机器人学习",
         "研究论文",

@@ -1,51 +1,16 @@
 {
-  "last_updated": "2026-12-15",
-  "count": 6,
+  "last_updated": "2026-12-16",
+  "count": 8,
   "items": [
     {
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary et al.",
-      "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho...",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al.",
+      "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
       "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22959v1",
-      "url": "https://arxiv.org/abs/2612.22959v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22959v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-      "authors": "Arkan Kautsar, Shibo Jin",
-      "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m...",
-      "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22952v1",
-      "url": "https://arxiv.org/abs/2612.22952v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22952v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.",
-      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
-      "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22951v1",
-      "url": "https://arxiv.org/abs/2612.22951v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22951v1.pdf",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25148v1",
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25148v1.pdf",
       "categories": [
         "cs.CV",
         "cs.AI"
@@ -55,14 +20,65 @@
       "source": "arXiv"
     },
     {
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "authors": "Jini Yang, Chenglin Cui, Seungryong Kim et al.",
-      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "authors": "Yuze Cai, Zehao Wen, Justin Ely et al.",
+      "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon...",
       "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22942v1",
-      "url": "https://arxiv.org/abs/2612.22942v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22942v1.pdf",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25144v1",
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25144v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "authors": "Viet Nguyen, Chi Tran, Anh Nguyen et al.",
+      "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...",
+      "venue": "arXiv",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25141v1",
+      "url": "https://arxiv.org/abs/2612.25141v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25141v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "The Case for Machine Cognition",
+      "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al.",
+      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
+      "venue": "arXiv",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25135v1",
+      "url": "https://arxiv.org/abs/2612.25135v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25135v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "authors": "Mehar Khurana, Nikhil Keetha, Khiem Vuong et al.",
+      "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...",
+      "venue": "arXiv",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25145v1",
+      "url": "https://arxiv.org/abs/2612.25145v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25145v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -71,38 +87,54 @@
       "source": "arXiv"
     },
     {
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-      "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.",
-      "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant s...",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "authors": "Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al.",
+      "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...",
       "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22962v1",
-      "url": "https://arxiv.org/abs/2612.22962v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22962v1.pdf",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25139v1",
+      "url": "https://arxiv.org/abs/2612.25139v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25139v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.LG",
-        "eess.SY"
+        "cs.CV",
+        "cs.LG"
       ],
-      "type": "ml",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-      "authors": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
-      "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving...",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "authors": "Benjamin Huth, Daniel Murnane",
+      "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d...",
       "venue": "arXiv",
-      "date": "2026-12-14",
-      "arxiv_id": "2612.22960v1",
-      "url": "https://arxiv.org/abs/2612.22960v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22960v1.pdf",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25133v1",
+      "url": "https://arxiv.org/abs/2612.25133v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25133v1.pdf",
       "categories": [
+        "hep-ex",
         "cs.LG",
-        "eess.SY",
-        "math.OC"
+        "physics.ins-det"
       ],
-      "type": "ml",
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "authors": "Weiye Hu, Baijun Chen, Zhangzheng Tu et al.",
+      "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio...",
+      "venue": "arXiv",
+      "date": "2026-12-15",
+      "arxiv_id": "2612.25122v1",
+      "url": "https://arxiv.org/abs/2612.25122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25122v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     }
