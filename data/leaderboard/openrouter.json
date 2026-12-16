@@ -15,8 +15,8 @@
       "rank": 2,
       "model": "juice-1",
       "organization": "juice",
-      "price_prompt": "0.000004",
-      "price_completion": "0.000022",
+      "price_prompt": "0.0000032",
+      "price_completion": "0.0000176",
       "context_length": 32000
     },
     {
@@ -39,8 +39,8 @@
       "rank": 5,
       "model": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "price_prompt": "0.00000015",
-      "price_completion": "0.0000006",
+      "price_prompt": "0.000000035",
+      "price_completion": "0.00000022",
       "context_length": 1048576
     },
     {
@@ -48,7 +48,7 @@
       "model": "deepseek-v4.1-flash-1214:batch",
       "organization": "deepseek",
       "price_prompt": "0.00000005",
-      "price_completion": "0.0000002",
+      "price_completion": "0.00000015",
       "context_length": 1048576
     },
     {
