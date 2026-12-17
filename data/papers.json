@@ -1,84 +1,103 @@
 {
-  "last_updated": "2026-12-16",
-  "count": 8,
+  "last_updated": "2026-12-17",
+  "count": 9,
   "items": [
     {
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al.",
-      "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "authors": "Maximilian Leutschafft, Angela Dai",
+      "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models....",
       "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25148v1",
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25148v1.pdf",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26367v1",
+      "url": "https://arxiv.org/abs/2612.26367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26367v1.pdf",
       "categories": [
-        "cs.CV",
         "cs.AI"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+      "authors": "Jiří Kubalík, Erik Derner, Naďa Fučelová et al.",
+      "abstract": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this searc...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26359v1",
+      "url": "https://arxiv.org/abs/2612.26359v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26359v1.pdf",
+      "categories": [
+        "cs.NE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "authors": "Woojin Kim, Jaeyoung Do",
+      "abstract": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar scores or single representative targets, obscuring within-group variation and context-...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26341v1",
+      "url": "https://arxiv.org/abs/2612.26341v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26341v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+      "authors": "Anxin Tian, Xing Li, Yiming Li et al.",
+      "abstract": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples. We introduce State-Guided Trajectory Intervention and Repair (STIR). Structured e...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26329v1",
+      "url": "https://arxiv.org/abs/2612.26329v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26329v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+      "authors": "Dinh Nam Pham, Alexander Wißmann, Jasmin Riegel et al.",
+      "abstract": "Virtual humans are increasingly deployed across different platforms in several domains, yet little is known about how they influence the perception of audiovisual speech. We introduce SyDH, a large-scale corpus of audio-driven digital humans designed to address this gap. Our pipeline follows industr...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26353v1",
+      "url": "https://arxiv.org/abs/2612.26353v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26353v1.pdf",
+      "categories": [
+        "cs.HC",
+        "cs.CV",
+        "cs.MM"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "authors": "Yuze Cai, Zehao Wen, Justin Ely et al.",
-      "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon...",
+      "title": "Any CLUE Wheres WALDO?: Golden Circuit-Free Standard Cell Localization and Classification from Noisy IC SEM Images",
+      "authors": "Tishya Sarma Sarkar, Shivam Choudhury, Abhishek Chakraborty et al.",
+      "abstract": "Fabless companies outsource IC fabrication to external foundries, exposing designs to malicious logic alterations, hardware Trojans, IP piracy, overproduction, counterfeiting and reverse engineering. Detecting such modifications in fabricated ICs with existing hardware reverse engineering (HRE) tool...",
       "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25144v1",
-      "url": "https://arxiv.org/abs/2612.25144v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25144v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "authors": "Viet Nguyen, Chi Tran, Anh Nguyen et al.",
-      "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...",
-      "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25141v1",
-      "url": "https://arxiv.org/abs/2612.25141v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25141v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "The Case for Machine Cognition",
-      "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al.",
-      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
-      "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25135v1",
-      "url": "https://arxiv.org/abs/2612.25135v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25135v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-      "authors": "Mehar Khurana, Nikhil Keetha, Khiem Vuong et al.",
-      "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...",
-      "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25145v1",
-      "url": "https://arxiv.org/abs/2612.25145v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25145v1.pdf",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26352v1",
+      "url": "https://arxiv.org/abs/2612.26352v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26352v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -87,54 +106,50 @@
       "source": "arXiv"
     },
     {
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "authors": "Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al.",
-      "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...",
+      "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+      "authors": "Wenshuai Yao, Yuannuo Feng, Yizhe Chen et al.",
+      "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early...",
       "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25139v1",
-      "url": "https://arxiv.org/abs/2612.25139v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25139v1.pdf",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26350v1",
+      "url": "https://arxiv.org/abs/2612.26350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26350v1.pdf",
       "categories": [
-        "cs.CV",
         "cs.LG"
       ],
-      "type": "vision",
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "authors": "Benjamin Huth, Daniel Murnane",
-      "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d...",
+      "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
+      "authors": "Lisheng Chen, Fengkai Liu, Liyun Zhang",
+      "abstract": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-...",
       "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25133v1",
-      "url": "https://arxiv.org/abs/2612.25133v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25133v1.pdf",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26362v1",
+      "url": "https://arxiv.org/abs/2612.26362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26362v1.pdf",
       "categories": [
-        "hep-ex",
-        "cs.LG",
-        "physics.ins-det"
+        "cs.RO"
       ],
-      "type": "benchmark",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "authors": "Weiye Hu, Baijun Chen, Zhangzheng Tu et al.",
-      "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio...",
+      "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+      "authors": "Chen Chen, Jiawei An, Jun Ma et al.",
+      "abstract": "Vision-language models (VLMs) are increasingly used to generate robot control programs from natural language instructions and visual observations. In Code as Policies (CaP), a program can advance even when an action fails, yet asking the agent to verify every step can slow execution. We present Fast...",
       "venue": "arXiv",
-      "date": "2026-12-15",
-      "arxiv_id": "2612.25122v1",
-      "url": "https://arxiv.org/abs/2612.25122v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25122v1.pdf",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.26338v1",
+      "url": "https://arxiv.org/abs/2612.26338v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26338v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.RO"
       ],
-      "type": "benchmark",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     }
