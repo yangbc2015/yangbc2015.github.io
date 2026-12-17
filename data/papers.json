@@ -1,88 +1,19 @@
 {
   "last_updated": "2026-12-17",
-  "count": 8,
+  "count": 7,
   "items": [
     {
-      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
-      "authors": "Maximilian Leutschafft, Angela Dai",
-      "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models....",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji et al.",
+      "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ...",
       "venue": "arXiv",
       "date": "2026-12-16",
-      "arxiv_id": "2612.26367v1",
-      "url": "https://arxiv.org/abs/2612.26367v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26367v1.pdf",
+      "arxiv_id": "2612.27231v1",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27231v1.pdf",
       "categories": [
-        "cs.AI"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-      "authors": "Jiří Kubalík, Erik Derner, Naďa Fučelová et al.",
-      "abstract": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this searc...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.26359v1",
-      "url": "https://arxiv.org/abs/2612.26359v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26359v1.pdf",
-      "categories": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
-      "authors": "Woojin Kim, Jaeyoung Do",
-      "abstract": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar scores or single representative targets, obscuring within-group variation and context-...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.26341v1",
-      "url": "https://arxiv.org/abs/2612.26341v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26341v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
-      "authors": "Anxin Tian, Xing Li, Yiming Li et al.",
-      "abstract": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples. We introduce State-Guided Trajectory Intervention and Repair (STIR). Structured e...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.26329v1",
-      "url": "https://arxiv.org/abs/2612.26329v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26329v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
-      "authors": "Dinh Nam Pham, Alexander Wißmann, Jasmin Riegel et al.",
-      "abstract": "Virtual humans are increasingly deployed across different platforms in several domains, yet little is known about how they influence the perception of audiovisual speech. We introduce SyDH, a large-scale corpus of audio-driven digital humans designed to address this gap. Our pipeline follows industr...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.26353v1",
-      "url": "https://arxiv.org/abs/2612.26353v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26353v1.pdf",
-      "categories": [
-        "cs.HC",
         "cs.CV",
+        "cs.AI",
         "cs.MM"
       ],
       "type": "vision",
@@ -90,15 +21,51 @@
       "source": "arXiv"
     },
     {
-      "title": "Any CLUE Wheres WALDO?: Golden Circuit-Free Standard Cell Localization and Classification from Noisy IC SEM Images",
-      "authors": "Tishya Sarma Sarkar, Shivam Choudhury, Abhishek Chakraborty et al.",
-      "abstract": "Fabless companies outsource IC fabrication to external foundries, exposing designs to malicious logic alterations, hardware Trojans, IP piracy, overproduction, counterfeiting and reverse engineering. Detecting such modifications in fabricated ICs with existing hardware reverse engineering (HRE) tool...",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "authors": "Akshat Gupta, Alexander Lu, Janice May Lin et al.",
+      "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra...",
       "venue": "arXiv",
       "date": "2026-12-16",
-      "arxiv_id": "2612.26352v1",
-      "url": "https://arxiv.org/abs/2612.26352v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26352v1.pdf",
+      "arxiv_id": "2612.27227v1",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27227v1.pdf",
       "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren et al.",
+      "abstract": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.27214v1",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27214v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "authors": "Xiuyu Yang, Haoyu Zhen, Yuncong Yang et al.",
+      "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much ...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.27229v1",
+      "url": "https://arxiv.org/abs/2612.27229v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27229v1.pdf",
+      "categories": [
+        "cs.RO",
         "cs.CV"
       ],
       "type": "vision",
@@ -106,34 +73,54 @@
       "source": "arXiv"
     },
     {
-      "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
-      "authors": "Lisheng Chen, Fengkai Liu, Liyun Zhang",
-      "abstract": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-...",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": "Or Tal, Yossi Adi",
+      "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other ...",
       "venue": "arXiv",
       "date": "2026-12-16",
-      "arxiv_id": "2612.26362v1",
-      "url": "https://arxiv.org/abs/2612.26362v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26362v1.pdf",
+      "arxiv_id": "2612.27220v1",
+      "url": "https://arxiv.org/abs/2612.27220v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27220v1.pdf",
       "categories": [
-        "cs.RO"
+        "cs.SD",
+        "cs.LG"
       ],
-      "type": "ai",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
-      "authors": "Chen Chen, Jiawei An, Jun Ma et al.",
-      "abstract": "Vision-language models (VLMs) are increasingly used to generate robot control programs from natural language instructions and visual observations. In Code as Policies (CaP), a program can advance even when an action fails, yet asking the agent to verify every step can slow execution. We present Fast...",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "authors": "Chao Liu, Ying Shen, Shaowei Liu et al.",
+      "abstract": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis...",
       "venue": "arXiv",
       "date": "2026-12-16",
-      "arxiv_id": "2612.26338v1",
-      "url": "https://arxiv.org/abs/2612.26338v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26338v1.pdf",
+      "arxiv_id": "2612.27215v1",
+      "url": "https://arxiv.org/abs/2612.27215v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27215v1.pdf",
       "categories": [
-        "cs.RO"
+        "cs.CV",
+        "cs.LG"
       ],
-      "type": "ml",
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu et al.",
+      "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t...",
+      "venue": "arXiv",
+      "date": "2026-12-16",
+      "arxiv_id": "2612.27226v1",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27226v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     }

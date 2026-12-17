@@ -3,6 +3,32 @@
   "count": 200,
   "items": [
     {
+      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-17",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
+    {
+      "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
+      "url": "https://36kr.com/p/4105877387462149",
+      "date": "2026-12-17",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "Figure AI发布新一代人形机器人Figure 02，具备更强的自主学习能力",
       "summary": "Figure AI发布新一代人形机器人Figure 02，搭载最新视觉-语言-动作(VLA)模型，在工厂和仓储场景实现更高水平的自主操作。",
       "url": "https://www.figure.ai",
@@ -89,6 +115,86 @@
       ]
     },
     {
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on eve...",
+      "url": "https://arxiv.org/abs/2612.27229v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27229v1",
+      "authors": "Xiuyu Yang, Haoyu Zhen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the curre...",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27226v1",
+      "authors": "Tingyi Yang, Yinghua Zhou et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "You Only Denoise Once: $L1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simpl...",
+      "url": "https://arxiv.org/abs/2612.27170v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27170v1",
+      "authors": "Haodong Li, Shaoteng Liu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge al...",
+      "url": "https://arxiv.org/abs/2612.27082v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27082v1",
+      "authors": "Yifeng Liu, Yuzhen Chen et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "summary": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically grounded guarantees but struggle to accommodate impli...",
+      "url": "https://arxiv.org/abs/2612.27056v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27056v1",
+      "authors": "Milan Ganai, Jadelynn Dao et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
       "summary": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynam...",
       "url": "https://arxiv.org/abs/2612.26362v1",
@@ -153,19 +259,6 @@
       ]
     },
     {
-      "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
-      "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
-      "url": "https://36kr.com/p/4105877387462149",
-      "date": "2026-12-16",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
       "title": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "summary": "[2026年 具 身 智 能 盘点：量产之后，机器人落地成为新考题",
       "url": "https://36kr.com/p/4104845101291138",
@@ -175,6 +268,19 @@
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "具身智能还会继续迭代，但得先过一轮“去泡沫”。",
+      "summary": "具身智能还会继续迭代，但得先过一轮“去泡沫”。",
+      "url": "https://36kr.com/p/4114339683309447",
+      "date": "2026-12-15",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2886,118 +2992,6 @@
       "type": "paper",
       "arxiv_id": "2611.24926v1",
       "authors": "Zi-ang Cao, Kaiyuan Zheng et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Render the Robot, Generate the World: One Video World Model Across Embodiments",
-      "summary": "Predicting the consequences of an agent's actions requires modeling both the body's motion and the environment's response. Most video world models attempt to learn both from numerical actions, even though geometry and kinematics already specify the i...",
-      "url": "https://arxiv.org/abs/2611.24925v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24925v1",
-      "authors": "Yash Jangir, Karan Mirakhor et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Teleoperated Haircutting with Delay Compensation and Passivity-Based Control for Unilateral Internet Teleoperation under Real Communication Uncertainties",
-      "summary": "Robotic haircutting requires accurate motion execution and reliable communication to safely reproduce the operator's commands. Internet-based teleoperation is a key enabling technology to remotely perform precise manipulation tasks such as haircuttin...",
-      "url": "https://arxiv.org/abs/2611.24883v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24883v1",
-      "authors": "Viridiana Luna-Zempoalteca, Zhendai Huang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
-      "summary": "End-to-end autonomous driving systems have been shown to suffer from shortcut learning and causal confusion, limiting their ability to generalize robustly under distribution shift. To mitigate these limitations, recent works based on Vision-Language ...",
-      "url": "https://arxiv.org/abs/2611.24376v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24376v1",
-      "authors": "Hayeon Oh, Donghwan Lee",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "SearchDiffusion: Information-Guided Diffusion Planning for Object Search",
-      "summary": "Object search in unknown environments requires robots to gather useful observations while avoiding obstacles and accounting for limited sensor visibility. We present SearchDiffusion, a diffusion-based planner that generates position and heading traje...",
-      "url": "https://arxiv.org/abs/2611.24375v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24375v1",
-      "authors": "Sausar Karaf, Dmitrii Plotnikov et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Towards Pose-Robust Few-Shot Vision-Language-Action Models",
-      "summary": "Fine-tuning a vision-language-action (VLA) model on a few dozen demonstrations is the standard way to put a manipulation policy on a robot, yet the resulting policy silently assumes that the camera and the robot base stay exactly where they were duri...",
-      "url": "https://arxiv.org/abs/2611.24360v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24360v1",
-      "authors": "Wenhao Li, Zhongyi Han et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Proprioceptive Simultaneous Base and Terrain Elevation Estimation for Legged Robot Locomotion",
-      "summary": "Legged robots in visually degraded environments must rely exclusively on proprioceptive sensing, under which global position and yaw are unobservable. Vertical drift is particularly detrimental, as it corrupts the height reference required by swing-l...",
-      "url": "https://arxiv.org/abs/2611.24310v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24310v1",
-      "authors": "Michael Maravgakis, Stylianos Piperakis et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation",
-      "summary": "Remote endovascular teleoperation requires network performance to be evaluated in relation to physical navigation and operator experience, while the effects of network degradation on the usability of remote endovascular systems remain insufficiently ...",
-      "url": "https://arxiv.org/abs/2611.24280v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24280v1",
-      "authors": "Xingyu Chen, Nikola Fischer et al.",
       "tags": [
         "机器人学习",
         "研究论文",

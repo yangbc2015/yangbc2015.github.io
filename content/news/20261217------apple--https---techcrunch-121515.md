@@ -1,6 +1,6 @@
 ---
 title: '*   [Apple](https://techcrunch.com/tag/apple/)'
-date: '2026-12-16'
+date: '2026-12-17'
 type: industry
 source: TechCrunch
 link: https://techcrunch.com/category/artificial-intelligence/
