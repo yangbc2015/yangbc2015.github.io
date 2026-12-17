@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-17",
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
@@ -102,22 +102,6 @@
         "cs.CV"
       ],
       "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
-      "authors": "Wenshuai Yao, Yuannuo Feng, Yizhe Chen et al.",
-      "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.26350v1",
-      "url": "https://arxiv.org/abs/2612.26350v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26350v1.pdf",
-      "categories": [
-        "cs.LG"
-      ],
-      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
