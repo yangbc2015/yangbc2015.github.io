@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-18",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
@@ -38,52 +38,68 @@
       "source": "arXiv"
     },
     {
-      "title": "TerriFi: Territory Fields of the Earth",
-      "authors": "Maan Qraitem, Brian Wei, Daniel Cher et al.",
-      "abstract": "Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models r...",
+      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+      "authors": "Jiayi Qu, Longlong Lin",
+      "abstract": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either attri...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.27792v1",
-      "url": "https://arxiv.org/abs/2612.27792v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27792v1.pdf",
+      "arxiv_id": "2612.28483v1",
+      "url": "https://arxiv.org/abs/2612.28483v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28483v1.pdf",
       "categories": [
-        "cs.CV",
         "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
-      "authors": "Zihao Luo, Zhonghou Xu, Conrad Zorn et al.",
-      "abstract": "Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting fl...",
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "authors": "Yongxian Wei, Jiafei Lyu, Saiyong Yang et al.",
+      "abstract": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods face the twin challenges of slow convergence from a supervised fine-tuning (SFT) model and incomple...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.27768v1",
-      "url": "https://arxiv.org/abs/2612.27768v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27768v1.pdf",
+      "arxiv_id": "2612.28478v1",
+      "url": "https://arxiv.org/abs/2612.28478v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28478v1.pdf",
       "categories": [
-        "cs.LG",
-        "cs.CV"
+        "cs.AI",
+        "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?",
-      "authors": "Haizhou Ge, Mengshuo Wang, Chen Wang et al.",
-      "abstract": "A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads, kinematics locate this gripper plane, and in a view of it the up axis is a line whose angle gives the rotation to upright. We ask how a vision-languag...",
+      "title": "Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors",
+      "authors": "Chandan Kumar Sah, Jishnu Keshavan",
+      "abstract": "Koopman methods enable linear control of nonlinear robotic systems. However, exact finite-dimensional models remain rare, and the existing analytical quadrotor lift (KQ-LMPC~\\cite{rajkumar2025real}) relies on a truncated expansion valid only at small body rates. We prove that no finite-dimensional o...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.27774v1",
-      "url": "https://arxiv.org/abs/2612.27774v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27774v1.pdf",
+      "arxiv_id": "2612.28474v1",
+      "url": "https://arxiv.org/abs/2612.28474v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28474v1.pdf",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+      "authors": "Jonathan Brokman, Sindhu Padakandla, Roman Vainshtein",
+      "abstract": "Vision-language-action (VLA) policies are vulnerable to adversarial patches, pixel perturbations, malicious instructions, and backdoor triggers. Attacks arising mid-execution are particularly dangerous, as they can induce irreversible physical damage. Existing defences face a trade-off: out-of-distr...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.28459v1",
+      "url": "https://arxiv.org/abs/2612.28459v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28459v1.pdf",
       "categories": [
         "cs.RO"
       ],
-      "type": "nlp",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
