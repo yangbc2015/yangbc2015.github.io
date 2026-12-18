@@ -1,126 +1,89 @@
 {
-  "last_updated": "2026-12-17",
-  "count": 7,
+  "last_updated": "2026-12-18",
+  "count": 5,
   "items": [
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji et al.",
-      "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ...",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "authors": "Shihao Weng, Jiongchi Yu, Yang Feng et al.",
+      "abstract": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an ...",
       "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27231v1",
-      "url": "https://arxiv.org/abs/2612.27231v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27231v1.pdf",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.27806v1",
+      "url": "https://arxiv.org/abs/2612.27806v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27806v1.pdf",
       "categories": [
-        "cs.CV",
+        "cs.CR",
         "cs.AI",
-        "cs.MM"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "authors": "Akshat Gupta, Alexander Lu, Janice May Lin et al.",
-      "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27227v1",
-      "url": "https://arxiv.org/abs/2612.27227v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27227v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren et al.",
-      "abstract": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27214v1",
-      "url": "https://arxiv.org/abs/2612.27214v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27214v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "authors": "Xiuyu Yang, Haoyu Zhen, Yuncong Yang et al.",
-      "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much ...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27229v1",
-      "url": "https://arxiv.org/abs/2612.27229v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27229v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "authors": "Or Tal, Yossi Adi",
-      "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other ...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27220v1",
-      "url": "https://arxiv.org/abs/2612.27220v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27220v1.pdf",
-      "categories": [
-        "cs.SD",
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "authors": "Chao Liu, Ying Shen, Shaowei Liu et al.",
-      "abstract": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27215v1",
-      "url": "https://arxiv.org/abs/2612.27215v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27215v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu et al.",
-      "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t...",
-      "venue": "arXiv",
-      "date": "2026-12-16",
-      "arxiv_id": "2612.27226v1",
-      "url": "https://arxiv.org/abs/2612.27226v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27226v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
+        "cs.SE"
       ],
       "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "authors": "Xuyou Yang, Immanuel Koh",
+      "abstract": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessarily one that occupants would accept. Patients may...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.27786v1",
+      "url": "https://arxiv.org/abs/2612.27786v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27786v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "TerriFi: Territory Fields of the Earth",
+      "authors": "Maan Qraitem, Brian Wei, Daniel Cher et al.",
+      "abstract": "Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models r...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.27792v1",
+      "url": "https://arxiv.org/abs/2612.27792v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27792v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "authors": "Zihao Luo, Zhonghou Xu, Conrad Zorn et al.",
+      "abstract": "Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting fl...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.27768v1",
+      "url": "https://arxiv.org/abs/2612.27768v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27768v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?",
+      "authors": "Haizhou Ge, Mengshuo Wang, Chen Wang et al.",
+      "abstract": "A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads, kinematics locate this gripper plane, and in a view of it the up axis is a line whose angle gives the rotation to upright. We ask how a vision-languag...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.27774v1",
+      "url": "https://arxiv.org/abs/2612.27774v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27774v1.pdf",
+      "categories": [
+        "cs.RO"
+      ],
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     }

@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "count": 200,
   "items": [
     {
       "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "36氪",
       "category": "自主系统",
       "type": "news",
@@ -19,13 +19,61 @@
       "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "url": "https://36kr.com/p/4105877387462149",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
       "tags": [
         "机器人",
         "具身智能"
+      ]
+    },
+    {
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "summary": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessa...",
+      "url": "https://arxiv.org/abs/2612.27786v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27786v1",
+      "authors": "Xuyou Yang, Immanuel Koh",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?",
+      "summary": "A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads, kinematics locate this gripper plane, and in a view of it the up axis is a line whose angle gives th...",
+      "url": "https://arxiv.org/abs/2612.27774v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27774v1",
+      "authors": "Haizhou Ge, Mengshuo Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+      "summary": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste dru...",
+      "url": "https://arxiv.org/abs/2612.27750v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27750v1",
+      "authors": "Prathap Selvakumar",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -112,6 +160,38 @@
         "机器人",
         "人形机器人",
         "波士顿动力"
+      ]
+    },
+    {
+      "title": "TC-Next: Implement Profiles for a Plug-and-Play ISO 11783 Task Controller",
+      "summary": "The Task Controller (TC) of ISO 11783 is used worldwide for prescription maps, section control and documentation, but implements and TCs of different makes still need plugfests, bilateral tests and copied device descriptions to work together. The cau...",
+      "url": "https://arxiv.org/abs/2612.27617v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27617v1",
+      "authors": "Timo Oksanen, Hermann Auernhammer",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Joint Path Planning of Truck and Drone Delivery System Under Wind Disturbances",
+      "summary": "With the recent progress in autonomous drone delivery systems, we explore the problem of collaborative delivery with truck and drone, where a single package is delivered to a target location through their coordination. Unlike existing approaches, tha...",
+      "url": "https://arxiv.org/abs/2612.27608v1",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.27608v1",
+      "authors": "Sai Siddhartha Vivek Dhir Rangoju, Mohit Jangid et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -2915,83 +2995,6 @@
       "type": "paper",
       "arxiv_id": "2611.26031v1",
       "authors": "Abhigyan Singh, Manthan Goyal et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models",
-      "summary": "World models aim to predict environment dynamics under actions, enabling the prediction of action consequences without executing them in the real world. Yet despite producing increasingly realistic videos, current world models often fail to capture h...",
-      "url": "https://arxiv.org/abs/2611.25980v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.25980v1",
-      "authors": "John Won, Yonghoon Dong et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "不搞炫技扎进服务业，具身智能要具备自我造血的能力。",
-      "summary": "不搞炫技扎进服务业，具身智能要具备自我造血的能力。",
-      "url": "https://36kr.com/p/4073722831508612",
-      "date": "2026-11-18",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "$Z$-sight: Unifying Vision-Language-Action and Latent World Modeling",
-      "summary": "We introduce $Z$-sight, a unified robot foundation model that couples vision-language-action (VLA) and generative latent world modeling. Video-based world action models (WAMs) show the value of joint future-and-action generation for control, yet inhe...",
-      "url": "https://arxiv.org/abs/2611.24940v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24940v1",
-      "authors": "Junjie Ye, Yiqi Zhao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models",
-      "summary": "World-action models jointly predict future observations and actions, yet reconstruction-oriented visual representations do not explicitly emphasize the spatial relationships and object-state changes needed for manipulation. We introduce Phoenix, whic...",
-      "url": "https://arxiv.org/abs/2611.24938v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24938v1",
-      "authors": "Yupeng Zheng, Chaoyue Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation",
-      "summary": "Robot reward modeling faces two challenges: generalizing across tasks and accurately tracking progress in long-horizon manipulation. General-purpose reward models demonstrate broad task transfer, but transfer from short-task pretraining to long-horiz...",
-      "url": "https://arxiv.org/abs/2611.24926v1",
-      "date": "2026-11-18",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.24926v1",
-      "authors": "Zi-ang Cao, Kaiyuan Zheng et al.",
       "tags": [
         "机器人学习",
         "研究论文",
