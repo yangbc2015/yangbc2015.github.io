@@ -243,6 +243,19 @@
       ]
     },
     {
+      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
+    {
       "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
       "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
       "url": "https://36kr.com/p/4115714193327617",
@@ -2976,22 +2989,6 @@
       "type": "paper",
       "arxiv_id": "2611.26613v1",
       "authors": "Yiyang Du, Yuxuan Kuang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "A Tutorial on Complementarity-Based Contact Models for Robotics",
-      "summary": "Simulating rigid-body dynamics with contact is fundamental to robotics, from motion synthesis and control to mechanism design. Many widely used simulators rely on cone complementarity formulations, whose physical assumptions and numerical solution re...",
-      "url": "https://arxiv.org/abs/2611.26600v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26600v1",
-      "authors": "Onur Beker, A. René Geist et al.",
       "tags": [
         "机器人学习",
         "研究论文",
