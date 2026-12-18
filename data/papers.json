@@ -1,105 +1,139 @@
 {
   "last_updated": "2026-12-18",
-  "count": 6,
+  "count": 8,
   "items": [
     {
-      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-      "authors": "Shihao Weng, Jiongchi Yu, Yang Feng et al.",
-      "abstract": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an ...",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.",
+      "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.27806v1",
-      "url": "https://arxiv.org/abs/2612.27806v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27806v1.pdf",
+      "arxiv_id": "2612.29444v1",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29444v1.pdf",
       "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.SE"
+        "cs.CV",
+        "cs.AI"
       ],
-      "type": "benchmark",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
-      "authors": "Xuyou Yang, Immanuel Koh",
-      "abstract": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessarily one that occupants would accept. Patients may...",
+      "title": "Joint Discrete Diffusion",
+      "authors": "Andreas Bjerregaard, Ole Winther",
+      "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.27786v1",
-      "url": "https://arxiv.org/abs/2612.27786v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27786v1.pdf",
+      "arxiv_id": "2612.29437v1",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29437v1.pdf",
       "categories": [
+        "cs.LG",
         "cs.AI",
-        "cs.RO"
+        "cs.CL"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
-      "authors": "Jiayi Qu, Longlong Lin",
-      "abstract": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either attri...",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al.",
+      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.28483v1",
-      "url": "https://arxiv.org/abs/2612.28483v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28483v1.pdf",
+      "arxiv_id": "2612.29450v1",
+      "url": "https://arxiv.org/abs/2612.29450v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29450v1.pdf",
       "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu et al.",
+      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.29449v1",
+      "url": "https://arxiv.org/abs/2612.29449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29449v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "authors": "Connor Dunlop, Pinar Yanardag",
+      "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.29448v1",
+      "url": "https://arxiv.org/abs/2612.29448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29448v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.",
+      "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.29447v1",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29447v1.pdf",
+      "categories": [
+        "cs.CV",
         "cs.LG"
       ],
-      "type": "ml",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
-      "authors": "Yongxian Wei, Jiafei Lyu, Saiyong Yang et al.",
-      "abstract": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods face the twin challenges of slow convergence from a supervised fine-tuning (SFT) model and incomple...",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li et al.",
+      "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these mo...",
       "venue": "arXiv",
       "date": "2026-12-17",
-      "arxiv_id": "2612.28478v1",
-      "url": "https://arxiv.org/abs/2612.28478v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28478v1.pdf",
+      "arxiv_id": "2612.29441v1",
+      "url": "https://arxiv.org/abs/2612.29441v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29441v1.pdf",
       "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors",
-      "authors": "Chandan Kumar Sah, Jishnu Keshavan",
-      "abstract": "Koopman methods enable linear control of nonlinear robotic systems. However, exact finite-dimensional models remain rare, and the existing analytical quadrotor lift (KQ-LMPC~\\cite{rajkumar2025real}) relies on a truncated expansion valid only at small body rates. We prove that no finite-dimensional o...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.28474v1",
-      "url": "https://arxiv.org/abs/2612.28474v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28474v1.pdf",
-      "categories": [
-        "cs.RO",
-        "eess.SY"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
-      "authors": "Jonathan Brokman, Sindhu Padakandla, Roman Vainshtein",
-      "abstract": "Vision-language-action (VLA) policies are vulnerable to adversarial patches, pixel perturbations, malicious instructions, and backdoor triggers. Attacks arising mid-execution are particularly dangerous, as they can induce irreversible physical damage. Existing defences face a trade-off: out-of-distr...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.28459v1",
-      "url": "https://arxiv.org/abs/2612.28459v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28459v1.pdf",
-      "categories": [
+        "cs.CV",
         "cs.RO"
       ],
-      "type": "ai",
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "authors": "Eliot Xing, Eric Heiden, Miles Macklin",
+      "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integr...",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "arxiv_id": "2612.29429v1",
+      "url": "https://arxiv.org/abs/2612.29429v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29429v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     }

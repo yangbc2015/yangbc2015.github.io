@@ -29,6 +29,86 @@
       ]
     },
     {
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional percepti...",
+      "url": "https://arxiv.org/abs/2612.29441v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29441v1",
+      "authors": "Yiwei Lyu, Stefano Ambrogio et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing an...",
+      "url": "https://arxiv.org/abs/2612.29429v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29429v1",
+      "authors": "Eliot Xing, Eric Heiden et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introdu...",
+      "url": "https://arxiv.org/abs/2612.29411v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29411v1",
+      "authors": "Tian Gao, Zhengxu Yan et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "WAMology: What Matters in World Action Modeling",
+      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain larg...",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29375v1",
+      "authors": "Elie Aljalbout, Moritz Reuss et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe fu...",
+      "url": "https://arxiv.org/abs/2612.29367v1",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29367v1",
+      "authors": "Shuhong Zheng, Sushant Veer et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
       "summary": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessa...",
       "url": "https://arxiv.org/abs/2612.27786v1",
@@ -160,6 +240,19 @@
         "机器人",
         "人形机器人",
         "波士顿动力"
+      ]
+    },
+    {
+      "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "url": "https://36kr.com/p/4115714193327617",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2899,102 +2992,6 @@
       "type": "paper",
       "arxiv_id": "2611.26600v1",
       "authors": "Onur Beker, A. René Geist et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
-      "summary": "Robotic vision-language-action (VLA) models can execute diverse individual manipulation skills, yet they still struggle with long-horizon loco-manipulation tasks, where temporal structure, skills, and precision are tightly coupled within a monolithic...",
-      "url": "https://arxiv.org/abs/2611.26596v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26596v1",
-      "authors": "Kai Lu, Chenyang Ma et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
-      "summary": "Vision-Language-Action (VLA) models have advanced rapidly in language-conditioned robotic manipulation, yet existing benchmarks mainly evaluate gripper--object contact and largely ignore how objects interact with the environment through gravity, fric...",
-      "url": "https://arxiv.org/abs/2611.26565v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26565v1",
-      "authors": "Hao Vo, Taisei Hanyu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning",
-      "summary": "Humanoid locomotion research has advanced rapidly on walking and running, but \\emph {object-mediated} locomotion, in which a robot must coordinate its body with a passive external object, remains difficult. One challenging task is skateboarding, whic...",
-      "url": "https://arxiv.org/abs/2611.26054v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26054v1",
-      "authors": "Ganeshvar Soenessardien, Michael Przystupa et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction",
-      "summary": "High-fidelity scene reconstruction with an unmanned aerial vehicle (UAV) requires more than identifying valuable viewpoints: the system must autonomously acquire informative observations and determine task completion under different sensing configura...",
-      "url": "https://arxiv.org/abs/2611.26048v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26048v1",
-      "authors": "Xiaofeng Jin, Ningbo Bu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation",
-      "summary": "Scaling embodied interaction data requires a broad collection of usable tasks, yet specifying and validating each task instance remains costly. We present AgenticTask, an agent-based framework that expands existing task collections under human intent...",
-      "url": "https://arxiv.org/abs/2611.26046v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26046v1",
-      "authors": "Kang Wang, Xiaolei Zhou et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Close&Safe: Maximal Task Preservation for Redundant Manipulators via C-Space Boundary Detour",
-      "summary": "Contact-rich manipulation such as wiping, polishing and surface inspection specifies the task as a continuous end-effector trajectory rather than a goal pose. When an obstacle absent from the planning model intersects it, conventional planners return...",
-      "url": "https://arxiv.org/abs/2611.26031v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26031v1",
-      "authors": "Abhigyan Singh, Manthan Goyal et al.",
       "tags": [
         "机器人学习",
         "研究论文",

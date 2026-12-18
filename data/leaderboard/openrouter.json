@@ -48,7 +48,7 @@
       "model": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
       "price_prompt": "0.000000034",
-      "price_completion": "0.00000046",
+      "price_completion": "0.0000005",
       "context_length": 1048576
     },
     {
@@ -103,16 +103,16 @@
       "rank": 13,
       "model": "qwen4-35b-a3b",
       "organization": "qwen",
-      "price_prompt": "0.00000002",
-      "price_completion": "0.00000015",
+      "price_prompt": "0.00000006",
+      "price_completion": "0.00000036",
       "context_length": 1048576
     },
     {
       "rank": 14,
       "model": "qwen4-35b-a3b:tee",
       "organization": "qwen",
-      "price_prompt": "0.000000029",
-      "price_completion": "0.000000175",
+      "price_prompt": "0.000000036",
+      "price_completion": "0.00000022",
       "context_length": 1048576
     },
     {
