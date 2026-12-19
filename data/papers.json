@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-19",
-  "count": 5,
+  "count": 3,
   "items": [
     {
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
@@ -51,40 +51,6 @@
         "cs.LG"
       ],
       "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-      "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li et al.",
-      "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these mo...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.29441v1",
-      "url": "https://arxiv.org/abs/2612.29441v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29441v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "authors": "Eliot Xing, Eric Heiden, Miles Macklin",
-      "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integr...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.29429v1",
-      "url": "https://arxiv.org/abs/2612.29429v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29429v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     }
