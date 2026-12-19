@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18",
-  "count": 8,
+  "last_updated": "2026-12-19",
+  "count": 5,
   "items": [
     {
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
@@ -34,55 +34,6 @@
         "cs.CL"
       ],
       "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al.",
-      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.29450v1",
-      "url": "https://arxiv.org/abs/2612.29450v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29450v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.IR"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu et al.",
-      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.29449v1",
-      "url": "https://arxiv.org/abs/2612.29449v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29449v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "authors": "Connor Dunlop, Pinar Yanardag",
-      "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th...",
-      "venue": "arXiv",
-      "date": "2026-12-17",
-      "arxiv_id": "2612.29448v1",
-      "url": "https://arxiv.org/abs/2612.29448v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29448v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
