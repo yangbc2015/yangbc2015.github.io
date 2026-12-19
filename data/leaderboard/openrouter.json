@@ -5,6 +5,30 @@
   "models": [
     {
       "rank": 1,
+      "model": "intellect-4",
+      "organization": "prime-intellect",
+      "price_prompt": "0.0000001",
+      "price_completion": "0.0000004",
+      "context_length": 1048576
+    },
+    {
+      "rank": 2,
+      "model": "intellect-4:free",
+      "organization": "prime-intellect",
+      "price_prompt": "0",
+      "price_completion": "0",
+      "context_length": 1048576
+    },
+    {
+      "rank": 3,
+      "model": "muse-glimmer-1.5",
+      "organization": "meta",
+      "price_prompt": "0.0000003",
+      "price_completion": "0.0000012",
+      "context_length": 1048576
+    },
+    {
+      "rank": 4,
       "model": "gemini-helium-latest",
       "organization": "~google",
       "price_prompt": "0.0000015",
@@ -12,7 +36,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 2,
+      "rank": 5,
       "model": "gemini-helium",
       "organization": "google",
       "price_prompt": "0.0000015",
@@ -20,7 +44,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 3,
+      "rank": 6,
       "model": "gemini-helium:batch",
       "organization": "google",
       "price_prompt": "0.00000075",
@@ -28,7 +52,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 4,
+      "rank": 7,
       "model": "mistral-5-flash",
       "organization": "mistralai",
       "price_prompt": "0.000000084",
@@ -36,7 +60,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 5,
+      "rank": 8,
       "model": "mistral-5-nano",
       "organization": "mistralai",
       "price_prompt": "0.000000042",
@@ -44,7 +68,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 6,
+      "rank": 9,
       "model": "nex-ic",
       "organization": "nex-agi",
       "price_prompt": "0.0000006",
@@ -52,7 +76,7 @@
       "context_length": 262144
     },
     {
-      "rank": 7,
+      "rank": 10,
       "model": "lyria-4",
       "organization": "google",
       "price_prompt": "0",
@@ -60,7 +84,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 8,
+      "rank": 11,
       "model": "juice-1",
       "organization": "juice",
       "price_prompt": "0.0000032",
@@ -68,7 +92,7 @@
       "context_length": 32000
     },
     {
-      "rank": 9,
+      "rank": 12,
       "model": "toolcall-fast:free",
       "organization": "scaledown",
       "price_prompt": "0",
@@ -76,52 +100,28 @@
       "context_length": 100000
     },
     {
-      "rank": 10,
+      "rank": 13,
       "model": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "price_prompt": "0.000000034",
+      "price_prompt": "0.00000015",
       "price_completion": "0.0000006",
       "context_length": 1048576
     },
     {
-      "rank": 11,
+      "rank": 14,
       "model": "deepseek-v4.1-flash-1214:batch",
       "organization": "deepseek",
-      "price_prompt": "0.000000048",
-      "price_completion": "0.00000019",
+      "price_prompt": "0.00000005",
+      "price_completion": "0.00000015",
       "context_length": 1048576
     },
     {
-      "rank": 12,
+      "rank": 15,
       "model": "deepseek-v4.1-flash-1214:tee",
       "organization": "deepseek",
       "price_prompt": "0.00000055",
       "price_completion": "0.0000014",
       "context_length": 1048576
-    },
-    {
-      "rank": 13,
-      "model": "gpt-6.3-astra",
-      "organization": "openai",
-      "price_prompt": "0.000008",
-      "price_completion": "0.00004",
-      "context_length": 1050000
-    },
-    {
-      "rank": 14,
-      "model": "gpt-6.3-astra:batch",
-      "organization": "openai",
-      "price_prompt": "0.000004",
-      "price_completion": "0.00002",
-      "context_length": 1050000
-    },
-    {
-      "rank": 15,
-      "model": "gemini-nano-banana-3",
-      "organization": "google",
-      "price_prompt": "0.0000015",
-      "price_completion": "0.0000075",
-      "context_length": 131072
     }
   ]
 }
