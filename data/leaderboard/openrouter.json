@@ -103,8 +103,8 @@
       "rank": 13,
       "model": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "price_prompt": "0.000000019",
-      "price_completion": "0.000000095",
+      "price_prompt": "0.000000034",
+      "price_completion": "0.0000006",
       "context_length": 1048576
     },
     {
