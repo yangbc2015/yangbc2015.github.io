@@ -1,12 +1,73 @@
 {
-  "date": "2026-12-20",
-  "last_updated": "2026-12-20",
+  "date": "2026-12-21",
+  "last_updated": "2026-12-21",
   "categories": {
     "ai": {
       "name": "人工智能",
       "icon": "🤖",
-      "count": 0,
-      "items": []
+      "count": 5,
+      "items": [
+        {
+          "title": "Markdown Content:",
+          "link": "https://www.jiqizhixin.com/search/articles/Markdown Conten",
+          "summary": "Markdown Content:...",
+          "date": "2026-12-21",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+          "link": "https://www.jiqizhixin.com/search/articles/从世界预测到自主进化，优必选 ",
+          "summary": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式...",
+          "date": "2026-12-21",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
+          "link": "https://www.jiqizhixin.com/search/articles/Anthropic惹毛AI圈！",
+          "summary": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？...",
+          "date": "2026-12-21",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+          "link": "https://www.jiqizhixin.com/search/articles/让AI为芯片「降温」：Disc",
+          "summary": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期...",
+          "date": "2026-12-19",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        },
+        {
+          "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+          "link": "https://www.jiqizhixin.com/search/articles/告别长序列OOM与动态拖尾！浙",
+          "summary": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑...",
+          "date": "2026-12-19",
+          "source": "机器之心",
+          "type": "industry",
+          "tags": [
+            "AI",
+            "人工智能"
+          ]
+        }
+      ]
     },
     "economy": {
       "name": "宏观经济",

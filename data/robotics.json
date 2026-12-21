@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "count": 200,
   "items": [
+    {
+      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-21",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
     {
       "title": "Figure AI发布新一代人形机器人Figure 02，具备更强的自主学习能力",
       "summary": "Figure AI发布新一代人形机器人Figure 02，搭载最新视觉-语言-动作(VLA)模型，在工厂和仓储场景实现更高水平的自主操作。",
@@ -89,16 +102,83 @@
       ]
     },
     {
-      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-20",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
+      "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
+      "summary": "Learning equivalence classes removes redundancy by identifying different realizations that represent the same input. Existing group-based equivalence methods accommodate redundant variation through a shared transformation structure, using explicit gr...",
+      "url": "https://arxiv.org/abs/2612.30001v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.30001v1",
+      "authors": "Tai Hyoung Rhee, Chaehyeon Song et al.",
       "tags": [
-        "机器人",
-        "无人机"
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+      "summary": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot...",
+      "url": "https://arxiv.org/abs/2612.29980v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29980v1",
+      "authors": "Yufei Zhu, Runyi Yu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space",
+      "summary": "As service robots enter public streets, their failures raise challenges for the management of shared public space. A stopped sidewalk robot can obstruct pedestrian access and disproportionately affect disabled pedestrians who depend on continuous acc...",
+      "url": "https://arxiv.org/abs/2612.29962v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29962v1",
+      "authors": "Kaizhen Tan, Tim Guangyu Wu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+      "summary": "Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajectories as disposable ...",
+      "url": "https://arxiv.org/abs/2612.29957v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29957v1",
+      "authors": "Hansheng Liang, Junyuan Liang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "EventVLA: Where Actions Meet the World",
+      "summary": "Continuous vision-language-action (VLA) policies have scaled imitation learning to large manipulation datasets, yet training them solely on short-horizon action chunks spends most supervision on repetitive free-space transit rather than physical cont...",
+      "url": "https://arxiv.org/abs/2612.29910v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.29910v1",
+      "authors": "Dian Zhou, Yipeng Tang",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -195,32 +275,6 @@
       ]
     },
     {
-      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-17",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "无人机"
-      ]
-    },
-    {
-      "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
-      "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
-      "url": "https://36kr.com/p/4115714193327617",
-      "date": "2026-12-17",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
       "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
       "summary": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessa...",
       "url": "https://arxiv.org/abs/2612.27786v1",
@@ -266,6 +320,32 @@
         "机器人学习",
         "研究论文",
         "arXiv"
+      ]
+    },
+    {
+      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
+    {
+      "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "url": "https://36kr.com/p/4115714193327617",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2918,77 +2998,6 @@
       "type": "paper",
       "arxiv_id": "2611.27633v1",
       "authors": "Xinrui Wang, Ziwei Lan et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[36氪首发丨 具 身 智 能 建筑机器人企业完成超亿级融资，连续三年订单复合增长率超100%",
-      "summary": "[36氪首发丨 具 身 智 能 建筑机器人企业完成超亿级融资，连续三年订单复合增长率超100%",
-      "url": "https://36kr.com/p/4070571639067782",
-      "date": "2026-11-20",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "人形降温，具身智能之路还很长久",
-      "summary": "人形降温，具身智能之路还很长久",
-      "url": "https://36kr.com/p/4076355647525767",
-      "date": "2026-11-19",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能",
-        "人形机器人"
-      ]
-    },
-    {
-      "title": "星辰智算获融资，研发AI认知调度层赋能具身智能",
-      "summary": "星辰智算获融资，研发AI认知调度层赋能具身智能",
-      "url": "https://36kr.com/p/4066495189849221",
-      "date": "2026-11-19",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
-      "summary": "Videos reveal how the world changes, but rarely the actions that cause those changes. Latent action learning recovers such supervision from visual transitions, yet often learns the underlying dynamics largely from scratch. We ask whether a pretrained...",
-      "url": "https://arxiv.org/abs/2611.26617v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26617v1",
-      "authors": "Yuxin Jiang, Wenqiang Sun et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
-      "summary": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success...",
-      "url": "https://arxiv.org/abs/2611.26613v1",
-      "date": "2026-11-19",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.26613v1",
-      "authors": "Yiyang Du, Yuxuan Kuang et al.",
       "tags": [
         "机器人学习",
         "研究论文",
