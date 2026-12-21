@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T14:00:30.255291+00:00",
+  "last_updated": "2026-12-21T23:58:16.294841+00:00",
   "source": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/leaderboards/models",
   "description": "综合AI模型性能排行榜，基于智能指数、价格、输出速度、上下文窗口等多维度指标对模型进行评测。",
   "models": [
     {
-      "rank": 6,
-      "model": "Claude Opus 5.5",
+      "rank": 3,
+      "model": "Claude Opus 5.6",
       "organization": "Anthropic",
       "intelligence_index": 0,
       "price_per_1m_tokens": 0,
@@ -17,8 +17,8 @@
       "icon": "⚡"
     },
     {
-      "rank": 10,
-      "model": "Claude Sonnet 5.5",
+      "rank": 6,
+      "model": "Claude Sonnet 5.6",
       "organization": "Anthropic",
       "intelligence_index": 0,
       "price_per_1m_tokens": 0,
