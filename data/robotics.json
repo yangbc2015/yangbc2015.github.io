@@ -3,6 +3,19 @@
   "count": 200,
   "items": [
     {
+      "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "url": "https://36kr.com/p/4121406929965321",
+      "date": "2026-12-21",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "人形机器人"
+      ]
+    },
+    {
       "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "url": "https://36kr.com/p/4115807152064000",
@@ -99,6 +112,86 @@
         "机器人",
         "人形机器人",
         "波士顿动力"
+      ]
+    },
+    {
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies be...",
+      "url": "https://arxiv.org/abs/2612.31359v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.31359v1",
+      "authors": "Yifan Lin, Bowen Li et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use...",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.31345v1",
+      "authors": "Rui Li, Zexin He et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+      "summary": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coeff...",
+      "url": "https://arxiv.org/abs/2612.31283v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.31283v1",
+      "authors": "Jahan Zeb Gul",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+      "summary": "We study whether frontier multimodal language models (LMs) reliably refuse instructions that could harm humans when controlling real robots. We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a r...",
+      "url": "https://arxiv.org/abs/2612.31228v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.31228v1",
+      "authors": "Christopher Leet, Achyutha Menon et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Walking and Running on Yielding and Fluidizing Ground",
+      "summary": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the perform...",
+      "url": "https://arxiv.org/abs/2612.31180v1",
+      "date": "2026-12-18",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.31180v1",
+      "authors": "Feifei Qian, Tingnan Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -2905,99 +2998,6 @@
       "type": "paper",
       "arxiv_id": "2611.29195v1",
       "authors": "Yanhan Lin, Yuliang Wu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "WISE2026具身智能文商旅分会场首批嘉宾官宣",
-      "summary": "WISE2026具身智能文商旅分会场首批嘉宾官宣",
-      "url": "https://36kr.com/p/4077464212542596",
-      "date": "2026-11-20",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design",
-      "summary": "Dexterous hand design demands repeated expert work across geometry, robot-description code, collision debugging, grasp initialization, and policy training. We present Task2Hand, a Skill: a specification package that turns a functional manipulation br...",
-      "url": "https://arxiv.org/abs/2611.27967v1",
-      "date": "2026-11-20",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.27967v1",
-      "authors": "Haoyang Wang, Weibo Gao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform",
-      "summary": "Neuromorphic sensing and computing offer a promising alternative to conventional deep learning pipelines for mobile robots, where perception must run continuously under tight latency and energy constraints. However, most neuromorphic solutions are st...",
-      "url": "https://arxiv.org/abs/2611.27953v1",
-      "date": "2026-11-20",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.27953v1",
-      "authors": "Guillem Fustier-Castillo, Ruben Ribes-Serrano et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage",
-      "summary": "When a robot is damaged, it must decide which routes it can still afford, and the amount of risk it may accept can change from one mission to the next. We argue that whether a learned model helps such a robot depends on its decision interface, that i...",
-      "url": "https://arxiv.org/abs/2611.27939v1",
-      "date": "2026-11-20",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.27939v1",
-      "authors": "Hassan Iqbal, Krishna Kumar",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Interactive Semi-Parametric On-Track Learning for Vehicle Dynamics in Autonomous Racing",
-      "summary": "Autonomous racing requires an accurate vehicle dynamics model near the limits of handling, yet a mismatch between the nominal and actual dynamics inevitably remains. To reduce this mismatch, existing methods learn from on-track data, i.e., data colle...",
-      "url": "https://arxiv.org/abs/2611.27932v1",
-      "date": "2026-11-20",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.27932v1",
-      "authors": "Jungbin Kim, Youngim Nam et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
-      "summary": "Vision-language models (VLMs) exhibit strong semantic understanding but remain limited in their ability to reason about metric 3D space in the physical world. Existing VLMs typically infer 3D scene structure from one or more images without known came...",
-      "url": "https://arxiv.org/abs/2611.27915v1",
-      "date": "2026-11-20",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.27915v1",
-      "authors": "Chi Yan, Guoyang Zhao et al.",
       "tags": [
         "机器人学习",
         "研究论文",

@@ -1,35 +1,18 @@
 {
   "last_updated": "2026-12-21",
-  "count": 10,
+  "count": 8,
   "items": [
     {
-      "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
-      "authors": "Daniel M. Muepu, Yutaka Watanobe, Md Faizul Ibne Amin et al.",
-      "abstract": "Do programmers who use AI assistants submit solutions that are more alike? Programmers reuse templates, so a similarity measure can respond to the author instead of the solution. On an author-controlled validation task, standard measures reach AUCs of 0.515 to 0.625, while a contrastively fine-tuned...",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": "Rui Li, Zexin He, Chengkai Jin et al.",
+      "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30028v1",
-      "url": "https://arxiv.org/abs/2612.30028v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30028v1.pdf",
+      "arxiv_id": "2612.31345v1",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31345v1.pdf",
       "categories": [
-        "cs.SE",
-        "cs.AI",
-        "cs.ET"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
-      "authors": "Wenxin Xu, Chen Jason Zhang, Xiao-Yong Wei et al.",
-      "abstract": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is dif...",
-      "venue": "arXiv",
-      "date": "2026-12-18",
-      "arxiv_id": "2612.30014v1",
-      "url": "https://arxiv.org/abs/2612.30014v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30014v1.pdf",
-      "categories": [
+        "cs.RO",
         "cs.AI"
       ],
       "type": "ml",
@@ -37,32 +20,17 @@
       "source": "arXiv"
     },
     {
-      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
-      "authors": "Zongye Lyu, Yu Liu, Lizhen Qu",
-      "abstract": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain. But top-k selection scores each passage on its own, by how well...",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "authors": "Ethan Mendes, Syrine Belakaria, Alan Ritter et al.",
+      "abstract": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30020v1",
-      "url": "https://arxiv.org/abs/2612.30020v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30020v1.pdf",
+      "arxiv_id": "2612.31328v1",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31328v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.IR"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
-      "authors": "Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team",
-      "abstract": "We evaluate whole-book prediction and exact recall in Omega-1B, which retains 2 KiB of history per stream. Between 2 billion and 10 billion continuation targets, pooled loss fell from 2.71052 to 2.33277 bits per byte (BPB) on 100 PG-19 test books and from 2.72016 to 2.33394 on 24 screened books. Eve...",
-      "venue": "arXiv",
-      "date": "2026-12-18",
-      "arxiv_id": "2612.29956v1",
-      "url": "https://arxiv.org/abs/2612.29956v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29956v1.pdf",
-      "categories": [
+        "cs.LG",
+        "cs.AI",
         "cs.CL"
       ],
       "type": "nlp",
@@ -70,105 +38,100 @@
       "source": "arXiv"
     },
     {
-      "title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
-      "authors": "Teng Zhang, Boxiao Yu, Wei Shao et al.",
-      "abstract": "Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated PET scans are costly and expose participants to additional ionizing radiation. In this work, we investigated whether baseline tau PET images and long...",
+      "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+      "authors": "Levon Papikyan, Elliot Lichtman, Awni Altabaa et al.",
+      "abstract": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic an...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30026v1",
-      "url": "https://arxiv.org/abs/2612.30026v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30026v1.pdf",
+      "arxiv_id": "2612.31244v1",
+      "url": "https://arxiv.org/abs/2612.31244v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31244v1.pdf",
       "categories": [
-        "eess.IV",
-        "cs.CV",
-        "physics.med-ph"
+        "cs.CL",
+        "stat.ML"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "authors": "Yang Liu, Zhenwei Wang, Yijia Guo et al.",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng...",
+      "venue": "arXiv",
+      "date": "2026-12-18",
+      "arxiv_id": "2612.31363v1",
+      "url": "https://arxiv.org/abs/2612.31363v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31363v1.pdf",
+      "categories": [
+        "cs.CV"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
-      "authors": "Johnpaul Ogah",
-      "abstract": "Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images? We test 15 combinations of vision-language classifiers and datasets in pathology and chest radiography. We test compression with the Joint Photographic Experts Group standard. We compare a baseline promp...",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju et al.",
+      "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30024v1",
-      "url": "https://arxiv.org/abs/2612.30024v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30024v1.pdf",
+      "arxiv_id": "2612.31362v1",
+      "url": "https://arxiv.org/abs/2612.31362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31362v1.pdf",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "cs.CV"
       ],
-      "type": "nlp",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
-      "authors": "Ruitao Feng, Xudong Hong, Mayank Jobanputra et al.",
-      "abstract": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports reporting, a major chall...",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "authors": "Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey",
+      "abstract": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. W...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30538v1",
-      "url": "https://arxiv.org/abs/2612.30538v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30538v1.pdf",
+      "arxiv_id": "2612.31361v1",
+      "url": "https://arxiv.org/abs/2612.31361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31361v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.IR",
         "cs.LG"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
-      "authors": "Andreas Metzger, Vincent Dennis Judyanto",
-      "abstract": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process adaptations to prevent or mitigate undesirable outcomes. To balance alarm earliness a...",
-      "venue": "arXiv",
-      "date": "2026-12-18",
-      "arxiv_id": "2612.30534v1",
-      "url": "https://arxiv.org/abs/2612.30534v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30534v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.SE"
       ],
       "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill",
-      "authors": "Hyunyoung Han, Jieyeon Woo, Mingyu Han et al.",
-      "abstract": "Embodied skills often rely on control relations that performers enact but cannot readily articulate, making them hard to teach. Video demonstrations show skilled performance but not which of many cues are critical. We investigate how learned robot policies can support the identification of candidate...",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "authors": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al.",
+      "abstract": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a ...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30529v1",
-      "url": "https://arxiv.org/abs/2612.30529v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30529v1.pdf",
+      "arxiv_id": "2612.31360v1",
+      "url": "https://arxiv.org/abs/2612.31360v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31360v1.pdf",
       "categories": [
-        "cs.HC",
-        "cs.RO"
+        "cs.CV",
+        "cs.LG"
       ],
-      "type": "ai",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning",
-      "authors": "Xinyuan Yuan, Yangbo Feng, Wandong Zhang et al.",
-      "abstract": "A robot that learns continually should not only keep its skills but become a better learner with each one. We study this cumulative skill acquisition in continual vision-language-action (VLA) learning, with a few demonstrations per skill and no stored data. Modular learners avoid forgetting by freez...",
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "authors": "Yifan Lin, Bowen Li, Ziyong Ma et al.",
+      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcemen...",
       "venue": "arXiv",
       "date": "2026-12-18",
-      "arxiv_id": "2612.30528v1",
-      "url": "https://arxiv.org/abs/2612.30528v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30528v1.pdf",
+      "arxiv_id": "2612.31359v1",
+      "url": "https://arxiv.org/abs/2612.31359v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31359v1.pdf",
       "categories": [
         "cs.RO"
       ],
-      "type": "nlp",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
