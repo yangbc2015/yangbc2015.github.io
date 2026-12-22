@@ -21,7 +21,7 @@
     },
     {
       "rank": 3,
-      "model": "claude-sonnet-5.6",
+      "model": "claude-opus-5.6:batch",
       "organization": "anthropic",
       "price_prompt": "0.000002",
       "price_completion": "0.00001",
@@ -29,6 +29,22 @@
     },
     {
       "rank": 4,
+      "model": "claude-sonnet-5.6",
+      "organization": "anthropic",
+      "price_prompt": "0.000002",
+      "price_completion": "0.00001",
+      "context_length": 1000000
+    },
+    {
+      "rank": 5,
+      "model": "claude-sonnet-5.6:batch",
+      "organization": "anthropic",
+      "price_prompt": "0.000001",
+      "price_completion": "0.000005",
+      "context_length": 1000000
+    },
+    {
+      "rank": 6,
       "model": "subq-savant-1.5",
       "organization": "subquadratic",
       "price_prompt": "0.00000005",
@@ -36,7 +52,7 @@
       "context_length": 4194304
     },
     {
-      "rank": 5,
+      "rank": 7,
       "model": "intellect-4",
       "organization": "prime-intellect",
       "price_prompt": "0.0000001",
@@ -44,7 +60,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 6,
+      "rank": 8,
       "model": "intellect-4:free",
       "organization": "prime-intellect",
       "price_prompt": "0",
@@ -52,7 +68,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 7,
+      "rank": 9,
       "model": "muse-glimmer-1.5",
       "organization": "meta",
       "price_prompt": "0.0000003",
@@ -60,7 +76,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 8,
+      "rank": 10,
       "model": "gemini-helium-latest",
       "organization": "~google",
       "price_prompt": "0.0000015",
@@ -68,7 +84,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 9,
+      "rank": 11,
       "model": "gemini-helium",
       "organization": "google",
       "price_prompt": "0.0000015",
@@ -76,7 +92,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 10,
+      "rank": 12,
       "model": "gemini-helium:batch",
       "organization": "google",
       "price_prompt": "0.00000075",
@@ -84,7 +100,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 11,
+      "rank": 13,
       "model": "mistral-5-flash",
       "organization": "mistralai",
       "price_prompt": "0.000000084",
@@ -92,7 +108,7 @@
       "context_length": 1048576
     },
     {
-      "rank": 12,
+      "rank": 14,
       "model": "mistral-5-nano",
       "organization": "mistralai",
       "price_prompt": "0.000000042",
@@ -100,28 +116,12 @@
       "context_length": 1048576
     },
     {
-      "rank": 13,
+      "rank": 15,
       "model": "nex-ic",
       "organization": "nex-agi",
       "price_prompt": "0.0000006",
       "price_completion": "0.0000024",
       "context_length": 262144
-    },
-    {
-      "rank": 14,
-      "model": "lyria-4",
-      "organization": "google",
-      "price_prompt": "0",
-      "price_completion": "0",
-      "context_length": 1048576
-    },
-    {
-      "rank": 15,
-      "model": "juice-1",
-      "organization": "juice",
-      "price_prompt": "0.0000032",
-      "price_completion": "0.0000176",
-      "context_length": 32000
     }
   ]
 }
