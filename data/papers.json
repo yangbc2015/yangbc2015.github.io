@@ -1,18 +1,17 @@
 {
   "last_updated": "2026-12-22",
-  "count": 10,
+  "count": 6,
   "items": [
     {
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "authors": "Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu et al.",
-      "abstract": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an archit...",
+      "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
+      "authors": "Mohammad Saleh Torkestani, Taha Mansouri",
+      "abstract": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, and which part has it insured. This article argues that the appropriate unit of analysis is each head ...",
       "venue": "arXiv",
       "date": "2026-12-20",
-      "arxiv_id": "2612.31368v1",
-      "url": "https://arxiv.org/abs/2612.31368v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.31368v1.pdf",
+      "arxiv_id": "2612.33699v1",
+      "url": "https://arxiv.org/abs/2612.33699v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33699v1.pdf",
       "categories": [
-        "cs.MA",
         "cs.AI"
       ],
       "type": "ai",
@@ -20,18 +19,18 @@
       "source": "arXiv"
     },
     {
-      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
-      "authors": "Nicolas Schuler, Vincenzo Scotti, Raffaela Mirandola",
-      "abstract": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Under this view, Markov Chain Monte Carlo methods such as single-site Gibbs sampling explore assignments with progressively fewer violations. Exact update...",
+      "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
+      "authors": "Philip-Roman Adam, Alexander Horn, Manas Gowda et al.",
+      "abstract": "Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets researchers reconstruct observations and rewards from vehicle records and study how bus priority af...",
       "venue": "arXiv",
       "date": "2026-12-20",
-      "arxiv_id": "2612.33108v1",
-      "url": "https://arxiv.org/abs/2612.33108v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33108v1.pdf",
+      "arxiv_id": "2612.33673v1",
+      "url": "https://arxiv.org/abs/2612.33673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33673v1.pdf",
       "categories": [
         "cs.AI"
       ],
-      "type": "ai",
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
@@ -68,104 +67,36 @@
       "source": "arXiv"
     },
     {
-      "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
-      "authors": "Deepank Kumar Singh, Anurag Nihal, Vedhus Hoskere",
-      "abstract": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating ...",
+      "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
+      "authors": "Qing Cheng, Binyu Fang, Clemens Heckmann et al.",
+      "abstract": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metri...",
       "venue": "arXiv",
       "date": "2026-12-20",
-      "arxiv_id": "2612.33114v1",
-      "url": "https://arxiv.org/abs/2612.33114v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33114v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Linguistic Continual Learning for Video Anomaly Detection",
-      "authors": "Zhanjie Wu, Mingpi Tan, Miaoqing Wang et al.",
-      "abstract": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distributions, limiting their ability to continually adapt to evolving scenes and anomaly patterns in real-world environments. Motivated by the potential of linguistic learning to explicitly extract transfer...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33103v1",
-      "url": "https://arxiv.org/abs/2612.33103v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33103v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-      "authors": "Harel Mendelman, Or Ronai, Ronen Talmon et al.",
-      "abstract": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing metho...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33102v1",
-      "url": "https://arxiv.org/abs/2612.33102v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33102v1.pdf",
+      "arxiv_id": "2612.33696v1",
+      "url": "https://arxiv.org/abs/2612.33696v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33696v1.pdf",
       "categories": [
         "cs.CV",
-        "cs.AI",
-        "cs.LG"
+        "cs.RO"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Transformers Are Hard for Machines, Not Only for Circuits",
-      "authors": "Yaohui Lin, Dimitrios Myrsiotis",
-      "abstract": "Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{ω- o(1)} - O(LH \\cdot N^2)$ gates when $ω> 2$, and ask whether the bound survives in the Word-RAM model, whose algorithms branch on the values they compute. We prove one theorem, and ...",
+      "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
+      "authors": "Chaitanya Pallerla, Shiva Paudel, Dongyi Wang",
+      "abstract": "Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We present a mobile swabbing robot that maps a pilot-scale poultry processing plant, uses a vision-language model (VLM) to label its surfaces and rate their h...",
       "venue": "arXiv",
       "date": "2026-12-20",
-      "arxiv_id": "2612.33089v1",
-      "url": "https://arxiv.org/abs/2612.33089v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33089v1.pdf",
-      "categories": [
-        "cs.CC",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance",
-      "authors": "Christian Fronk, Zhehan Qu, Nicola Bezzo et al.",
-      "abstract": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions such as object transfers, where users may stand ou...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33090v1",
-      "url": "https://arxiv.org/abs/2612.33090v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33090v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "CLEAR: Combining Scene Changes and Action Trajectories for Robot Control",
-      "authors": "Jingxin Wang, Mingya Liu, Zhihao Xie et al.",
-      "abstract": "World-action models guide robot control by anticipating how a scene will change. However, similar visual transitions can arise from trajectories with different motion paths, orientation changes, and gripper timing. Learning to reconstruct future observations therefore does not ensure that the result...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33052v1",
-      "url": "https://arxiv.org/abs/2612.33052v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33052v1.pdf",
+      "arxiv_id": "2612.33665v1",
+      "url": "https://arxiv.org/abs/2612.33665v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33665v1.pdf",
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
-      "type": "ai",
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     }
