@@ -1,7 +1,33 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "count": 200,
   "items": [
+    {
+      "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "url": "https://36kr.com/p/4121406929965321",
+      "date": "2026-12-22",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "人形机器人"
+      ]
+    },
+    {
+      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-22",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
     {
       "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
@@ -16,29 +42,83 @@
       ]
     },
     {
-      "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
-      "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
-      "url": "https://36kr.com/p/4121406929965321",
-      "date": "2026-12-21",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
+      "title": "Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance",
+      "summary": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions ...",
+      "url": "https://arxiv.org/abs/2612.33090v1",
+      "date": "2026-12-20",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.33090v1",
+      "authors": "Christian Fronk, Zhehan Qu et al.",
       "tags": [
-        "机器人",
-        "人形机器人"
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
-      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-21",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
+      "title": "CLEAR: Combining Scene Changes and Action Trajectories for Robot Control",
+      "summary": "World-action models guide robot control by anticipating how a scene will change. However, similar visual transitions can arise from trajectories with different motion paths, orientation changes, and gripper timing. Learning to reconstruct future obse...",
+      "url": "https://arxiv.org/abs/2612.33052v1",
+      "date": "2026-12-20",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.33052v1",
+      "authors": "Jingxin Wang, Mingya Liu et al.",
       "tags": [
-        "机器人",
-        "无人机"
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "EndoNav-RSI: Decision-Level Attribution of Autonomy in Self-Improving Robotic Endoscopy",
+      "summary": "A robotic endoscope can return control to the operator when learned scores meet the stopping criteria or when a timer expires. Both handovers can earn the same task score. We present EndoNav-RSI, a framework for human-supervised recursive self-improv...",
+      "url": "https://arxiv.org/abs/2612.33033v1",
+      "date": "2026-12-20",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.33033v1",
+      "authors": "Chi Kit Ng, Tianchun Wu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Collaborative embodied question answering via scene-graph augmented memory probing",
+      "summary": "Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer ac?curacy. Collaborative EQA (CoEQA) is a promising so?lution, where a robot uses a local small vision-language model (VLM) for low-cost sem...",
+      "url": "https://arxiv.org/abs/2612.33028v1",
+      "date": "2026-12-20",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.33028v1",
+      "authors": "Jiahui He, Yujie Wan et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies",
+      "summary": "Vision-language-action (VLA) policies fine-tuned to near-perfect success on LIBERO fail when the target object is moved or the instruction names a different object. In MolmoAct2, counterfactual patching recovers a median of 93% of the scene-induced e...",
+      "url": "https://arxiv.org/abs/2612.32977v1",
+      "date": "2026-12-20",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.32977v1",
+      "authors": "Long Ai, Huo Cao et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -2918,86 +2998,6 @@
       "type": "paper",
       "arxiv_id": "2611.31173v1",
       "authors": "Fan Xu, Zhongtao Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Tacinf: A Unified Tactile Infrastructure for Robot Manipulation",
-      "summary": "Force-aware manipulation requires robots to infer appropriate interaction forces from task context and tactile feedback. We present Tacinf, a low-cost, modular infrastructure that enables policies to predict robot actions and fingertip forces from ta...",
-      "url": "https://arxiv.org/abs/2611.29240v1",
-      "date": "2026-11-22",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.29240v1",
-      "authors": "Qiwei Wu, Xiangyu Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning",
-      "summary": "Effective task execution requires embodied agents to select observation positions that provide sufficient task-relevant information. Existing approaches typically predict viewpoints with learned models or score discrete candidates, but they either st...",
-      "url": "https://arxiv.org/abs/2611.29230v1",
-      "date": "2026-11-22",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.29230v1",
-      "authors": "Huan Lyu, Yawei Luo",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation",
-      "summary": "Contact-rich manipulation requires a robot to regulate the force it applies, not only where it moves. Existing force-aware policies learn this force from demonstrations and therefore reproduce the force levels they were trained on, which fails once t...",
-      "url": "https://arxiv.org/abs/2611.29208v1",
-      "date": "2026-11-22",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.29208v1",
-      "authors": "Keerthi Vasan Murugan, Fangguo Zhao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "DriveTTO: Understanding Search and Selection in Test-Time Trajectory Optimization for End-to-End Driving",
-      "summary": "In difficult driving scenes, a learned scorer can select a poor trajectory from a fixed pool even when a better candidate is available. Nearby vehicles and road boundaries can also leave only a narrow range of high-scoring maneuvers. These constraint...",
-      "url": "https://arxiv.org/abs/2611.29205v1",
-      "date": "2026-11-22",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.29205v1",
-      "authors": "Xinyao Rao, Zecheng Tang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping",
-      "summary": "Dexterous functional grasping is critical for robotic tool use, yet current dexterous hands exhibit substantial morphological diversity. This hardware heterogeneity makes cross-embodiment functional grasping a fundamental but largely unexplored probl...",
-      "url": "https://arxiv.org/abs/2611.29195v1",
-      "date": "2026-11-22",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.29195v1",
-      "authors": "Yanhan Lin, Yuliang Wu et al.",
       "tags": [
         "机器人学习",
         "研究论文",
