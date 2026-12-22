@@ -42,6 +42,112 @@
       ]
     },
     {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable ...",
+      "url": "https://arxiv.org/abs/2612.35514v1",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.35514v1",
+      "authors": "Runpei Dong, Xialin He et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "summary": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally cons...",
+      "url": "https://arxiv.org/abs/2612.35513v1",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.35513v1",
+      "authors": "Junge Zhang, Yanqi Jia et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
+      "summary": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a ne...",
+      "url": "https://arxiv.org/abs/2612.35510v1",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.35510v1",
+      "authors": "Anxing Xiao, David Hsu",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control,...",
+      "url": "https://arxiv.org/abs/2612.35449v1",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.35449v1",
+      "authors": "Sharpa, : et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
+      "summary": "Maintaining accurate force estimation continuously after calibration is challenging for soft tactile sensors, whose responses vary across sensors and depend on loading history. For large-scale manufacturing, the challenge is to capture these history-...",
+      "url": "https://arxiv.org/abs/2612.35391v1",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.35391v1",
+      "authors": "Gongbo Yang, Saeid Soltanian et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "北京人形在本次大会上发布“共生计划” 5 年 30 亿生态扶持体系与“冠军之约” 马拉松联队招募两大全新的生态计划。",
+      "summary": "北京人形在本次大会上发布“共生计划” 5 年 30 亿生态扶持体系与“冠军之约” 马拉松联队招募两大全新的生态计划。",
+      "url": "https://36kr.com/p/4121406929965321",
+      "date": "2026-12-20",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "人形机器人"
+      ]
+    },
+    {
+      "title": "2026年12月29日极新具身智能创新论坛将在北京举办",
+      "summary": "2026年12月29日极新具身智能创新论坛将在北京举办",
+      "url": "https://36kr.com/p/4121356642111496",
+      "date": "2026-12-20",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance",
       "summary": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions ...",
       "url": "https://arxiv.org/abs/2612.33090v1",
@@ -448,19 +554,6 @@
       ]
     },
     {
-      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-17",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "无人机"
-      ]
-    },
-    {
       "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
       "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional percepti...",
       "url": "https://arxiv.org/abs/2612.29441v1",
@@ -586,6 +679,19 @@
         "机器人学习",
         "研究论文",
         "arXiv"
+      ]
+    },
+    {
+      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-16",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
       ]
     },
     {
@@ -2889,115 +2995,6 @@
       "type": "paper",
       "arxiv_id": "2611.32944v1",
       "authors": "Chaoyue Xing, Linyi Huang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation",
-      "summary": "In vision-based teleoperation of robotic hands, the operator receives no haptic feedback and therefore struggles to regulate the grasp force, while adding tactile sensors to the fingers increases wiring, cost and integration complexity. Compliant han...",
-      "url": "https://arxiv.org/abs/2611.32937v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.32937v1",
-      "authors": "Huijiang Wang, Yu Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "WISE2026具身智能文商旅分会场邀你共探产业落地",
-      "summary": "WISE2026具身智能文商旅分会场邀你共探产业落地",
-      "url": "https://36kr.com/p/4082051861451648",
-      "date": "2026-11-23",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-      "summary": "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study structured pruning for these models, focusing on pres...",
-      "url": "https://arxiv.org/abs/2611.31240v1",
-      "date": "2026-11-23",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.31240v1",
-      "authors": "Seongchan Kim, Soowon Son et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
-      "summary": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes o...",
-      "url": "https://arxiv.org/abs/2611.31205v1",
-      "date": "2026-11-23",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.31205v1",
-      "authors": "Zexin He, Rui Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
-      "summary": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design...",
-      "url": "https://arxiv.org/abs/2611.31201v1",
-      "date": "2026-11-23",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.31201v1",
-      "authors": "Xiao-Ming Wu, Kang Liao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control",
-      "summary": "World action model (WAM) is a promising paradigm for visuomotor control by jointly modeling world dynamics and actions. Notably, existing WAMs often rely on large generative models and iterative sampling which incur substantial latency for action gen...",
-      "url": "https://arxiv.org/abs/2611.31195v1",
-      "date": "2026-11-23",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.31195v1",
-      "authors": "Boqi Zhao, Dechen Gao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation",
-      "summary": "Long-horizon robotic manipulation demands reliable execution across interdependent stages, yet standalone World-Action Models (WAMs) suffer from compounding physical errors, while stateless Vision-Language Model (VLM) supervision incurs prohibitive c...",
-      "url": "https://arxiv.org/abs/2611.31173v1",
-      "date": "2026-11-23",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.31173v1",
-      "authors": "Fan Xu, Zhongtao Wang et al.",
       "tags": [
         "机器人学习",
         "研究论文",

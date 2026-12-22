@@ -3,100 +3,104 @@
   "count": 6,
   "items": [
     {
-      "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
-      "authors": "Mohammad Saleh Torkestani, Taha Mansouri",
-      "abstract": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, and which part has it insured. This article argues that the appropriate unit of analysis is each head ...",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "authors": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan et al.",
+      "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...",
       "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33699v1",
-      "url": "https://arxiv.org/abs/2612.33699v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33699v1.pdf",
-      "categories": [
-        "cs.AI"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
-      "authors": "Philip-Roman Adam, Alexander Horn, Manas Gowda et al.",
-      "abstract": "Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets researchers reconstruct observations and rewards from vehicle records and study how bus priority af...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33673v1",
-      "url": "https://arxiv.org/abs/2612.33673v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33673v1.pdf",
-      "categories": [
-        "cs.AI"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
-      "authors": "Saadh Jawwadh",
-      "abstract": "Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings and claims of effortless speedups. This review synthesizes 51 academic, administrative, repository, macro-layoff, and frontier-lab sources (2022-2026), anchored by 77 quote-verified...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33093v1",
-      "url": "https://arxiv.org/abs/2612.33093v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33093v1.pdf",
-      "categories": [
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models",
-      "authors": "Ohad Rozen, Arie Cattan, Ido Dagan",
-      "abstract": "While much prior work involving the textual entailment relation between pairs of texts focuses on recognizing its existence, or generating texts that satisfy it, little attention has been given to measuring the semantic gap between the entailing and entailed texts. In this work, we introduce inferen...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33079v1",
-      "url": "https://arxiv.org/abs/2612.33079v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33079v1.pdf",
-      "categories": [
-        "cs.CL"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
-      "authors": "Qing Cheng, Binyu Fang, Clemens Heckmann et al.",
-      "abstract": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metri...",
-      "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33696v1",
-      "url": "https://arxiv.org/abs/2612.33696v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33696v1.pdf",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35528v1",
+      "url": "https://arxiv.org/abs/2612.35528v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35528v1.pdf",
       "categories": [
         "cs.CV",
-        "cs.RO"
+        "cs.AI",
+        "cs.LG"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
-      "authors": "Chaitanya Pallerla, Shiva Paudel, Dongyi Wang",
-      "abstract": "Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We present a mobile swabbing robot that maps a pilot-scale poultry processing plant, uses a vision-language model (VLM) to label its surfaces and rate their h...",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "authors": "Bin Xiao, Yuanhao Guo, Li Yuan et al.",
+      "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr...",
       "venue": "arXiv",
-      "date": "2026-12-20",
-      "arxiv_id": "2612.33665v1",
-      "url": "https://arxiv.org/abs/2612.33665v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.33665v1.pdf",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35527v1",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35527v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
       ],
       "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "authors": "Haonan Huang",
+      "abstract": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a mode...",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35509v1",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35509v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.",
+      "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ...",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35525v1",
+      "url": "https://arxiv.org/abs/2612.35525v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35525v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "authors": "Runpei Dong, Xialin He, Saurabh Gupta et al.",
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys...",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35514v1",
+      "url": "https://arxiv.org/abs/2612.35514v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35514v1.pdf",
+      "categories": [
+        "cs.RO"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "authors": "Junge Zhang, Yanqi Jia, Runze Liao et al.",
+      "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "arxiv_id": "2612.35513v1",
+      "url": "https://arxiv.org/abs/2612.35513v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35513v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
