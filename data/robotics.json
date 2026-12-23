@@ -3,6 +3,86 @@
   "count": 200,
   "items": [
     {
+      "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+      "summary": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. We present FoVDet3D, a multi-camera detector for unmanned aerial vehicles (UAVs) that predicts 3D box centers without specifying this r...",
+      "url": "https://arxiv.org/abs/2612.36624v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36624v1",
+      "authors": "Sungjun Shin",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments",
+      "summary": "Constructing compact control barrier functions (CBFs) that accurately capture irregular safe regions remains an important yet challenging problem in safe robot navigation. Although learning CBFs from demonstrations can preserve more navigable space t...",
+      "url": "https://arxiv.org/abs/2612.36621v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36621v1",
+      "authors": "Lufeng Xu, Bin-Bin Hu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
+      "summary": "Humanoid loco-manipulation extends robotic interaction beyond fixed workspaces, enabling everyday tasks that span multiple locations and stages. A task-level success rate alone cannot distinguish a wrong choice of destination from the loss of an obje...",
+      "url": "https://arxiv.org/abs/2612.36576v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36576v1",
+      "authors": "Tianjiao Liang, Yu Huang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Multi-Domain Scenario Specification and Simulation",
+      "summary": "Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and l...",
+      "url": "https://arxiv.org/abs/2612.36544v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36544v1",
+      "authors": "Mihaela-Larisa Clement, Ezio Bartocci et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
+      "summary": "Robots are moving into homes with promise to reduce barriers to housework for people with disabilities and decrease effort for everyone. As robots perform tasks autonomously, people need to oversee their progress and outcomes and know when to interve...",
+      "url": "https://arxiv.org/abs/2612.36538v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36538v1",
+      "authors": "Mina Huh, Huihan Liu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
       "summary": "Although humans and now machines (let alone many animals) can perform interesting and useful visual tasks using single images as the only input, the full breadth of human visual intelligence depends on our dynamic connection with the physical world a...",
       "url": "https://arxiv.org/abs/2612.36156v1",
@@ -2924,81 +3004,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "2026年末具身智能热钱逃离整机，转向务实赛道",
-      "summary": "2026年末具身智能热钱逃离整机，转向务实赛道",
-      "url": "https://36kr.com/p/4083520759600768",
-      "date": "2026-11-24",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能的落地场景，正在从桌面和仓库，走向矿山与工地。当机械臂走出结构化实验室，面对的是粉尘、振动、极端温差与不断变化的作业面——这既是对模型泛化能力的真实考验，也是具身智能从技术演示迈向产业价值的必经之路。",
-      "summary": "具身智能的落地场景，正在从桌面和仓库，走向矿山与工地。当机械臂走出结构化实验室，面对的是粉尘、振动、极端温差与不断变化的作业面——这既是对模型泛化能力的真实考验，也是具身智能从技术演示迈向产业价值的必经之路。",
-      "url": "https://36kr.com/p/4083447796296326",
-      "date": "2026-11-24",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能",
-        "机械臂"
-      ]
-    },
-    {
-      "title": "OmniAct: One Policy, One Million Embodiments",
-      "summary": "A single policy that controls diverse robots must not only transfer task knowledge across embodiments, but also adapt its behavior to each robot's capabilities. Existing approaches facilitate transfer through shared action representations, but these ...",
-      "url": "https://arxiv.org/abs/2611.33158v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.33158v1",
-      "authors": "Xiang Fan, Yuheng Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "summary": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We ...",
-      "url": "https://arxiv.org/abs/2611.33144v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.33144v1",
-      "authors": "Feixiang Ruan, Guodong Lv et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification",
-      "summary": "Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements. We int...",
-      "url": "https://arxiv.org/abs/2611.33143v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.33143v1",
-      "authors": "Xingjian Ran, Xiaoye Mo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]
