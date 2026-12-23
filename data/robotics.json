@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "count": 200,
   "items": [
+    {
+      "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
+      "summary": "Although humans and now machines (let alone many animals) can perform interesting and useful visual tasks using single images as the only input, the full breadth of human visual intelligence depends on our dynamic connection with the physical world a...",
+      "url": "https://arxiv.org/abs/2612.36156v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36156v1",
+      "authors": "Markus D. Solbach, Mohit Goyal et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+      "summary": "Test-time scaling (TTS) has recently emerged as a powerful paradigm for improving Vision-Language-Action (VLA) models without requiring expensive fine-tuning. However, existing TTS approaches typically rely on training external verifiers or are stric...",
+      "url": "https://arxiv.org/abs/2612.36153v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36153v1",
+      "authors": "Donghwan Kim, Taewook Kang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+      "summary": "Direct-thruster policies map feedback directly to actuator commands, making physical deployment sensitive to hydrodynamic mismatch, actuator dynamics, and partially observed flow disturbances. We present a sim-to-real direct-thruster policy for six-d...",
+      "url": "https://arxiv.org/abs/2612.36147v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36147v1",
+      "authors": "Jining Yang, Likang Song et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics",
+      "summary": "Physics simulation underpins reinforcement learning and agentic robotics. Training and evaluating manipulation policies requires plausible contact with deformable objects at a limited cost per step. Global truncation can require successive updates to...",
+      "url": "https://arxiv.org/abs/2612.36140v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36140v1",
+      "authors": "Haizhou Zhao, Dian Yu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations",
+      "summary": "Multiple robotic arms can improve agricultural throughput through simultaneous target handling, but their size, structural mass, and workspace requirements limit their integration within dense crop canopies. To address this challenge, this study pres...",
+      "url": "https://arxiv.org/abs/2612.36126v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.36126v1",
+      "authors": "Md Masiat Roushan Masrafee, Hussein Gharakhani et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
       "summary": "[具 身 智 能 走进文商旅，新体验如何变成新生意｜「具身&文商旅」分会嘉宾金句",
@@ -554,6 +634,32 @@
       ]
     },
     {
+      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-17",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
+    {
+      "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
+      "url": "https://36kr.com/p/4115714193327617",
+      "date": "2026-12-17",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
       "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional percepti...",
       "url": "https://arxiv.org/abs/2612.29441v1",
@@ -679,32 +785,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "summary": "无人机不再只是被操控的飞行器，而是能自己把活干完的智能体。",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-16",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "无人机"
-      ]
-    },
-    {
-      "title": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
-      "summary": "以“近百年制床工艺+ 国家级科研底座+ 具身智能硬件”，推动睡眠交互从延续数百年的“人适应床”，正式迈入“床适应人”的主动式智能睡眠新纪元。",
-      "url": "https://36kr.com/p/4115714193327617",
-      "date": "2026-12-16",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     },
     {
@@ -2915,86 +2995,6 @@
       "type": "paper",
       "arxiv_id": "2611.33143v1",
       "authors": "Xingjian Ran, Xiaoye Mo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction",
-      "summary": "World-action models (WAMs) build policies on pretrained video-generation models, on the premise that predicting how a scene evolves helps determine how to act. However, generating future scenes is expensive for real-time control. This motivates effic...",
-      "url": "https://arxiv.org/abs/2611.33141v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.33141v1",
-      "authors": "Vansh Kapoor, Max Sobol Mark et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Exploratory Midtraining for Robot Policies",
-      "summary": "Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form of midtraining can be used to build coverage over ...",
-      "url": "https://arxiv.org/abs/2611.33130v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.33130v1",
-      "authors": "Kshitiz, Zheyuan Hu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "VidForce: Predicting Force-Aware Articulation by Observing Humans",
-      "summary": "People can anticipate how an object moves and the effort an interaction may require by watching others. How can embodied agents acquire this understanding from video? Force measurements provide direct sensory supervision, but require specialized equi...",
-      "url": "https://arxiv.org/abs/2611.32967v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.32967v1",
-      "authors": "Rafay Mohiuddin, Jiaqi Chen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles",
-      "summary": "Level 4 autonomous vehicles require fault-tolerant architectures that preserve critical driving functions under sensing, computing, communication, power, and actuation failures. As these systems progress toward industrial scalability, architectural c...",
-      "url": "https://arxiv.org/abs/2611.32960v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.32960v1",
-      "authors": "Tiago Simão Ferreira, Farzad Fallahi",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking",
-      "summary": "Whole-body motion tracking enables humanoid robots to reproduce diverse skills from human demonstrations. Existing model-free reinforcement learning methods either distill motion specialists into a single policy at the cost of performance or train a ...",
-      "url": "https://arxiv.org/abs/2611.32944v1",
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.32944v1",
-      "authors": "Chaoyue Xing, Linyi Huang et al.",
       "tags": [
         "机器人学习",
         "研究论文",

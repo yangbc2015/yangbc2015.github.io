@@ -1,69 +1,68 @@
 {
-  "last_updated": "2026-12-22",
-  "count": 6,
+  "last_updated": "2026-12-23",
+  "count": 9,
   "items": [
     {
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "authors": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan et al.",
-      "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...",
+      "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+      "authors": "Zou Li, Jinzhi Liao, Hao Guo et al.",
+      "abstract": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitual skeptics (users who doubted in earlier events). Compared with the same real users, LLMs given a p...",
       "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35528v1",
-      "url": "https://arxiv.org/abs/2612.35528v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35528v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "authors": "Bin Xiao, Yuanhao Guo, Li Yuan et al.",
-      "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr...",
-      "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35527v1",
-      "url": "https://arxiv.org/abs/2612.35527v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35527v1.pdf",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36631v1",
+      "url": "https://arxiv.org/abs/2612.36631v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36631v1.pdf",
       "categories": [
         "cs.CL",
         "cs.AI",
-        "cs.LG"
+        "cs.MA"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
-      "authors": "Haonan Huang",
-      "abstract": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a mode...",
+      "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+      "authors": "Shukai Liu, Peiyu Wang, Siyuan Xu et al.",
+      "abstract": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physical outcomes. Placement and routing provide direct physical feedback, but obtaining it is costly and requires complete mappings, making it difficult to search many coupled cut-cell...",
       "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35509v1",
-      "url": "https://arxiv.org/abs/2612.35509v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35509v1.pdf",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36630v1",
+      "url": "https://arxiv.org/abs/2612.36630v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36630v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.CR"
+        "cs.AR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "What Do Named Embedding Scores Measure? A Framework for Validating Their Interpretation in Psychological Measurement",
+      "authors": "Jinsong Chen",
+      "abstract": "Psychometrics measures people from their responses but usually describes the materials they respond to by experts' codes or word counts. Named scores derived from text embeddings describe each text on many named coordinates, yet the usual evidence, accurate prediction of item difficulty, reproducibi...",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36608v1",
+      "url": "https://arxiv.org/abs/2612.36608v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36608v1.pdf",
+      "categories": [
+        "cs.CL"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-      "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.",
-      "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ...",
+      "title": "DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
+      "authors": "Yiyuan Liang, Changxin Gao, Nong Sang et al.",
+      "abstract": "Collecting real driving data is costly. Video models offer an alternative by generating driving scenes from text and layouts, yet they control these layouts only in 2D space and cannot ensure consistent geometry across frames and views. Recent methods generate Gaussian scenes from generated videos o...",
       "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35525v1",
-      "url": "https://arxiv.org/abs/2612.35525v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35525v1.pdf",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36641v1",
+      "url": "https://arxiv.org/abs/2612.36641v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36641v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -72,35 +71,85 @@
       "source": "arXiv"
     },
     {
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "authors": "Runpei Dong, Xialin He, Saurabh Gupta et al.",
-      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys...",
+      "title": "Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+      "authors": "Ruiping Chen, Wang Zhao, Ying Shan et al.",
+      "abstract": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs) can estimate material properties from appearance, but their one-shot predictions often lack physical grounding. We propose Simulate, Critique, Refine, a framework that uses simul...",
       "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35514v1",
-      "url": "https://arxiv.org/abs/2612.35514v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35514v1.pdf",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36639v1",
+      "url": "https://arxiv.org/abs/2612.36639v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36639v1.pdf",
       "categories": [
-        "cs.RO"
+        "cs.CV"
       ],
-      "type": "ai",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
-      "authors": "Junge Zhang, Yanqi Jia, Runze Liao et al.",
-      "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...",
+      "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+      "authors": "Cornelius Maroa Masese, Ali Hussein, Ashery Mbilinyi",
+      "abstract": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effectiveness hinges on choosing appropriate thresholds, a choice complicated by the orders-of-magnitude variation in per-layer weight distributions, gradient scales, and activation spars...",
       "venue": "arXiv",
-      "date": "2026-12-21",
-      "arxiv_id": "2612.35513v1",
-      "url": "https://arxiv.org/abs/2612.35513v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35513v1.pdf",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36638v1",
+      "url": "https://arxiv.org/abs/2612.36638v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36638v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+      "authors": "Jorge García-Carrasco, Alejandro Maté, Juan Trujillo",
+      "abstract": "Agents based on large language models can carry out requests across software applications. When similar requests recur, however, the agent may repeatedly plan the same sequence of operations. Previous work has shown that compiling past executions into reusable programs can reduce cost and latency. T...",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36633v1",
+      "url": "https://arxiv.org/abs/2612.36633v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36633v1.pdf",
+      "categories": [
+        "cs.SE",
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+      "authors": "Sungjun Shin",
+      "abstract": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. We present FoVDet3D, a multi-camera detector for unmanned aerial vehicles (UAVs) that predicts 3D box centers without specifying this region in advance. Each query predicts the image pr...",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36624v1",
+      "url": "https://arxiv.org/abs/2612.36624v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36624v1.pdf",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
       "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments",
+      "authors": "Lufeng Xu, Bin-Bin Hu, Yuri Kapitanyuk et al.",
+      "abstract": "Constructing compact control barrier functions (CBFs) that accurately capture irregular safe regions remains an important yet challenging problem in safe robot navigation. Although learning CBFs from demonstrations can preserve more navigable space than simple geometric approximations, dense dataset...",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "arxiv_id": "2612.36621v1",
+      "url": "https://arxiv.org/abs/2612.36621v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36621v1.pdf",
+      "categories": [
+        "cs.RO"
+      ],
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     }
