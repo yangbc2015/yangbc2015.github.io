@@ -3,6 +3,31 @@
   "count": 200,
   "items": [
     {
+      "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "url": "https://36kr.com/p/4124445382137735",
+      "date": "2026-12-23",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
+      "url": "https://36kr.com/p/4121406929965321",
+      "date": "2026-12-23",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "人形机器人"
+      ]
+    },
+    {
       "title": "Figure AI发布新一代人形机器人Figure 02，具备更强的自主学习能力",
       "summary": "Figure AI发布新一代人形机器人Figure 02，搭载最新视觉-语言-动作(VLA)模型，在工厂和仓储场景实现更高水平的自主操作。",
       "url": "https://www.figure.ai",
@@ -146,6 +171,22 @@
       "type": "paper",
       "arxiv_id": "2612.37699v1",
       "authors": "Adnan Armouti, Rajalakshmi Nandakumar",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+      "summary": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrate...",
+      "url": "https://arxiv.org/abs/2612.37691v1",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.37691v1",
+      "authors": "Hojune Kim, Vishal Subbiah et al.",
       "tags": [
         "机器人学习",
         "研究论文",
@@ -326,19 +367,6 @@
       ]
     },
     {
-      "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
-      "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
-      "url": "https://36kr.com/p/4121406929965321",
-      "date": "2026-12-22",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "人形机器人"
-      ]
-    },
-    {
       "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
       "url": "https://36kr.com/p/4115807152064000",
@@ -349,6 +377,19 @@
       "tags": [
         "机器人",
         "无人机"
+      ]
+    },
+    {
+      "title": "具身大脑不会消失，会消失的是“只靠一颗大脑”的定价方式。",
+      "summary": "具身大脑不会消失，会消失的是“只靠一颗大脑”的定价方式。",
+      "url": "https://36kr.com/p/4121847663384193",
+      "date": "2026-12-21",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2963,54 +3004,6 @@
       "type": "paper",
       "arxiv_id": "2611.34936v1",
       "authors": "Meenal Parakh, Deep Patel et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
-      "summary": "Robots operating in previously mapped spaces must localize accurately despite moving people and rearranged objects. Most localization pipelines match the query against a sparse set of captured reference images retrieved by appearance, which is brittl...",
-      "url": "https://arxiv.org/abs/2611.34932v1",
-      "date": "2026-11-25",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.34932v1",
-      "authors": "Michael Baumgartner, Dario Mylonopoulos et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-      "summary": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation...",
-      "url": "https://arxiv.org/abs/2611.34925v1",
-      "date": "2026-11-25",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.34925v1",
-      "authors": "Shuaijun Liu, Qifu Wen et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
-      "summary": "Vision-language models (VLMs) enable robots to reason about semantic and spatio-temporal context, verify task-relevant objects, and guide sensing and navigation. Persistent memory can reduce redundant search for field robots, but when should a memory...",
-      "url": "https://arxiv.org/abs/2611.34915v1",
-      "date": "2026-11-25",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.34915v1",
-      "authors": "Sumukh Shrote, Shenbagaraj Kannapiran et al.",
       "tags": [
         "机器人学习",
         "研究论文",
