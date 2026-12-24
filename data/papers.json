@@ -3,48 +3,119 @@
   "count": 8,
   "items": [
     {
-      "title": "FPDou: Mastering DouDizhu with Fictitious Play",
-      "authors": "Hongming Zhang, Fengshuo Bai, Sijia Cui et al.",
-      "abstract": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typically rely on heuristic designs that overlook the non-stationary nature of three-player simultaneous ...",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+      "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.39450v1",
-      "url": "https://arxiv.org/abs/2612.39450v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39450v1.pdf",
+      "arxiv_id": "2612.39769v1",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39769v1.pdf",
       "categories": [
-        "cs.AI"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
-      "authors": "Xiyao Wang, Peijiang Yuan, Haoran Wang et al.",
-      "abstract": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on selec...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39449v1",
-      "url": "https://arxiv.org/abs/2612.39449v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39449v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-      "authors": "Pranav Vinodh",
-      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill laten...",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.",
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.39410v1",
-      "url": "https://arxiv.org/abs/2612.39410v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39410v1.pdf",
+      "arxiv_id": "2612.39768v1",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39768v1.pdf",
       "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.",
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39766v1",
+      "url": "https://arxiv.org/abs/2612.39766v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "authors": "Junchao Huang, Shengju Qian, Zixin Zhang et al.",
+      "abstract": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39765v1",
+      "url": "https://arxiv.org/abs/2612.39765v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39765v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "authors": "Huachen Gao, Xin Zhang, Youjia Zhang et al.",
+      "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39740v1",
+      "url": "https://arxiv.org/abs/2612.39740v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39740v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "authors": "Kamrul Hasan",
+      "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six ...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39747v1",
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39747v1.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al.",
+      "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39741v1",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39741v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
         "cs.CL"
       ],
       "type": "nlp",
@@ -52,88 +123,19 @@
       "source": "arXiv"
     },
     {
-      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
-      "authors": "Yifan Sun, Zhi Li, Heyang Chen et al.",
-      "abstract": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show fo...",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "authors": "Lennart Röstel, Johannes Pitz, Leon Sievers et al.",
+      "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.39387v1",
-      "url": "https://arxiv.org/abs/2612.39387v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39387v1.pdf",
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
-      "authors": "Vedran Hrabar",
-      "abstract": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39455v1",
-      "url": "https://arxiv.org/abs/2612.39455v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39455v1.pdf",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks",
-      "authors": "Puyu Wang, Junyu Zhou, Philipp Liznerski et al.",
-      "abstract": "In this paper, we develop a unified learning theory for mini-batch stochastic gradient descent with two-layer Kolmogorov-Arnold Networks, covering the entire range of batch sizes, including standard stochastic gradient descent and full-batch gradient descent as special cases. We establish general re...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39443v1",
-      "url": "https://arxiv.org/abs/2612.39443v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39443v1.pdf",
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
-      "authors": "Yi Liu, Hongda Zhang, Zhongxue Gan et al.",
-      "abstract": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and reus...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39390v1",
-      "url": "https://arxiv.org/abs/2612.39390v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39390v1.pdf",
+      "arxiv_id": "2612.39744v1",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39744v1.pdf",
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
       "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch",
-      "authors": "Cosimo Distante",
-      "abstract": "When can a learned forecast change a sailing decision, and does that change improve navigation? SAIL-JEPA uses a joint-embedding predictive architecture to forecast vessel motion over 20\\,s for candidate rudder and wingsail flap commands. A physical model screens the commands. A convex quadratic fit...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39384v1",
-      "url": "https://arxiv.org/abs/2612.39384v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39384v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }

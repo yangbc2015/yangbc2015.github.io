@@ -41,6 +41,86 @@
       ]
     },
     {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: ...",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39768v1",
+      "authors": "Yen-Jen Wang, Shuying Deng et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no inf...",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39744v1",
+      "authors": "Lennart Röstel, Johannes Pitz et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Differentiable evolution of agile agents",
+      "summary": "It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to ...",
+      "url": "https://arxiv.org/abs/2612.39717v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39717v1",
+      "authors": "Yuchen Cao, Sam Kriegman",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements the...",
+      "url": "https://arxiv.org/abs/2612.39707v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39707v1",
+      "authors": "Muhammad Fazlur Rahman, Kemas Zakaria et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+      "summary": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods of...",
+      "url": "https://arxiv.org/abs/2612.39639v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39639v1",
+      "authors": "Xingting Li, Yifan Han et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
       "summary": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and prog...",
       "url": "https://arxiv.org/abs/2612.39390v1",
@@ -284,6 +364,19 @@
         "机器人",
         "人形机器人",
         "波士顿动力"
+      ]
+    },
+    {
+      "title": "2027年会是具身智能洗牌年，在模型和数据上不投入的整机厂商，会有越来越大的危机感。",
+      "summary": "2027年会是具身智能洗牌年，在模型和数据上不投入的整机厂商，会有越来越大的危机感。",
+      "url": "https://36kr.com/p/4123252001804550",
+      "date": "2026-12-22",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -2923,102 +3016,6 @@
       "type": "paper",
       "arxiv_id": "2611.37915v1",
       "authors": "Soujanya C Aryal, Simin Liu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
-      "summary": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinfor...",
-      "url": "https://arxiv.org/abs/2611.37909v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37909v1",
-      "authors": "Daniel Dauner, Maximilian Igl et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
-      "summary": "To guide data collection across embodiments, we study which navigation behaviors transfer through shared experience and which failures require corrections at states reached after policy deviations. We propose NaviBridge, a unified world-action model ...",
-      "url": "https://arxiv.org/abs/2611.37301v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37301v1",
-      "authors": "Jintao Kong, Yingnan Guo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
-      "summary": "Two-fingered in-hand object reorientation showcases robotic dexterity but requires real-time adaptation to dynamically changing external forces, such as gravity and contact forces. Among them, object-environment contact forces are particularly comple...",
-      "url": "https://arxiv.org/abs/2611.37300v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37300v1",
-      "authors": "Qiyin Huang, Yijia Lei et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch",
-      "summary": "Learning generalizable dynamics models requires diverse, grounded training data. Existing approaches trained on internet-sourced data are constrained by the availability of high-quality samples, while the diversity of real-world data collection effor...",
-      "url": "https://arxiv.org/abs/2611.37297v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37297v1",
-      "authors": "Michelle Pan, Maximilian Du et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
-      "summary": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous...",
-      "url": "https://arxiv.org/abs/2611.37282v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37282v1",
-      "authors": "Qiushen Pan, Haoming Zhao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space",
-      "summary": "Capturing free-floating objects is a basic capability for sample transfer and equipment servicing in space. Unlike supported objects on Earth, floating targets can be pushed out of reach before a stable grasp forms, and their motion continues during ...",
-      "url": "https://arxiv.org/abs/2611.37278v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37278v1",
-      "authors": "Zizhe Wang, Jianing Li et al.",
       "tags": [
         "机器人学习",
         "研究论文",
