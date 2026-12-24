@@ -3,6 +3,19 @@
   "count": 200,
   "items": [
     {
+      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-24",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
+      ]
+    },
+    {
       "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "url": "https://36kr.com/p/4124445382137735",
@@ -25,6 +38,86 @@
       "tags": [
         "机器人",
         "人形机器人"
+      ]
+    },
+    {
+      "title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
+      "summary": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and prog...",
+      "url": "https://arxiv.org/abs/2612.39390v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39390v1",
+      "authors": "Yi Liu, Hongda Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch",
+      "summary": "When can a learned forecast change a sailing decision, and does that change improve navigation? SAIL-JEPA uses a joint-embedding predictive architecture to forecast vessel motion over 20\\,s for candidate rudder and wingsail flap commands. A physical ...",
+      "url": "https://arxiv.org/abs/2612.39384v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39384v1",
+      "authors": "Cosimo Distante",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "summary": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more...",
+      "url": "https://arxiv.org/abs/2612.39328v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39328v1",
+      "authors": "Kunyi Tang, Shupei Gong et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "summary": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Pre...",
+      "url": "https://arxiv.org/abs/2612.39254v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39254v1",
+      "authors": "Kaibo Xiang, Qingfeng Liu",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+      "summary": "Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion s...",
+      "url": "https://arxiv.org/abs/2612.39252v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.39252v1",
+      "authors": "Qingyu Fan, Yong Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -444,19 +537,6 @@
       "tags": [
         "机器人",
         "具身智能"
-      ]
-    },
-    {
-      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-22",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "无人机"
       ]
     },
     {
@@ -2939,74 +3019,6 @@
       "type": "paper",
       "arxiv_id": "2611.37278v1",
       "authors": "Zizhe Wang, Jianing Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[具 身 智 能 48小时三笔亿元级融资：热钱全绕开了“人形整机”",
-      "summary": "[具 身 智 能 48小时三笔亿元级融资：热钱全绕开了“人形整机”",
-      "url": "https://36kr.com/p/4083520759600768",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "人形机器人"
-      ]
-    },
-    {
-      "title": "[Einsia AI 联合六所高校开源业内首个万级具身 RL 环境，具 身 智 能 迈向GPT时刻",
-      "summary": "[Einsia AI 联合六所高校开源业内首个万级具身 RL 环境，具 身 智 能 迈向GPT时刻",
-      "url": "https://36kr.com/p/4084882519796352",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身你玩生态，你玩它有啥用？",
-      "summary": "具身你玩生态，你玩它有啥用？",
-      "url": "https://36kr.com/p/4086496959638149",
-      "date": "2026-11-26",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
-      "summary": "具身智能真正的ChatGPT时刻，或许不在于外形有多么像人，而在于能不能在真实工况里理解环境、判断变化、把活干完。",
-      "url": "https://36kr.com/p/4086034359511425",
-      "date": "2026-11-26",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "Actuator-Lag-Aligned Composite Learning for Adaptive Quadrotor Control Under a Rotor-Command Activity Budget",
-      "summary": "Composite-learning model reference adaptive control (MRAC) adds a prediction error to the tracking-error update. In a quadrotor cascade, the target can use commanded or realized inputs. The two are compared with every controller selected to keep its ...",
-      "url": "https://arxiv.org/abs/2611.36724v1",
-      "date": "2026-11-26",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.36724v1",
-      "authors": "Xuan-Quy Dao, Ngoc-Bich Le",
       "tags": [
         "机器人学习",
         "研究论文",

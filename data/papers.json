@@ -36,103 +36,104 @@
       "source": "arXiv"
     },
     {
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-      "authors": "Ting Liu",
-      "abstract": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-ch...",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "authors": "Pranav Vinodh",
+      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill laten...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.38845v1",
-      "url": "https://arxiv.org/abs/2612.38845v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38845v1.pdf",
+      "arxiv_id": "2612.39410v1",
+      "url": "https://arxiv.org/abs/2612.39410v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39410v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.AR",
-        "cs.LG"
+        "cs.CL"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
-      "authors": "Javier Huertas-Tato, Adrián Girón, Pablo Miralles-González et al.",
-      "abstract": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate authorship with topic preference but few look at a degrading style direction. Authorship embeddings have...",
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "authors": "Yifan Sun, Zhi Li, Heyang Chen et al.",
+      "abstract": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show fo...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.38836v1",
-      "url": "https://arxiv.org/abs/2612.38836v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38836v1.pdf",
+      "arxiv_id": "2612.39387v1",
+      "url": "https://arxiv.org/abs/2612.39387v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39387v1.pdf",
       "categories": [
+        "cond-mat.mtrl-sci",
         "cs.CL",
-        "cs.IR"
+        "cs.CV"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
-      "authors": "Binrui Zhang, Chunchen Wang, Li Sun et al.",
-      "abstract": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured conditions. Gene dependencies are naturally represented as graphs: coexpression and functional relati...",
+      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
+      "authors": "Vedran Hrabar",
+      "abstract": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.38866v1",
-      "url": "https://arxiv.org/abs/2612.38866v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38866v1.pdf",
+      "arxiv_id": "2612.39455v1",
+      "url": "https://arxiv.org/abs/2612.39455v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39455v1.pdf",
       "categories": [
+        "cs.CV",
         "cs.LG"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks",
+      "authors": "Puyu Wang, Junyu Zhou, Philipp Liznerski et al.",
+      "abstract": "In this paper, we develop a unified learning theory for mini-batch stochastic gradient descent with two-layer Kolmogorov-Arnold Networks, covering the entire range of batch sizes, including standard stochastic gradient descent and full-batch gradient descent as special cases. We establish general re...",
+      "venue": "arXiv",
+      "date": "2026-12-23",
+      "arxiv_id": "2612.39443v1",
+      "url": "https://arxiv.org/abs/2612.39443v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39443v1.pdf",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
       ],
       "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
-      "authors": "Emanuele Nardone",
-      "abstract": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields lower Winkler scores than grouping them into the same number of calendar bins. Experiments compare ...",
+      "title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
+      "authors": "Yi Liu, Hongda Zhang, Zhongxue Gan et al.",
+      "abstract": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and reus...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.38862v1",
-      "url": "https://arxiv.org/abs/2612.38862v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38862v1.pdf",
+      "arxiv_id": "2612.39390v1",
+      "url": "https://arxiv.org/abs/2612.39390v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39390v1.pdf",
       "categories": [
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research",
-      "authors": "Dirk Höning, Aaron Xavier, Julia Freytag et al.",
-      "abstract": "This paper presents RoboChief, a compact, affordable omnidirectional ground robot for agile indoor navigation. Existing research platforms that combine holonomic mobility with high speed are often expensive or rely on proprietary hardware. RoboChief instead pairs a three-wheel omnidirectional (Kiwi)...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.38854v1",
-      "url": "https://arxiv.org/abs/2612.38854v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38854v1.pdf",
-      "categories": [
-        "cs.RO"
+        "cs.RO",
+        "cs.AI"
       ],
       "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
-      "authors": "Niraj Pudasaini, Nikolaus Correll",
-      "abstract": "World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by the hand or carries a load must sense such forces. ...",
+      "title": "SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch",
+      "authors": "Cosimo Distante",
+      "abstract": "When can a learned forecast change a sailing decision, and does that change improve navigation? SAIL-JEPA uses a joint-embedding predictive architecture to forecast vessel motion over 20\\,s for candidate rudder and wingsail flap commands. A physical model screens the commands. A convex quadratic fit...",
       "venue": "arXiv",
       "date": "2026-12-23",
-      "arxiv_id": "2612.38820v1",
-      "url": "https://arxiv.org/abs/2612.38820v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38820v1.pdf",
+      "arxiv_id": "2612.39384v1",
+      "url": "https://arxiv.org/abs/2612.39384v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39384v1.pdf",
       "categories": [
         "cs.RO",
-        "cs.LG",
-        "math.OC"
+        "cs.CV"
       ],
-      "type": "ml",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }
