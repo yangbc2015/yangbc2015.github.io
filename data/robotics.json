@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "count": 200,
   "items": [
     {
       "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "url": "https://36kr.com/p/4124445382137735",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -18,13 +18,93 @@
       "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "url": "https://36kr.com/p/4121406929965321",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
       "tags": [
         "机器人",
         "人形机器人"
+      ]
+    },
+    {
+      "title": "RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research",
+      "summary": "This paper presents RoboChief, a compact, affordable omnidirectional ground robot for agile indoor navigation. Existing research platforms that combine holonomic mobility with high speed are often expensive or rely on proprietary hardware. RoboChief ...",
+      "url": "https://arxiv.org/abs/2612.38854v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.38854v1",
+      "authors": "Dirk Höning, Aaron Xavier et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+      "summary": "World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by t...",
+      "url": "https://arxiv.org/abs/2612.38820v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.38820v1",
+      "authors": "Niraj Pudasaini, Nikolaus Correll",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
+      "summary": "We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical features such as favoring more natural poses and smooth movements, allowing varia...",
+      "url": "https://arxiv.org/abs/2612.38818v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.38818v1",
+      "authors": "Sibo Wang-Chen, Pavan Ramdya",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Field calibration of a multibody simulation model of a forwarder operating in rough terrain",
+      "summary": "Field data offer a way to calibrate heavy-vehicle simulators when access to the machines and details of their design and control is limited. What those measurements reveal depends on which mechanisms dominate the vehicle response under different terr...",
+      "url": "https://arxiv.org/abs/2612.38806v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.38806v1",
+      "authors": "Arvid Fälldin, Sofi Nordström et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+      "summary": "Using an object requires a functional grasp, in which a functional finger operates the functional part, such as the trigger of a drill, while the supporting fingers hold the object. Cross-embodiment grasp synthesis generates stable grasps for differe...",
+      "url": "https://arxiv.org/abs/2612.38805v1",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.38805v1",
+      "authors": "Xiangyu Zhang, Aiguo Song et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -2927,83 +3007,6 @@
       "type": "paper",
       "arxiv_id": "2611.36724v1",
       "authors": "Xuan-Quy Dao, Ngoc-Bich Le",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
-      "summary": "Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between th...",
-      "url": "https://arxiv.org/abs/2611.36715v1",
-      "date": "2026-11-26",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.36715v1",
-      "authors": "Hongze Fu, Shaolong Li et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability",
-      "summary": "Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety. This project develops...",
-      "url": "https://arxiv.org/abs/2611.36684v1",
-      "date": "2026-11-26",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.36684v1",
-      "authors": "Junyi Li",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
-      "summary": "General-purpose multimodal agents increasingly serve as robot policies that perceive, reason, and act through tools, but whether they use their own failures to improve subsequent actions remains unclear. Existing evaluations conflate clean execution ...",
-      "url": "https://arxiv.org/abs/2611.36670v1",
-      "date": "2026-11-26",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.36670v1",
-      "authors": "Yuxiang Xie, Chenyu Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
-      "summary": "中美具身智能数采产业，呈现两套截然不同发展逻辑",
-      "url": "https://36kr.com/p/4085276211943303",
-      "date": "2026-11-25",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
-      "summary": "Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object i...",
-      "url": "https://arxiv.org/abs/2611.34936v1",
-      "date": "2026-11-25",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.34936v1",
-      "authors": "Meenal Parakh, Deep Patel et al.",
       "tags": [
         "机器人学习",
         "研究论文",
