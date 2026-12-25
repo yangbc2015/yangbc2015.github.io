@@ -1,53 +1,70 @@
 {
   "last_updated": "2026-12-25",
-  "count": 9,
+  "count": 8,
   "items": [
     {
-      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-      "authors": "Byunggu Yu",
-      "abstract": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo...",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+      "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40287v1",
-      "url": "https://arxiv.org/abs/2612.40287v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40287v1.pdf",
+      "arxiv_id": "2612.41455v1",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41455v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "authors": "Ying Wu, Boxuan Dong, Heshuai Li et al.",
+      "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.41454v1",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41454v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.41450v1",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450v1.pdf",
+      "categories": [
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.",
+      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.41432v1",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432v1.pdf",
       "categories": [
         "cs.LG",
         "cs.AI",
-        "physics.comp-ph"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "authors": "Roman Belaire, Ramayya Krishnan",
-      "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate advers...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.40277v1",
-      "url": "https://arxiv.org/abs/2612.40277v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40277v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "authors": "Mehmet Iscan",
-      "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41406v1",
-      "url": "https://arxiv.org/abs/2612.41406v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41406v1.pdf",
-      "categories": [
-        "cs.AI",
         "cs.CL"
       ],
       "type": "nlp",
@@ -55,84 +72,47 @@
       "source": "arXiv"
     },
     {
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.",
-      "abstract": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a ne...",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen et al.",
+      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.41397v1",
-      "url": "https://arxiv.org/abs/2612.41397v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41397v1.pdf",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation",
-      "authors": "Xizhe Zhang, Fan Shi, Mianzhao Wang et al.",
-      "abstract": "A visual crop can raise multiple-choice accuracy substantially while yielding a much smaller gain in exact directional accuracy, and even its sign can shift when the baseline changes. On 996 ViewSpatial-Bench camera-orientation items (exploratory), cropping gave Qwen2.5-VL-7B-Instruct 49 more multip...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.40812v1",
-      "url": "https://arxiv.org/abs/2612.40812v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40812v1.pdf",
+      "arxiv_id": "2612.41457v1",
+      "url": "https://arxiv.org/abs/2612.41457v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41457v1.pdf",
       "categories": [
         "cs.CV"
       ],
-      "type": "benchmark",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen et al.",
-      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question:...",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al.",
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40796v1",
-      "url": "https://arxiv.org/abs/2612.40796v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40796v1.pdf",
+      "arxiv_id": "2612.41456v1",
+      "url": "https://arxiv.org/abs/2612.41456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456v1.pdf",
       "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
+        "cs.CV"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Distribution-Aware Feature Response Explanations",
-      "authors": "Javier Paris-Uhryn, Gonzalo Martínez-Muñoz, Carlos M. Alaíz",
-      "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the ...",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+      "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40779v1",
-      "url": "https://arxiv.org/abs/2612.40779v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40779v1.pdf",
+      "arxiv_id": "2612.41428v1",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41428v1.pdf",
       "categories": [
-        "cs.LG"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-      "authors": "Meh Jabeen, Kinza Sardar, Daniyal Sabir et al.",
-      "abstract": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and a...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.40773v1",
-      "url": "https://arxiv.org/abs/2612.40773v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40773v1.pdf",
-      "categories": [
-        "cs.CV",
         "cs.AI",
         "cs.LG"
       ],
@@ -141,18 +121,18 @@
       "source": "arXiv"
     },
     {
-      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
-      "authors": "Haoxuan Xu, Yinghao Liu, Chengfeng Zhao et al.",
-      "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual er...",
+      "title": "Motion World Models for Robot Control",
+      "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe et al.",
+      "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the ...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40788v1",
-      "url": "https://arxiv.org/abs/2612.40788v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40788v1.pdf",
+      "arxiv_id": "2612.41448v1",
+      "url": "https://arxiv.org/abs/2612.41448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41448v1.pdf",
       "categories": [
         "cs.RO"
       ],
-      "type": "vision",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }

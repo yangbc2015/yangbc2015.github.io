@@ -41,6 +41,86 @@
       ]
     },
     {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of c...",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.41454v1",
+      "authors": "Ying Wu, Boxuan Dong et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Motion World Models for Robot Control",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video...",
+      "url": "https://arxiv.org/abs/2612.41448v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.41448v1",
+      "authors": "Xiang Li, Yichi Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Se...",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.41439v1",
+      "authors": "Jonguk Cheon, Jeonghwa Heo et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical mod...",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.41437v1",
+      "authors": "Zhexuan Xu, Yuchen Yan et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to...",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.41434v1",
+      "authors": "Sooyoung Kim, Nicolas Dickenmann et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
       "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneat...",
       "url": "https://arxiv.org/abs/2612.40796v1",
@@ -118,6 +198,44 @@
         "机器人学习",
         "研究论文",
         "arXiv"
+      ]
+    },
+    {
+      "title": "首程控股投资辉羲智能，布局具身智能端侧算力",
+      "summary": "首程控股投资辉羲智能，布局具身智能端侧算力",
+      "url": "https://36kr.com/p/4121617790996488",
+      "date": "2026-12-23",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "它石智航获融资，攻坚具身智能精密操作难题",
+      "summary": "它石智航获融资，攻坚具身智能精密操作难题",
+      "url": "https://36kr.com/p/4121729988759811",
+      "date": "2026-12-23",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
+      "title": "机器人不贵，贵的是「灵巧手」？",
+      "summary": "机器人不贵，贵的是「灵巧手」？",
+      "url": "https://36kr.com/p/4124445382137735",
+      "date": "2026-12-23",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
       ]
     },
     {
@@ -2914,116 +3032,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
-      "summary": "Control barrier certificates (CBCs) have been extensively studied for ordinary differential equation (ODE) systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC ...",
-      "url": "https://arxiv.org/abs/2611.41885v1",
-      "date": "2026-11-30",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.41885v1",
-      "authors": "Hongchao Zhang, Mohamad H. Kazma et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-      "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompt...",
-      "url": "https://arxiv.org/abs/2611.41846v1",
-      "date": "2026-11-30",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.41846v1",
-      "authors": "Zekai Li, Jiayi Yu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
-      "summary": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must...",
-      "url": "https://arxiv.org/abs/2611.41803v1",
-      "date": "2026-11-30",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.41803v1",
-      "authors": "Hang Ye, Yuan Xu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "[未来不远机器人创始人张翼：从做出来到卖出去 家庭 具 身 智 能 的商业化拐点 | 36氪 2026WISE商业之王大会",
-      "summary": "[未来不远机器人创始人张翼：从做出来到卖出去 家庭 具 身 智 能 的商业化拐点 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4091888459037321",
-      "date": "2026-11-30",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[扎根国家网安基地，帕西尼武汉具身超级数据工厂打造 具 身 智 能 数据生产新支点",
-      "summary": "[扎根国家网安基地，帕西尼武汉具身超级数据工厂打造 具 身 智 能 数据生产新支点",
-      "url": "https://36kr.com/p/4087845245581955",
-      "date": "2026-11-30",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "[800多家工厂等待机器人入驻，杭州临平集结硬核 具 身 智 能 玩家",
-      "summary": "[800多家工厂等待机器人入驻，杭州临平集结硬核 具 身 智 能 玩家",
-      "url": "https://36kr.com/p/4087797302606209",
-      "date": "2026-11-30",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
-      "summary": "[具 身 智 能 迎来商业化拐点：机器人进厂，告别“手搓”时代",
-      "url": "https://36kr.com/p/4084600525073030",
-      "date": "2026-11-28",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
-      "summary": "推进高质量物理交互数据的规模化生产与应用验证，进一步连接数据供给、技术创新与产业需求，为华中具身智能产业发展提供基础设施支撑。",
-      "url": "https://36kr.com/p/4087845245581955",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     }
   ]
