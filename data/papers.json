@@ -38,14 +38,14 @@
       "source": "arXiv"
     },
     {
-      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
-      "authors": "Xingshan Zeng, Haiwei Xue, Jinbin Fu et al.",
-      "abstract": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does no...",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "authors": "Mehmet Iscan",
+      "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40269v1",
-      "url": "https://arxiv.org/abs/2612.40269v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40269v1.pdf",
+      "arxiv_id": "2612.41406v1",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41406v1.pdf",
       "categories": [
         "cs.AI",
         "cs.CL"
@@ -55,17 +55,18 @@
       "source": "arXiv"
     },
     {
-      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
-      "authors": "Qiyuan Chen, Yuze Zhao, Jiahe Chen et al.",
-      "abstract": "Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. Existing frameworks rely on the Solver's majority vote for pseudo-labels; this signal often fails on hard boundary p...",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.",
+      "abstract": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a ne...",
       "venue": "arXiv",
       "date": "2026-12-24",
-      "arxiv_id": "2612.40227v1",
-      "url": "https://arxiv.org/abs/2612.40227v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40227v1.pdf",
+      "arxiv_id": "2612.41397v1",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41397v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
       ],
       "type": "nlp",
       "badge": "arxiv",
