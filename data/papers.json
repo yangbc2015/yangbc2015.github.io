@@ -1,120 +1,52 @@
 {
-  "last_updated": "2026-12-24",
-  "count": 8,
+  "last_updated": "2026-12-25",
+  "count": 9,
   "items": [
     {
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
-      "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle...",
+      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+      "authors": "Byunggu Yu",
+      "abstract": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo...",
       "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39769v1",
-      "url": "https://arxiv.org/abs/2612.39769v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39769v1.pdf",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.",
-      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39768v1",
-      "url": "https://arxiv.org/abs/2612.39768v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39768v1.pdf",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "eess.SY"
-      ],
-      "type": "ai",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.",
-      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39766v1",
-      "url": "https://arxiv.org/abs/2612.39766v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39766v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.SE"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
-      "authors": "Junchao Huang, Shengju Qian, Zixin Zhang et al.",
-      "abstract": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39765v1",
-      "url": "https://arxiv.org/abs/2612.39765v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39765v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "ALBUM: Asset Localization By Unified Matching",
-      "authors": "Huachen Gao, Xin Zhang, Youjia Zhang et al.",
-      "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39740v1",
-      "url": "https://arxiv.org/abs/2612.39740v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39740v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-      "authors": "Kamrul Hasan",
-      "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six ...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39747v1",
-      "url": "https://arxiv.org/abs/2612.39747v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39747v1.pdf",
-      "categories": [
-        "cs.CR",
-        "cs.LG"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al.",
-      "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v...",
-      "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39741v1",
-      "url": "https://arxiv.org/abs/2612.39741v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39741v1.pdf",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40287v1",
+      "url": "https://arxiv.org/abs/2612.40287v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40287v1.pdf",
       "categories": [
         "cs.LG",
+        "cs.AI",
+        "physics.comp-ph"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "authors": "Roman Belaire, Ramayya Krishnan",
+      "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate advers...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40277v1",
+      "url": "https://arxiv.org/abs/2612.40277v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40277v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "authors": "Xingshan Zeng, Haiwei Xue, Jinbin Fu et al.",
+      "abstract": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does no...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40269v1",
+      "url": "https://arxiv.org/abs/2612.40269v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40269v1.pdf",
+      "categories": [
         "cs.AI",
         "cs.CL"
       ],
@@ -123,19 +55,103 @@
       "source": "arXiv"
     },
     {
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "authors": "Lennart Röstel, Johannes Pitz, Leon Sievers et al.",
-      "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must...",
+      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "authors": "Qiyuan Chen, Yuze Zhao, Jiahe Chen et al.",
+      "abstract": "Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. Existing frameworks rely on the Solver's majority vote for pseudo-labels; this signal often fails on hard boundary p...",
       "venue": "arXiv",
-      "date": "2026-12-23",
-      "arxiv_id": "2612.39744v1",
-      "url": "https://arxiv.org/abs/2612.39744v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39744v1.pdf",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40227v1",
+      "url": "https://arxiv.org/abs/2612.40227v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40227v1.pdf",
       "categories": [
-        "cs.RO",
+        "cs.CL",
         "cs.AI"
       ],
-      "type": "ai",
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation",
+      "authors": "Xizhe Zhang, Fan Shi, Mianzhao Wang et al.",
+      "abstract": "A visual crop can raise multiple-choice accuracy substantially while yielding a much smaller gain in exact directional accuracy, and even its sign can shift when the baseline changes. On 996 ViewSpatial-Bench camera-orientation items (exploratory), cropping gave Qwen2.5-VL-7B-Instruct 49 more multip...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40812v1",
+      "url": "https://arxiv.org/abs/2612.40812v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40812v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen et al.",
+      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question:...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40796v1",
+      "url": "https://arxiv.org/abs/2612.40796v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40796v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Distribution-Aware Feature Response Explanations",
+      "authors": "Javier Paris-Uhryn, Gonzalo Martínez-Muñoz, Carlos M. Alaíz",
+      "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the ...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40779v1",
+      "url": "https://arxiv.org/abs/2612.40779v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40779v1.pdf",
+      "categories": [
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "authors": "Meh Jabeen, Kinza Sardar, Daniyal Sabir et al.",
+      "abstract": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and a...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40773v1",
+      "url": "https://arxiv.org/abs/2612.40773v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40773v1.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+      "authors": "Haoxuan Xu, Yinghao Liu, Chengfeng Zhao et al.",
+      "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual er...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.40788v1",
+      "url": "https://arxiv.org/abs/2612.40788v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40788v1.pdf",
+      "categories": [
+        "cs.RO"
+      ],
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     }

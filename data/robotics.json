@@ -1,25 +1,12 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "count": 200,
   "items": [
-    {
-      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
-      "url": "https://36kr.com/p/4115807152064000",
-      "date": "2026-12-24",
-      "source": "36氪",
-      "category": "自主系统",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "无人机"
-      ]
-    },
     {
       "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "url": "https://36kr.com/p/4124445382137735",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -31,13 +18,106 @@
       "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "url": "https://36kr.com/p/4121406929965321",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "36氪",
       "category": "具身智能",
       "type": "news",
       "tags": [
         "机器人",
         "人形机器人"
+      ]
+    },
+    {
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneat...",
+      "url": "https://arxiv.org/abs/2612.40796v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.40796v1",
+      "authors": "Zikang Zhou, Chantong Wang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+      "summary": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the est...",
+      "url": "https://arxiv.org/abs/2612.40788v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.40788v1",
+      "authors": "Haoxuan Xu, Yinghao Liu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and co...",
+      "url": "https://arxiv.org/abs/2612.40783v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.40783v1",
+      "authors": "Weiyao Zhang, Guojin Zhong et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+      "summary": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceiv...",
+      "url": "https://arxiv.org/abs/2612.40767v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.40767v1",
+      "authors": "Michael Danner, Jan Weber et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+      "summary": "Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visu...",
+      "url": "https://arxiv.org/abs/2612.40758v1",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.40758v1",
+      "authors": "Ming Yang, Lulu Tang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "summary": "[OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机 具 身 智 能 通用大脑软硬一体布局！",
+      "url": "https://36kr.com/p/4115807152064000",
+      "date": "2026-12-24",
+      "source": "36氪",
+      "category": "自主系统",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "无人机"
       ]
     },
     {
@@ -2944,82 +3024,6 @@
       "tags": [
         "机器人",
         "具身智能"
-      ]
-    },
-    {
-      "title": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
-      "summary": "机器人进厂“卡壳”怎么办？来杭州临平寻找一手答案。",
-      "url": "https://36kr.com/p/4087797302606209",
-      "date": "2026-11-27",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not on...",
-      "url": "https://arxiv.org/abs/2611.37955v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37955v1",
-      "authors": "Anqi Li, Yijia Weng et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingl...",
-      "url": "https://arxiv.org/abs/2611.37948v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37948v1",
-      "authors": "Yaobo Liang, Lin Luo et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated ac...",
-      "url": "https://arxiv.org/abs/2611.37941v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37941v1",
-      "authors": "Xiaoshen Han, Jiahang Cao et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment",
-      "summary": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decomposed optimization to arrange ...",
-      "url": "https://arxiv.org/abs/2611.37915v1",
-      "date": "2026-11-27",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.37915v1",
-      "authors": "Soujanya C Aryal, Simin Liu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]
