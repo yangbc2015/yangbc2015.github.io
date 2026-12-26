@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-26",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -100,6 +100,23 @@
         "cs.CV"
       ],
       "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+      "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co...",
+      "venue": "arXiv",
+      "date": "2026-12-24",
+      "arxiv_id": "2612.41428v1",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41428v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },

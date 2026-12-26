@@ -3,6 +3,18 @@
   "count": 200,
   "items": [
     {
+      "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "url": "https://36kr.com/p/4124445382137735",
+      "date": "2026-12-26",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
       "title": "Figure AI发布新一代人形机器人Figure 02，具备更强的自主学习能力",
       "summary": "Figure AI发布新一代人形机器人Figure 02，搭载最新视觉-语言-动作(VLA)模型，在工厂和仓储场景实现更高水平的自主操作。",
       "url": "https://www.figure.ai",
@@ -102,18 +114,6 @@
       ]
     },
     {
-      "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
-      "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
-      "url": "https://36kr.com/p/4124445382137735",
-      "date": "2026-12-25",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
       "title": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "summary": "[奔赴「万物生」时代，5 年 30 亿生态扶持，北京人形引领 具 身 智 能 进入生态发展新纪元",
       "url": "https://36kr.com/p/4121406929965321",
@@ -204,6 +204,19 @@
         "机器人学习",
         "研究论文",
         "arXiv"
+      ]
+    },
+    {
+      "title": "以L3为分水岭：具身智能大模型由单点突破迈向系统级协同与体系化竞争",
+      "summary": "以L3为分水岭：具身智能大模型由单点突破迈向系统级协同与体系化竞争",
+      "url": "https://36kr.com/p/4127277360454149",
+      "date": "2026-12-24",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -3012,22 +3025,6 @@
       "type": "paper",
       "arxiv_id": "2611.41908v1",
       "authors": "Xueyi Liu, Haozhe Cui et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
-      "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and da...",
-      "url": "https://arxiv.org/abs/2611.41903v1",
-      "date": "2026-11-30",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2611.41903v1",
-      "authors": "Shu Han, Bohan Li et al.",
       "tags": [
         "机器人学习",
         "研究论文",
