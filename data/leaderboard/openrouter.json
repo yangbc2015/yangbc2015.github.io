@@ -23,8 +23,8 @@
       "rank": 3,
       "model": "hy4.1-flash:tee",
       "organization": "tencent",
-      "price_prompt": "0.00000015",
-      "price_completion": "0.0000006",
+      "price_prompt": "0.0000006",
+      "price_completion": "0.0000024",
       "context_length": 1048576
     },
     {
@@ -95,12 +95,20 @@
       "rank": 12,
       "model": "muse-glimmer-1.5",
       "organization": "meta",
-      "price_prompt": "0.0000003",
+      "price_prompt": "0.00000029",
       "price_completion": "0.0000012",
       "context_length": 1048576
     },
     {
       "rank": 13,
+      "model": "muse-glimmer-1.5:tee",
+      "organization": "meta",
+      "price_prompt": "0.0000003",
+      "price_completion": "0.0000012",
+      "context_length": 1048576
+    },
+    {
+      "rank": 14,
       "model": "gemini-helium-latest",
       "organization": "~google",
       "price_prompt": "0.0000015",
@@ -108,19 +116,11 @@
       "context_length": 1048576
     },
     {
-      "rank": 14,
+      "rank": 15,
       "model": "gemini-helium",
       "organization": "google",
       "price_prompt": "0.0000015",
       "price_completion": "0.0000075",
-      "context_length": 1048576
-    },
-    {
-      "rank": 15,
-      "model": "gemini-helium:batch",
-      "organization": "google",
-      "price_prompt": "0.00000075",
-      "price_completion": "0.00000375",
       "context_length": 1048576
     }
   ]
