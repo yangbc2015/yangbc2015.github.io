@@ -1,70 +1,101 @@
 {
   "last_updated": "2026-12-29",
-  "count": 8,
+  "count": 10,
   "items": [
     {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
-      "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "title": "What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States",
+      "authors": "Junhao Zhang",
+      "abstract": "Two sequences of visual decisions can lead to the same answer. How often does a model answer correctly despite reporting a wrong intermediate value? We introduce a benchmark of 5,877 questions spanning photographs, Python screenshots and digital circuits. An executable graph lets us test which obser...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41455v1",
-      "url": "https://arxiv.org/abs/2612.41455v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41455v1.pdf",
+      "date": "2026-12-27",
+      "arxiv_id": "2612.43540v1",
+      "url": "https://arxiv.org/abs/2612.43540v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43540v1.pdf",
       "categories": [
-        "cs.CV",
+        "cs.CV"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?",
+      "authors": "Xiangjie Sui, Jiansheng Ruan, Baoliang Chen",
+      "abstract": "A frozen vision-language model can assess image quality by comparing photographs with descriptions of good and poor quality, yet its scores may overlook quality differences that its visual features capture. Can the model recover this information from its own imperfect predictions? Our insight is to ...",
+      "venue": "arXiv",
+      "date": "2026-12-27",
+      "arxiv_id": "2612.43536v1",
+      "url": "https://arxiv.org/abs/2612.43536v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43536v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Shape-Morphing Mechanisms with Freeform Plates",
+      "authors": "Siqi Li, Haoyu Tang, Kan Chen et al.",
+      "abstract": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the ran...",
+      "venue": "arXiv",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.42515v1",
+      "url": "https://arxiv.org/abs/2612.42515v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42515v1.pdf",
+      "categories": [
+        "cs.GR",
         "cs.AI"
       ],
-      "type": "vision",
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "authors": "Ying Wu, Boxuan Dong, Heshuai Li et al.",
-      "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+      "authors": "Xiangyu Shi, Putong Kang, Danish Tiro Galebotswe et al.",
+      "abstract": "Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse problem to plan where to apply the tool, and adapting to physical uncertainty when errors cannot be undo...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41454v1",
-      "url": "https://arxiv.org/abs/2612.41454v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41454v1.pdf",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.42508v1",
+      "url": "https://arxiv.org/abs/2612.42508v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42508v1.pdf",
       "categories": [
         "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.",
-      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41450v1",
-      "url": "https://arxiv.org/abs/2612.41450v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41450v1.pdf",
-      "categories": [
-        "cs.CL"
+        "cs.AI"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.",
-      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ...",
+      "title": "Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "authors": "Muhammad Imran, Tayyab Rasheed, Carlos Gómez-Rodríguez",
+      "abstract": "Embedding indexes are shrunk by truncation and quantization, justified by small benchmark losses. We ask whether benchmarks hide damage to fine-grained meaning. We score minimal pairs for negation, exclusion, negation scope, numbers and antonyms next to identically scored coarse controls, under 57 c...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41432v1",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41432v1.pdf",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.43014v1",
+      "url": "https://arxiv.org/abs/2612.43014v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43014v1.pdf",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+      "authors": "Shesadree Priyadarshani, Jessica Sena, Parisa Rashidi et al.",
+      "abstract": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing thi...",
+      "venue": "arXiv",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.42997v1",
+      "url": "https://arxiv.org/abs/2612.42997v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42997v1.pdf",
       "categories": [
         "cs.LG",
-        "cs.AI",
         "cs.CL"
       ],
       "type": "nlp",
@@ -72,67 +103,69 @@
       "source": "arXiv"
     },
     {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen et al.",
-      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...",
+      "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "authors": "Peining Zhang, Minghu Song, Jinbo Bi",
+      "abstract": "Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds, and charges). Reducing the number of steps lowers sampling cost, but each step must then make a large...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41457v1",
-      "url": "https://arxiv.org/abs/2612.41457v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41457v1.pdf",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.43015v1",
+      "url": "https://arxiv.org/abs/2612.43015v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43015v1.pdf",
       "categories": [
-        "cs.CV"
+        "cs.LG"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al.",
-      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...",
+      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+      "authors": "Mufan Qiu, Sharmi Banerjee, Athanasios Nikolakopoulos et al.",
+      "abstract": "Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model s...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41456v1",
-      "url": "https://arxiv.org/abs/2612.41456v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41456v1.pdf",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.43002v1",
+      "url": "https://arxiv.org/abs/2612.43002v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43002v1.pdf",
       "categories": [
-        "cs.CV"
+        "cs.LG",
+        "q-bio.BM"
       ],
-      "type": "vision",
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
-      "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co...",
+      "title": "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+      "authors": "Srikrishna Bangalore Raghu, Anna Soukhovei, Divya Sai Sindhuja Vankineni et al.",
+      "abstract": "In human-robot collaboration scenarios, how a robot moves can be as informative as what it is doing. When a robot is unsure whether it can succeed at its task, its motion can be shaped to convey hesitancy. Prior work has asked which individual quantities of a fixed robot motion or template shift per...",
       "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41428v1",
-      "url": "https://arxiv.org/abs/2612.41428v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41428v1.pdf",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.43010v1",
+      "url": "https://arxiv.org/abs/2612.43010v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43010v1.pdf",
       "categories": [
-        "cs.AI",
+        "cs.RO",
+        "cs.HC"
+      ],
+      "type": "ai",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+      "authors": "Kaizhen Tan, Xin Xu, Siru Tao et al.",
+      "abstract": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe ...",
+      "venue": "arXiv",
+      "date": "2026-12-26",
+      "arxiv_id": "2612.42983v1",
+      "url": "https://arxiv.org/abs/2612.42983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42983v1.pdf",
+      "categories": [
+        "cs.RO",
         "cs.LG"
       ],
       "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Motion World Models for Robot Control",
-      "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe et al.",
-      "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the ...",
-      "venue": "arXiv",
-      "date": "2026-12-24",
-      "arxiv_id": "2612.41448v1",
-      "url": "https://arxiv.org/abs/2612.41448v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41448v1.pdf",
-      "categories": [
-        "cs.RO"
-      ],
-      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
