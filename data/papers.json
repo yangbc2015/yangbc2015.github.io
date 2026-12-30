@@ -1,41 +1,7 @@
 {
   "last_updated": "2026-12-30",
-  "count": 9,
+  "count": 5,
   "items": [
-    {
-      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
-      "authors": "Nikolay Yavich, Viacheslav Naumov, Alexander Ryabov et al.",
-      "abstract": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discr...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.46453v1",
-      "url": "https://arxiv.org/abs/2612.46453v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46453v1.pdf",
-      "categories": [
-        "cs.AI"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
-      "authors": "Aryama V Murthy, Yashas Kotre, Mukund Hebbar et al.",
-      "abstract": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.46444v1",
-      "url": "https://arxiv.org/abs/2612.46444v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46444v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "eess.SY"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
     {
       "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
       "authors": "Zida Liang, Wencai Ye, Wenjin Wu et al.",
@@ -51,6 +17,23 @@
         "cs.CL"
       ],
       "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "authors": "Darpan Aswal",
+      "abstract": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks ca...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47083v1",
+      "url": "https://arxiv.org/abs/2612.47083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47083v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
@@ -102,57 +85,6 @@
         "cs.CV"
       ],
       "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
-      "authors": "Shikai Qiu, Martin Marek, Zixi Chen et al.",
-      "abstract": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a specific architecture, optimizer, and scaling axis, as in $μ$P for width, Depth-$μ$P and CompleteP for...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.46437v1",
-      "url": "https://arxiv.org/abs/2612.46437v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46437v1.pdf",
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
-      "authors": "Sven Hinderer, Bin Yang",
-      "abstract": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference points. In Part I of this two-part article, we present...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.46452v1",
-      "url": "https://arxiv.org/abs/2612.46452v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46452v1.pdf",
-      "categories": [
-        "cs.RO",
-        "eess.SP"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
-      "authors": "Sven Hinderer, Bin Yang",
-      "abstract": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy. Ultra-wideband technol- ogy is widely used for this purpose, but has high costs for hardware, infrastructure, and d...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.46448v1",
-      "url": "https://arxiv.org/abs/2612.46448v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46448v1.pdf",
-      "categories": [
-        "cs.RO",
-        "eess.SP"
-      ],
-      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
