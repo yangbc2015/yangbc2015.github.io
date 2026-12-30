@@ -3,6 +3,98 @@
   "count": 200,
   "items": [
     {
+      "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
+      "url": "https://36kr.com/p/4124445382137735",
+      "date": "2026-12-30",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "summary": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed mo...",
+      "url": "https://arxiv.org/abs/2612.47174v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.47174v1",
+      "authors": "Tim Sziburis, Susanne Blex et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a w...",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.47170v1",
+      "authors": "Dongda Li, Senem Velipasalar",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight ro...",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.47164v1",
+      "authors": "Suhwan Choi, Jaeyoon Jung et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "summary": "A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them...",
+      "url": "https://arxiv.org/abs/2612.47123v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.47123v1",
+      "authors": "Ahmet Ertuğrul Arık",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles",
+      "summary": "Coordinating fleets of car-like unmanned ground vehicles requires assigning vehicles to goals and computing collision-free, kinematically feasible trajectories. Conflict-Based Search for Car-Like robots (CL-CBS) resolves inter-vehicle collisions by r...",
+      "url": "https://arxiv.org/abs/2612.47115v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.47115v1",
+      "authors": "Batbaina Guikoura, Daniel Bonilla Licea et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
       "summary": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference poin...",
       "url": "https://arxiv.org/abs/2612.46452v1",
@@ -86,18 +178,6 @@
       "title": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
       "summary": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
       "url": "https://36kr.com/p/4131369112790528",
-      "date": "2026-12-29",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
-      "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
-      "url": "https://36kr.com/p/4124445382137735",
       "date": "2026-12-29",
       "source": "36氪",
       "category": "机器人",
@@ -2978,83 +3058,6 @@
       "tags": [
         "机器人",
         "具身智能"
-      ]
-    },
-    {
-      "title": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
-      "summary": "何欢结合《具身机器人法律事务白皮书》分享行业合规要点",
-      "url": "https://36kr.com/p/4096151882007304",
-      "date": "2026-12-02",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchm...",
-      "url": "https://arxiv.org/abs/2612.04362v1",
-      "date": "2026-12-02",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.04362v1",
-      "authors": "Chengyang Li, Bai Xu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, ...",
-      "url": "https://arxiv.org/abs/2612.04361v1",
-      "date": "2026-12-02",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.04361v1",
-      "authors": "Qixin Xiao, Zhengjie Xu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "SomaWAM: Learning How the Body Meets the World",
-      "summary": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentri...",
-      "url": "https://arxiv.org/abs/2612.04358v1",
-      "date": "2026-12-02",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.04358v1",
-      "authors": "Yinxi Wang, Yiming Zhang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horiz...",
-      "url": "https://arxiv.org/abs/2612.04360v1",
-      "date": "2026-12-02",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.04360v1",
-      "authors": "Guian Fang, Hai Ci et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]

@@ -1,18 +1,53 @@
 {
   "last_updated": "2026-12-30",
-  "count": 5,
+  "count": 8,
   "items": [
     {
-      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-      "authors": "Zida Liang, Wencai Ye, Wenjin Wu et al.",
-      "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the...",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "authors": "Yuxuan Wu, Gus Xia",
+      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations...",
       "venue": "arXiv",
       "date": "2026-12-29",
-      "arxiv_id": "2612.47086v1",
-      "url": "https://arxiv.org/abs/2612.47086v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47086v1.pdf",
+      "arxiv_id": "2612.47187v1",
+      "url": "https://arxiv.org/abs/2612.47187v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47187v1.pdf",
       "categories": [
         "cs.LG",
+        "cs.AI"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "authors": "Dongda Li, Senem Velipasalar",
+      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level aud...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47170v1",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47170v1.pdf",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "authors": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al.",
+      "abstract": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47136v1",
+      "url": "https://arxiv.org/abs/2612.47136v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47136v1.pdf",
+      "categories": [
+        "cs.CV",
         "cs.AI",
         "cs.CL"
       ],
@@ -21,31 +56,14 @@
       "source": "arXiv"
     },
     {
-      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-      "authors": "Darpan Aswal",
-      "abstract": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks ca...",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "authors": "Akshit Srivastava, Pin-Yu Chen",
+      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained cen...",
       "venue": "arXiv",
       "date": "2026-12-29",
-      "arxiv_id": "2612.47083v1",
-      "url": "https://arxiv.org/abs/2612.47083v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47083v1.pdf",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "type": "benchmark",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
-      "authors": "Xianquan Yan, Kehan Liu, Hakan Akgün et al.",
-      "abstract": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answ...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47085v1",
-      "url": "https://arxiv.org/abs/2612.47085v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47085v1.pdf",
+      "arxiv_id": "2612.47121v1",
+      "url": "https://arxiv.org/abs/2612.47121v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47121v1.pdf",
       "categories": [
         "cs.LG",
         "cs.CL"
@@ -55,36 +73,68 @@
       "source": "arXiv"
     },
     {
-      "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
-      "authors": "Debarghya Nandi, Trishit Mukherjee, Kunal N. Chaudhury",
-      "abstract": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularizat...",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen et al.",
+      "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding...",
       "venue": "arXiv",
       "date": "2026-12-29",
-      "arxiv_id": "2612.47095v1",
-      "url": "https://arxiv.org/abs/2612.47095v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47095v1.pdf",
+      "arxiv_id": "2612.47191v1",
+      "url": "https://arxiv.org/abs/2612.47191v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47191v1.pdf",
       "categories": [
-        "cs.CV",
-        "eess.IV",
-        "eess.SP"
+        "cs.CV"
       ],
       "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
-      "authors": "Kaiwen Wang, Chenhao Liu, Wei Hu et al.",
-      "abstract": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls between frames. A reconstructed racket can reach the shuttle yet move too slowly to produce the observed ...",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "authors": "Sibo Wu, Binbin Huang, Shenhan Qian et al.",
+      "abstract": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla...",
       "venue": "arXiv",
       "date": "2026-12-29",
-      "arxiv_id": "2612.47094v1",
-      "url": "https://arxiv.org/abs/2612.47094v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47094v1.pdf",
+      "arxiv_id": "2612.47188v1",
+      "url": "https://arxiv.org/abs/2612.47188v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47188v1.pdf",
       "categories": [
         "cs.CV"
       ],
       "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "authors": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al.",
+      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47176v1",
+      "url": "https://arxiv.org/abs/2612.47176v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47176v1.pdf",
+      "categories": [
+        "cs.LG"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers et al.",
+      "abstract": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing ...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47174v1",
+      "url": "https://arxiv.org/abs/2612.47174v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47174v1.pdf",
+      "categories": [
+        "q-bio.NC",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
