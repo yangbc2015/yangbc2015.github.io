@@ -1,65 +1,103 @@
 {
-  "last_updated": "2026-12-29",
-  "count": 7,
+  "last_updated": "2026-12-30",
+  "count": 9,
   "items": [
     {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "authors": "Merrick Lei, Yujia Zhang, Longbin Ji et al.",
-      "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif...",
+      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+      "authors": "Nikolay Yavich, Viacheslav Naumov, Alexander Ryabov et al.",
+      "abstract": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discr...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45391v1",
-      "url": "https://arxiv.org/abs/2612.45391v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45391v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.46453v1",
+      "url": "https://arxiv.org/abs/2612.46453v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46453v1.pdf",
       "categories": [
         "cs.AI"
       ],
-      "type": "vision",
+      "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "authors": "Woomin Song, JB Kim, Daewon Choi et al.",
-      "abstract": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac...",
+      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "authors": "Aryama V Murthy, Yashas Kotre, Mukund Hebbar et al.",
+      "abstract": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45385v1",
-      "url": "https://arxiv.org/abs/2612.45385v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45385v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.46444v1",
+      "url": "https://arxiv.org/abs/2612.46444v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46444v1.pdf",
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.LG",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "authors": "Zida Liang, Wencai Ye, Wenjin Wu et al.",
+      "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47086v1",
+      "url": "https://arxiv.org/abs/2612.47086v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47086v1.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "authors": "Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al.",
-      "abstract": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points...",
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "authors": "Xianquan Yan, Kehan Liu, Hakan Akgün et al.",
+      "abstract": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answ...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45380v1",
-      "url": "https://arxiv.org/abs/2612.45380v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45380v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47085v1",
+      "url": "https://arxiv.org/abs/2612.47085v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47085v1.pdf",
       "categories": [
+        "cs.LG",
         "cs.CL"
       ],
-      "type": "benchmark",
+      "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
-      "authors": "Shangzhe Di, Zeren Jiang, Junyu Xie et al.",
-      "abstract": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode...",
+      "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+      "authors": "Debarghya Nandi, Trishit Mukherjee, Kunal N. Chaudhury",
+      "abstract": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularizat...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45392v1",
-      "url": "https://arxiv.org/abs/2612.45392v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45392v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47095v1",
+      "url": "https://arxiv.org/abs/2612.47095v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47095v1.pdf",
+      "categories": [
+        "cs.CV",
+        "eess.IV",
+        "eess.SP"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+      "authors": "Kaiwen Wang, Chenhao Liu, Wei Hu et al.",
+      "abstract": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls between frames. A reconstructed racket can reach the shuttle yet move too slowly to produce the observed ...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.47094v1",
+      "url": "https://arxiv.org/abs/2612.47094v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47094v1.pdf",
       "categories": [
         "cs.CV"
       ],
@@ -68,50 +106,51 @@
       "source": "arXiv"
     },
     {
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al.",
-      "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha...",
+      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "authors": "Shikai Qiu, Martin Marek, Zixi Chen et al.",
+      "abstract": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a specific architecture, optimizer, and scaling axis, as in $μ$P for width, Depth-$μ$P and CompleteP for...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45387v1",
-      "url": "https://arxiv.org/abs/2612.45387v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45387v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.46437v1",
+      "url": "https://arxiv.org/abs/2612.46437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46437v1.pdf",
       "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-      "authors": "Ely Sheikh",
-      "abstract": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses in...",
-      "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45376v1",
-      "url": "https://arxiv.org/abs/2612.45376v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45376v1.pdf",
-      "categories": [
-        "cs.LG"
+        "cs.LG",
+        "stat.ML"
       ],
       "type": "ml",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
-      "authors": "Chongyu Fan, Gaowen Liu, Ramana Rao Kompella et al.",
-      "abstract": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade un...",
+      "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+      "authors": "Sven Hinderer, Bin Yang",
+      "abstract": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference points. In Part I of this two-part article, we present...",
       "venue": "arXiv",
-      "date": "2026-12-28",
-      "arxiv_id": "2612.45377v1",
-      "url": "https://arxiv.org/abs/2612.45377v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.45377v1.pdf",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.46452v1",
+      "url": "https://arxiv.org/abs/2612.46452v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46452v1.pdf",
       "categories": [
-        "cs.RO"
+        "cs.RO",
+        "eess.SP"
+      ],
+      "type": "ml",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+      "authors": "Sven Hinderer, Bin Yang",
+      "abstract": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy. Ultra-wideband technol- ogy is widely used for this purpose, but has high costs for hardware, infrastructure, and d...",
+      "venue": "arXiv",
+      "date": "2026-12-29",
+      "arxiv_id": "2612.46448v1",
+      "url": "https://arxiv.org/abs/2612.46448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46448v1.pdf",
+      "categories": [
+        "cs.RO",
+        "eess.SP"
       ],
       "type": "ai",
       "badge": "arxiv",

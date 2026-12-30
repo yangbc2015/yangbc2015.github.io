@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "count": 200,
   "items": [
+    {
+      "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+      "summary": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference poin...",
+      "url": "https://arxiv.org/abs/2612.46452v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.46452v1",
+      "authors": "Sven Hinderer, Bin Yang",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+      "summary": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy. Ultra-wideband technol- ogy is widely used for this purpose, but ...",
+      "url": "https://arxiv.org/abs/2612.46448v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.46448v1",
+      "authors": "Sven Hinderer, Bin Yang",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "summary": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different ...",
+      "url": "https://arxiv.org/abs/2612.46439v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.46439v1",
+      "authors": "Ziyi Chang, Julien Pettre",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand",
+      "summary": "The article addresses a general modelling and simulation problem: simulators of dexterous robot hands use ideal joint actuators and omit the tendon transmission and dry friction that govern slow, contact-rich motion, which widens the gap between simu...",
+      "url": "https://arxiv.org/abs/2612.46347v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.46347v1",
+      "authors": "Rajmeet Singh, Manveen Kaur et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies",
+      "summary": "Action chunking has become a prevalent paradigm for deploying learned visuomotor policies, in which robots execute a sequence of predicted actions before replanning from new observations. We identify a phenomenon called progress regression, where rob...",
+      "url": "https://arxiv.org/abs/2612.46317v1",
+      "date": "2026-12-29",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.46317v1",
+      "authors": "Weijue Bu, Jingfeng Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
       "summary": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
@@ -2971,77 +3051,6 @@
       "type": "paper",
       "arxiv_id": "2612.04360v1",
       "authors": "Guian Fang, Hai Ci et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Praxis-1: From Video Pretraining to Robot Control",
-      "summary": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future th...",
-      "url": "https://arxiv.org/abs/2612.04352v1",
-      "date": "2026-12-02",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.04352v1",
-      "authors": "Aarush Gupta, Anastasis Germanidis et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "WISE2026具身智能文商旅分会场探讨机器人落地",
-      "summary": "WISE2026具身智能文商旅分会场探讨机器人落地",
-      "url": "https://36kr.com/p/4094570971972360",
-      "date": "2026-12-01",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "WISE2026论坛嘉宾共探物流具身智能落地与前景",
-      "summary": "WISE2026论坛嘉宾共探物流具身智能落地与前景",
-      "url": "https://36kr.com/p/4093524118422281",
-      "date": "2026-12-01",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能圆桌：探讨从技术炫技到落地可用的行业路径",
-      "summary": "具身智能圆桌：探讨从技术炫技到落地可用的行业路径",
-      "url": "https://36kr.com/p/4093381477106441",
-      "date": "2026-12-01",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "WASD: Writing Agents Steer Dreams",
-      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requi...",
-      "url": "https://arxiv.org/abs/2612.02446v1",
-      "date": "2026-12-01",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.02446v1",
-      "authors": "Xi Lin, Zhixu Li et al.",
       "tags": [
         "机器人学习",
         "研究论文",
