@@ -1,119 +1,139 @@
 {
-  "last_updated": "2026-12-30",
-  "count": 8,
+  "last_updated": "2026-12-31",
+  "count": 9,
   "items": [
     {
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "authors": "Yuxuan Wu, Gus Xia",
-      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations...",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "authors": "Rongkang Chen, Yuchen Kang, Lei Yi",
+      "abstract": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility....",
       "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47187v1",
-      "url": "https://arxiv.org/abs/2612.47187v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47187v1.pdf",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "authors": "Dongda Li, Senem Velipasalar",
-      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level aud...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47170v1",
-      "url": "https://arxiv.org/abs/2612.47170v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47170v1.pdf",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48312v1",
+      "url": "https://arxiv.org/abs/2612.48312v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48312v1.pdf",
       "categories": [
         "cs.RO",
         "cs.AI",
-        "cs.LG"
+        "cs.CV"
       ],
-      "type": "ml",
+      "type": "vision",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "authors": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al.",
-      "abstract": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...",
+      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+      "authors": "Shandong He, Kenji Ono",
+      "abstract": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across re...",
       "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47136v1",
-      "url": "https://arxiv.org/abs/2612.47136v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47136v1.pdf",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48295v1",
+      "url": "https://arxiv.org/abs/2612.48295v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48295v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "authors": "William Watson, Nicole Cho",
+      "abstract": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in ...",
+      "venue": "arXiv",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48925v1",
+      "url": "https://arxiv.org/abs/2612.48925v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48925v1.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "authors": "K. M. S. S. Kumarasingha, W. B. S. Sameepa, B. C. Palliyaguru et al.",
+      "abstract": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This stu...",
+      "venue": "arXiv",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48917v1",
+      "url": "https://arxiv.org/abs/2612.48917v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48917v1.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "type": "benchmark",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition",
+      "authors": "Junhao Shen, Yuxin Gao, Tang Jie et al.",
+      "abstract": "Breast ultrasound recognition relies on visual cues across multiple spatial scales whose reliability shifts markedly under acquisition-related perturbations. A single classifier trained on concatenated features does not account for the distinct sensitivities of coarse echogenicity, fine texture, and...",
+      "venue": "arXiv",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48923v1",
+      "url": "https://arxiv.org/abs/2612.48923v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48923v1.pdf",
+      "categories": [
+        "cs.CV"
+      ],
+      "type": "vision",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "authors": "Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato et al.",
+      "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geogr...",
+      "venue": "arXiv",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48898v1",
+      "url": "https://arxiv.org/abs/2612.48898v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48898v1.pdf",
       "categories": [
         "cs.CV",
+        "cs.CL"
+      ],
+      "type": "nlp",
+      "badge": "arxiv",
+      "source": "arXiv"
+    },
+    {
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "authors": "Yan Zhan, Ziteng Feng, Yuxiang Xie et al.",
+      "abstract": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We i...",
+      "venue": "arXiv",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48915v1",
+      "url": "https://arxiv.org/abs/2612.48915v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48915v1.pdf",
+      "categories": [
         "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.LG"
       ],
       "type": "nlp",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-      "authors": "Akshit Srivastava, Pin-Yu Chen",
-      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained cen...",
+      "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+      "authors": "Michael Sullins",
+      "abstract": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (Orabona, 2026). Reso...",
       "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47121v1",
-      "url": "https://arxiv.org/abs/2612.47121v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47121v1.pdf",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48891v1",
+      "url": "https://arxiv.org/abs/2612.48891v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48891v1.pdf",
       "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen et al.",
-      "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47191v1",
-      "url": "https://arxiv.org/abs/2612.47191v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47191v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Imagine a World with an Evolving Panoramic Memory",
-      "authors": "Sibo Wu, Binbin Huang, Shenhan Qian et al.",
-      "abstract": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47188v1",
-      "url": "https://arxiv.org/abs/2612.47188v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47188v1.pdf",
-      "categories": [
-        "cs.CV"
-      ],
-      "type": "vision",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "authors": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al.",
-      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th...",
-      "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47176v1",
-      "url": "https://arxiv.org/abs/2612.47176v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47176v1.pdf",
-      "categories": [
+        "cs.GT",
         "cs.LG"
       ],
       "type": "ml",
@@ -121,18 +141,18 @@
       "source": "arXiv"
     },
     {
-      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "title": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
       "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers et al.",
-      "abstract": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing ...",
+      "abstract": "We present a novel model for human upper-limb movements in 3D task-space. Its suitability is demonstrated in an easily reproducible center-out task of transporting an object over a table, providing an averaged positional precision of about 2 mm when fitting for 31 persons. It is based on plane-rotat...",
       "venue": "arXiv",
-      "date": "2026-12-29",
-      "arxiv_id": "2612.47174v1",
-      "url": "https://arxiv.org/abs/2612.47174v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47174v1.pdf",
+      "date": "2026-12-30",
+      "arxiv_id": "2612.48288v1",
+      "url": "https://arxiv.org/abs/2612.48288v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48288v1.pdf",
       "categories": [
-        "q-bio.NC",
+        "eess.SY",
         "cs.RO",
-        "eess.SY"
+        "q-bio.NC"
       ],
       "type": "ai",
       "badge": "arxiv",

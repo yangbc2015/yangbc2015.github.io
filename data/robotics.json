@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "count": 200,
   "items": [
     {
       "title": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
       "summary": "[优必选联合茉莉奶白，落地全球首家 具 身 智 能 机器人茶饮旗舰店｜最前线",
       "url": "https://36kr.com/p/4131369112790528",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
@@ -18,12 +18,92 @@
       "title": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "summary": "[一只「手」卖4万+，比机器人还贵的灵巧手，是 具 身 智 能 的下一战场？",
       "url": "https://36kr.com/p/4124445382137735",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "36氪",
       "category": "机器人",
       "type": "news",
       "tags": [
         "机器人"
+      ]
+    },
+    {
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidel...",
+      "url": "https://arxiv.org/abs/2612.48312v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.48312v1",
+      "authors": "Rongkang Chen, Yuchen Kang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles",
+      "summary": "We present a novel model for human upper-limb movements in 3D task-space. Its suitability is demonstrated in an easily reproducible center-out task of transporting an object over a table, providing an averaged positional precision of about 2 mm when ...",
+      "url": "https://arxiv.org/abs/2612.48288v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.48288v1",
+      "authors": "Tim Sziburis, Susanne Blex et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+      "summary": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a ...",
+      "url": "https://arxiv.org/abs/2612.48262v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.48262v1",
+      "authors": "Chang Wu, Yuqi Zhu et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Test-Time Morphology Adaptation for Shared Model-Based Control",
+      "summary": "An agent that controls many robot bodies with one learned model must eventually act in a body it was not trained on. Controllers conditioned on a body description are usually deployed zero-shot, and outside the training range their performance can dr...",
+      "url": "https://arxiv.org/abs/2612.48252v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.48252v1",
+      "authors": "Bingsheng Wei, Ziqing Zhou et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Multirate Observer-Based Transverse Feedback Linearization for Quadrotor Path Following",
+      "summary": "Dynamically extended transverse feedback linearization (TFL) addresses the coupled translational and rotational dynamics of quadrotors through a single nonlinear feedback law. Its onboard implementation is particularly challenging when position measu...",
+      "url": "https://arxiv.org/abs/2612.48236v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.48236v1",
+      "authors": "Maryam Mahmood, Adeel Akhtar et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
       ]
     },
     {
@@ -2987,77 +3067,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "Agentic Policies: A Tutorial",
-      "summary": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than lan...",
-      "url": "https://arxiv.org/abs/2612.06301v1",
-      "date": "2026-12-03",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.06301v1",
-      "authors": "Benjamin A. Christie, Simon Stepputtis et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existi...",
-      "url": "https://arxiv.org/abs/2612.06297v1",
-      "date": "2026-12-03",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.06297v1",
-      "authors": "Mingfei Chen, Amrita Mazumdar et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "赋能中国具身智能安全合规走向全球",
-      "summary": "赋能中国具身智能安全合规走向全球",
-      "url": "https://36kr.com/p/4096267788485126",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "WISE2026具身智能文商旅圆桌探讨落地生意经",
-      "summary": "WISE2026具身智能文商旅圆桌探讨落地生意经",
-      "url": "https://36kr.com/p/4096278396961281",
-      "date": "2026-12-03",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "WISE2026具身智能产业联盟嘉宾共探行业发展",
-      "summary": "WISE2026具身智能产业联盟嘉宾共探行业发展",
-      "url": "https://36kr.com/p/4093440076268034",
-      "date": "2026-12-02",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     }
   ]
