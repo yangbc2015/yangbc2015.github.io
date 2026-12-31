@@ -177,6 +177,22 @@
       ]
     },
     {
+      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+      "summary": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration dur...",
+      "url": "https://arxiv.org/abs/2612.49116v1",
+      "date": "2026-12-30",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49116v1",
+      "authors": "Arya Rachman, Jürgen Seiler et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
       "summary": "Off-policy reinforcement learning has recently emerged as an alternative to on-policy methods on massively parallel simulators, since reusing replay-buffer data improves sample efficiency. Current recipes in this regime optimize actor and critic unde...",
       "url": "https://arxiv.org/abs/2612.48879v1",
@@ -318,6 +334,31 @@
         "机器人学习",
         "研究论文",
         "arXiv"
+      ]
+    },
+    {
+      "title": "在“AI闪耀中国·2026吴晓波科技人文秀”上，求之科技家庭机器人跨多个操作区域、经十余个连续步骤，自主完成“投洗—洗涤—烘干—叠衣”全流程。",
+      "summary": "在“AI闪耀中国·2026吴晓波科技人文秀”上，求之科技家庭机器人跨多个操作区域、经十余个连续步骤，自主完成“投洗—洗涤—烘干—叠衣”全流程。",
+      "url": "https://36kr.com/p/4132913856472581",
+      "date": "2026-12-29",
+      "source": "36氪",
+      "category": "机器人",
+      "type": "news",
+      "tags": [
+        "机器人"
+      ]
+    },
+    {
+      "title": "陈奇研判2027年具身智能产业核心发展趋势。",
+      "summary": "陈奇研判2027年具身智能产业核心发展趋势。",
+      "url": "https://36kr.com/p/4132760054851330",
+      "date": "2026-12-29",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
       ]
     },
     {
@@ -3028,54 +3069,6 @@
       "tags": [
         "机器人",
         "具身智能"
-      ]
-    },
-    {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop executio...",
-      "url": "https://arxiv.org/abs/2612.07980v1",
-      "date": "2026-12-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.07980v1",
-      "authors": "Jaden Park, Yiqun Mei et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "A Simple World Action Model",
-      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future ima...",
-      "url": "https://arxiv.org/abs/2612.07966v1",
-      "date": "2026-12-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.07966v1",
-      "authors": "Haodong Li, Shaoteng Liu et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model...",
-      "url": "https://arxiv.org/abs/2612.07941v1",
-      "date": "2026-12-04",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.07941v1",
-      "authors": "Dongwon Kim, Yeho Gwon et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
       ]
     }
   ]
