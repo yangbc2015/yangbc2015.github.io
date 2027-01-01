@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "count": 200,
   "items": [
+    {
+      "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+      "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes i...",
+      "url": "https://arxiv.org/abs/2612.49708v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49708v1",
+      "authors": "Xuanya Zhu, Feifan Song et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+      "summary": "As a software-defined mobile robot changes its mission, the memory budget for its vision-language-action policy changes. The policy should lose little success rate at any budget while its inference time should not change. However, the precision of th...",
+      "url": "https://arxiv.org/abs/2612.49644v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49644v1",
+      "authors": "Seongjin Yun, Seungtae Hong et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+      "summary": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-inter...",
+      "url": "https://arxiv.org/abs/2612.49636v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49636v1",
+      "authors": "Yiqian Liang",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+      "summary": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of superv...",
+      "url": "https://arxiv.org/abs/2612.49599v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49599v1",
+      "authors": "Zhaoyan Qian, Yanan Zhou et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Towards the Design and Modeling of a Portable Robotically Steerable Guidewire",
+      "summary": "Robotically steerable guidewires offer improved navigation capabilities for minimally invasive endovascular interventions, but compact actuation and accurate tip-position prediction remain challenging. This paper presents the design, modeling, and ex...",
+      "url": "https://arxiv.org/abs/2612.49597v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.49597v1",
+      "authors": "Ismail A. Auta, Harith S. Gallage et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
     {
       "title": "Figure AI发布新一代人形机器人Figure 02，具备更强的自主学习能力",
       "summary": "Figure AI发布新一代人形机器人Figure 02，搭载最新视觉-语言-动作(VLA)模型，在工厂和仓储场景实现更高水平的自主操作。",
@@ -3007,68 +3087,6 @@
       "type": "news",
       "tags": [
         "机器人"
-      ]
-    },
-    {
-      "title": "[火热报名中！第五届中国机器人产业大会暨2026深圳湾 具 身 智 能 生态大会将于12月深圳盛大启幕",
-      "summary": "[火热报名中！第五届中国机器人产业大会暨2026深圳湾 具 身 智 能 生态大会将于12月深圳盛大启幕",
-      "url": "https://36kr.com/p/4097284316251143",
-      "date": "2026-12-05",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
-      "summary": "[抢滩 具 身 智 能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
-      "url": "https://36kr.com/p/4096298265723396",
-      "date": "2026-12-05",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-      "summary": "[银河通用机器人首席战略官赵于莉：具 身 智 能 大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4096227081356040",
-      "date": "2026-12-05",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
-      ]
-    },
-    {
-      "title": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
-      "summary": "12月4日，2026长三角具身智能产业开放合作大会在杭州临平算力小镇举行。",
-      "url": "https://36kr.com/p/4097997802571011",
-      "date": "2026-12-04",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
-      ]
-    },
-    {
-      "title": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
-      "summary": "具身智能产业的下一轮竞争，有相当一部分会发生在工业和物流自动化市场。",
-      "url": "https://36kr.com/p/4097633843107461",
-      "date": "2026-12-04",
-      "source": "36氪",
-      "category": "具身智能",
-      "type": "news",
-      "tags": [
-        "机器人",
-        "具身智能"
       ]
     }
   ]
