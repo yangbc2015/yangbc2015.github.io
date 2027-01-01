@@ -3,6 +3,86 @@
   "count": 200,
   "items": [
     {
+      "title": "Reversed Action Effects in Driving World Models",
+      "summary": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed act...",
+      "url": "https://arxiv.org/abs/2612.50937v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.50937v1",
+      "authors": "Jewel Benny",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+      "summary": "4D imaging radar is robust to fog, rain, snow and darkness, but its point clouds are sparse and noisy, so that odometry must draw on a long temporal context; an inertial measurement unit (IMU) complements it at a high rate, but drifts. We present Mam...",
+      "url": "https://arxiv.org/abs/2612.50892v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.50892v1",
+      "authors": "Luca Oriolo, Davide Possenti et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception",
+      "summary": "A robot playing tennis must judge incoming shots while moving, even as its motion changes what it can observe and which strokes remain feasible on the next shot. We present AutoStriking, a legged manipulation system that learns to sustain rallies wit...",
+      "url": "https://arxiv.org/abs/2612.50881v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.50881v1",
+      "authors": "Pengfei Guo, He Kong",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+      "summary": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehic...",
+      "url": "https://arxiv.org/abs/2612.50878v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.50878v1",
+      "authors": "Ashraful Alam Khan, Ibrahima Mamoudou et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
+      "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+      "summary": "Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear m...",
+      "url": "https://arxiv.org/abs/2612.50862v1",
+      "date": "2026-12-31",
+      "source": "arXiv",
+      "category": "机器人学习",
+      "type": "paper",
+      "arxiv_id": "2612.50862v1",
+      "authors": "Qiang Zhou, Heng Zhang et al.",
+      "tags": [
+        "机器人学习",
+        "研究论文",
+        "arXiv"
+      ]
+    },
+    {
       "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
       "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes i...",
       "url": "https://arxiv.org/abs/2612.49708v1",
@@ -3011,82 +3091,6 @@
         "机器人学习",
         "研究论文",
         "arXiv"
-      ]
-    },
-    {
-      "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
-      "summary": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussi...",
-      "url": "https://arxiv.org/abs/2612.11546v1",
-      "date": "2026-12-07",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.11546v1",
-      "authors": "Van Bang Nguyen, Duc Manh Do et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion",
-      "summary": "Snake robots can access confined, cluttered environments, but typically at the cost of reduced locomotion performance. To date, sidewinding remains one of the most reliable gaits for snake robot self-propulsion. However, sidewinding faces two challen...",
-      "url": "https://arxiv.org/abs/2612.11540v1",
-      "date": "2026-12-07",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.11540v1",
-      "authors": "Hangjun Liu, Xiyuan Wang et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
-      "summary": "Understanding and predicting human driving behavior during interactive maneuvers is important for autonomous and intelligent vehicles. This study evaluates the prediction of two outcomes in unprotected left-turn interactions: crossing order and pre-e...",
-      "url": "https://arxiv.org/abs/2612.11530v1",
-      "date": "2026-12-07",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.11530v1",
-      "authors": "Yu Chul Lee, Junmin Wang",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
-      "summary": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existin...",
-      "url": "https://arxiv.org/abs/2612.11498v1",
-      "date": "2026-12-07",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.11498v1",
-      "authors": "Kuangji Zuo, Jiaqi Bai et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "让机器人能够真正成为生产系统的一部分。",
-      "summary": "让机器人能够真正成为生产系统的一部分。",
-      "url": "https://36kr.com/p/4097714827166729",
-      "date": "2026-12-05",
-      "source": "36氪",
-      "category": "机器人",
-      "type": "news",
-      "tags": [
-        "机器人"
       ]
     }
   ]

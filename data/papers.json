@@ -1,36 +1,37 @@
 {
   "last_updated": "2027-01-01",
-  "count": 10,
+  "count": 8,
   "items": [
     {
-      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
-      "authors": "Wenjie Xiao, Xinhong Duan, Sicheng He et al.",
-      "abstract": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows ...",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "authors": "Dingjie Song, Yaoyao Qian, Lichao Sun et al.",
+      "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We...",
       "venue": "arXiv",
       "date": "2026-12-31",
-      "arxiv_id": "2612.50228v1",
-      "url": "https://arxiv.org/abs/2612.50228v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50228v1.pdf",
+      "arxiv_id": "2612.50941v1",
+      "url": "https://arxiv.org/abs/2612.50941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50941v1.pdf",
       "categories": [
-        "cs.CR",
-        "cs.AI"
+        "cs.AI",
+        "cs.SE"
       ],
-      "type": "ai",
+      "type": "benchmark",
       "badge": "arxiv",
       "source": "arXiv"
     },
     {
-      "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
-      "authors": "Beichen Huang, Zongxi Li, Haoran Xie",
-      "abstract": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. P...",
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "authors": "Haitian Zhong, Ziyang Xu",
+      "abstract": "How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four short anchors in this setting, sigmoids outperform flat tails on MATH and logit gives the lowest mean ...",
       "venue": "arXiv",
       "date": "2026-12-31",
-      "arxiv_id": "2612.50226v1",
-      "url": "https://arxiv.org/abs/2612.50226v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50226v1.pdf",
+      "arxiv_id": "2612.50924v1",
+      "url": "https://arxiv.org/abs/2612.50924v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50924v1.pdf",
       "categories": [
         "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "type": "nlp",
       "badge": "arxiv",
@@ -136,38 +137,6 @@
         "cs.LG"
       ],
       "type": "ml",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
-      "authors": "Jianyu Chen, Chenyang Jiang, Junyu Long et al.",
-      "abstract": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that c...",
-      "venue": "arXiv",
-      "date": "2026-12-31",
-      "arxiv_id": "2612.50263v1",
-      "url": "https://arxiv.org/abs/2612.50263v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50263v1.pdf",
-      "categories": [
-        "cs.RO"
-      ],
-      "type": "nlp",
-      "badge": "arxiv",
-      "source": "arXiv"
-    },
-    {
-      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
-      "authors": "ZYT AI Team, Chuangxin Yuan, Fan Zhou et al.",
-      "abstract": "Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments....",
-      "venue": "arXiv",
-      "date": "2026-12-31",
-      "arxiv_id": "2612.50262v1",
-      "url": "https://arxiv.org/abs/2612.50262v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50262v1.pdf",
-      "categories": [
-        "cs.RO"
-      ],
-      "type": "ai",
       "badge": "arxiv",
       "source": "arXiv"
     }
