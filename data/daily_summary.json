@@ -1,73 +1,12 @@
 {
-  "date": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "date": "2027-01-02",
+  "last_updated": "2027-01-02",
   "categories": {
     "ai": {
       "name": "人工智能",
       "icon": "🤖",
-      "count": 5,
-      "items": [
-        {
-          "title": "AI制药公司开始「卖token」，MIT初创Boltz跑通第一程",
-          "link": "https://www.jiqizhixin.com/search/articles/AI制药公司开始「卖token",
-          "summary": "AI制药公司开始「卖token」，MIT初创Boltz跑通第一程...",
-          "date": "2027-12-31",
-          "source": "机器之心",
-          "type": "industry",
-          "tags": [
-            "AI",
-            "人工智能"
-          ]
-        },
-        {
-          "title": "AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBench",
-          "link": "https://www.jiqizhixin.com/search/articles/AI独立做材料研究，GPT 6",
-          "summary": "AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBenc...",
-          "date": "2027-12-31",
-          "source": "机器之心",
-          "type": "industry",
-          "tags": [
-            "AI",
-            "人工智能"
-          ]
-        },
-        {
-          "title": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
-          "link": "https://www.qbitai.com/?s=全模态大模型企业爱思",
-          "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型...",
-          "date": "2027-01-01",
-          "source": "量子位",
-          "type": "industry",
-          "tags": [
-            "AI",
-            "人工智能"
-          ]
-        },
-        {
-          "title": "岁月静好的数据也能训出“降临派”AI。",
-          "link": "https://www.qbitai.com/?s=岁月静好的数据也能训",
-          "summary": "岁月静好的数据也能训出“降临派”AI。...",
-          "date": "2027-01-01",
-          "source": "量子位",
-          "type": "industry",
-          "tags": [
-            "AI",
-            "人工智能"
-          ]
-        },
-        {
-          "title": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
-          "link": "https://www.qbitai.com/?s=敲句hi就偷传代码密",
-          "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。...",
-          "date": "2027-01-01",
-          "source": "量子位",
-          "type": "industry",
-          "tags": [
-            "AI",
-            "人工智能"
-          ]
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "economy": {
       "name": "宏观经济",
