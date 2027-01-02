@@ -169,6 +169,19 @@
       ]
     },
     {
+      "title": "具身智能新拐点：从造机器人到造数据飞轮",
+      "summary": "具身智能新拐点：从造机器人到造数据飞轮",
+      "url": "https://36kr.com/p/4134864640844547",
+      "date": "2026-12-31",
+      "source": "36氪",
+      "category": "具身智能",
+      "type": "news",
+      "tags": [
+        "机器人",
+        "具身智能"
+      ]
+    },
+    {
       "title": "Reversed Action Effects in Driving World Models",
       "summary": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed act...",
       "url": "https://arxiv.org/abs/2612.50937v1",
@@ -3066,22 +3079,6 @@
       "type": "paper",
       "arxiv_id": "2612.13613v1",
       "authors": "Chen Wu, Amirhossein Nourian et al.",
-      "tags": [
-        "机器人学习",
-        "研究论文",
-        "arXiv"
-      ]
-    },
-    {
-      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
-      "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-l...",
-      "url": "https://arxiv.org/abs/2612.13611v1",
-      "date": "2026-12-08",
-      "source": "arXiv",
-      "category": "机器人学习",
-      "type": "paper",
-      "arxiv_id": "2612.13611v1",
-      "authors": "Zijing Hu, Fengda Zhang et al.",
       "tags": [
         "机器人学习",
         "研究论文",
